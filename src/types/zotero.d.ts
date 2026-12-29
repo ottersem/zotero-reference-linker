@@ -21,6 +21,10 @@ interface ZoteroReader {
 }
 
 interface ZoteroAPI {
+  Prefs: {
+    get(key: string): unknown;
+    set(key: string, value: boolean): void;
+  };
   debug(message: unknown, level?: number): void;
   logError(error: unknown): void;
   launchURL(url: string): void;

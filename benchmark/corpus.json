@@ -1,0 +1,4005 @@
+{
+  "items": {
+    "standard": [
+      {
+        "id": 1,
+        "title": "Learning visual descriptors from noisy observations",
+        "authors": [
+          "Brown"
+        ],
+        "year": 2015,
+        "venue": "Journal of Visual Computing",
+        "conference": false,
+        "volume": "2",
+        "issue": "1",
+        "pages": "10-18"
+      },
+      {
+        "id": 2,
+        "title": "Calibration of sensors for mobile manipulators",
+        "authors": [
+          "Kim",
+          "Harris"
+        ],
+        "year": 2016,
+        "venue": "Journal of Visual Computing",
+        "conference": false,
+        "volume": "3",
+        "issue": "1",
+        "pages": "20-28"
+      },
+      {
+        "id": 3,
+        "title": "Reliable object tracking under partial occlusion",
+        "authors": [
+          "Harris",
+          "Tan",
+          "Parker"
+        ],
+        "year": 2017,
+        "venue": "Journal of Visual Computing",
+        "conference": false,
+        "volume": "4",
+        "issue": "1",
+        "pages": "30-38"
+      },
+      {
+        "id": 4,
+        "title": "Learning from texture: A study of surface recognition",
+        "authors": [
+          "Tan",
+          "Parker",
+          "Chen",
+          "Ahmed"
+        ],
+        "year": 2018,
+        "venue": "Journal of Visual Computing",
+        "conference": false,
+        "volume": "5",
+        "issue": "1",
+        "pages": "40-48"
+      },
+      {
+        "id": 5,
+        "title": "Optimal camera placement for indoor navigation",
+        "authors": [
+          "Parker",
+          "Chen",
+          "Ahmed",
+          "Park",
+          "Lee",
+          "Rossi"
+        ],
+        "year": 2019,
+        "venue": "Journal of Visual Computing",
+        "conference": false,
+        "volume": "6",
+        "issue": "1",
+        "pages": "50-58"
+      },
+      {
+        "id": 6,
+        "title": "Estimating joint stiffness during robot manipulation",
+        "authors": [
+          "Chen"
+        ],
+        "year": 2020,
+        "venue": "Proceedings of the Conference on Robot Learning",
+        "conference": true,
+        "volume": "7",
+        "issue": "1",
+        "pages": "60-68"
+      },
+      {
+        "id": 7,
+        "title": "Scene reconstruction with sparse depth measurements",
+        "authors": [
+          "Ahmed",
+          "Park"
+        ],
+        "year": 2021,
+        "venue": "Proceedings of the Conference on Robot Learning",
+        "conference": true,
+        "volume": "8",
+        "issue": "1",
+        "pages": "70-78"
+      },
+      {
+        "id": 8,
+        "title": "Fast adaptation to new objects in cluttered scenes",
+        "authors": [
+          "Park",
+          "Lee",
+          "Rossi"
+        ],
+        "year": 2022,
+        "venue": "Proceedings of the Conference on Robot Learning",
+        "conference": true,
+        "volume": "9",
+        "issue": "1",
+        "pages": "80-88"
+      },
+      {
+        "id": 9,
+        "title": "A geometric approach to visual place recognition",
+        "authors": [
+          "Lee",
+          "Rossi",
+          "Brown",
+          "Kim"
+        ],
+        "year": 2023,
+        "venue": "Proceedings of the Conference on Robot Learning",
+        "conference": true,
+        "volume": "10",
+        "issue": "1",
+        "pages": "90-98"
+      },
+      {
+        "id": 10,
+        "title": "Open world detection using local appearance cues",
+        "authors": [
+          "Rossi",
+          "Brown",
+          "Kim",
+          "Harris",
+          "Tan",
+          "Parker"
+        ],
+        "year": 2024,
+        "venue": "Proceedings of the Conference on Robot Learning",
+        "conference": true,
+        "volume": "11",
+        "issue": "1",
+        "pages": "100-108"
+      }
+    ],
+    "complex": [
+      {
+        "id": 1,
+        "title": "Motion uncertainty in low light",
+        "authors": [
+          "de Vries",
+          "Nguyen",
+          "O'Neill",
+          "García López",
+          "Lee"
+        ],
+        "year": 2015,
+        "venue": "Journal of Visual Computing",
+        "conference": false,
+        "volume": "2",
+        "issue": "1",
+        "pages": "10-18"
+      },
+      {
+        "id": 2,
+        "title": "How does a gripper adapt to uneven contact?",
+        "authors": [
+          "Nguyen"
+        ],
+        "year": 2016,
+        "venue": "Journal of Visual Computing",
+        "conference": false,
+        "volume": "3",
+        "issue": "1",
+        "pages": "20-28"
+      },
+      {
+        "id": 3,
+        "title": "3D perception in dense fields of view",
+        "authors": [
+          "O'Neill",
+          "García López"
+        ],
+        "year": 2017,
+        "venue": "Journal of Visual Computing",
+        "conference": false,
+        "volume": "4",
+        "issue": "1",
+        "pages": "30-38"
+      },
+      {
+        "id": 4,
+        "title": "Depth completion with a single measurement",
+        "authors": [
+          "García López",
+          "Lee",
+          "Zhang",
+          "Khan"
+        ],
+        "year": 2018,
+        "venue": "Journal of Visual Computing",
+        "conference": false,
+        "volume": "5",
+        "issue": "1",
+        "pages": "40-48"
+      },
+      {
+        "id": 5,
+        "title": "A survey of control under friction",
+        "authors": [
+          "Lee",
+          "Zhang",
+          "Khan"
+        ],
+        "year": 2019,
+        "venue": "Journal of Visual Computing",
+        "conference": false,
+        "volume": "6",
+        "issue": "1",
+        "pages": "50-58"
+      },
+      {
+        "id": 6,
+        "title": "Robust strategies for unseen object categories",
+        "authors": [
+          "Zhang",
+          "Khan",
+          "Müller",
+          "Kim",
+          "van der Meer"
+        ],
+        "year": 2020,
+        "venue": "Proceedings of the Conference on Robot Learning",
+        "conference": true,
+        "volume": "7",
+        "issue": "1",
+        "pages": "60-68"
+      },
+      {
+        "id": 7,
+        "title": "Adaptive grasp selection with uncertain geometry",
+        "authors": [
+          "Khan",
+          "Müller"
+        ],
+        "year": 2021,
+        "venue": "Proceedings of the Conference on Robot Learning",
+        "conference": true,
+        "volume": "8",
+        "issue": "1",
+        "pages": "70-78"
+      },
+      {
+        "id": 8,
+        "title": "Estimating robot joint limits from visual observations",
+        "authors": [
+          "Müller",
+          "Kim",
+          "van der Meer",
+          "de Vries",
+          "Nguyen",
+          "O'Neill"
+        ],
+        "year": 2022,
+        "venue": "Proceedings of the Conference on Robot Learning",
+        "conference": true,
+        "volume": "9",
+        "issue": "1",
+        "pages": "80-88"
+      },
+      {
+        "id": 9,
+        "title": "Minimal camera setups for reliable object tracking",
+        "authors": [
+          "Kim",
+          "van der Meer",
+          "de Vries"
+        ],
+        "year": 2023,
+        "venue": "Proceedings of the Conference on Robot Learning",
+        "conference": true,
+        "volume": "10",
+        "issue": "1",
+        "pages": "90-98"
+      },
+      {
+        "id": 10,
+        "title": "An analysis of sensor drift during long trajectories",
+        "authors": [
+          "van der Meer",
+          "de Vries",
+          "Nguyen",
+          "O'Neill"
+        ],
+        "year": 2024,
+        "venue": "Proceedings of the Conference on Robot Learning",
+        "conference": true,
+        "volume": "11",
+        "issue": "1",
+        "pages": "100-108"
+      }
+    ]
+  },
+  "styles": [
+    {
+      "ids": [
+        "american-chemical-society"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "(1) Brown, A. Learning Visual Descriptors from Noisy Observations. Journal of Visual Computing 2015, 2 (1), 10–18."
+          ],
+          [
+            2,
+            "(2) Kim, M.; Harris, D. Calibration of Sensors for Mobile Manipulators. Journal of Visual Computing 2016, 3 (1), 20–28."
+          ],
+          [
+            3,
+            "(3) Harris, D.; Tan, G.; Parker, A. Reliable Object Tracking under Partial Occlusion. Journal of Visual Computing 2017, 4 (1), 30–38."
+          ],
+          [
+            4,
+            "(4) Tan, G.; Parker, A.; Chen, W.; Ahmed, D. Learning from Texture: A Study of Surface Recognition. Journal of Visual Computing 2018, 5 (1), 40–48."
+          ],
+          [
+            5,
+            "(5) Parker, A.; Chen, W.; Ahmed, D.; Park, J. E.; Lee, K.; Rossi, M. Optimal Camera Placement for Indoor Navigation. Journal of Visual Computing 2019, 6 (1), 50–58."
+          ],
+          [
+            6,
+            "(6) Chen, W. Estimating Joint Stiffness during Robot Manipulation. In Proceedings of the Conference on Robot Learning; Example Press: London, 2020; Vol. 7, pp 60–68."
+          ],
+          [
+            7,
+            "(7) Ahmed, D.; Park, J. E. Scene Reconstruction with Sparse Depth Measurements. In Proceedings of the Conference on Robot Learning; Example Press: London, 2021; Vol. 8, pp 70–78."
+          ],
+          [
+            8,
+            "(8) Park, J. E.; Lee, K.; Rossi, M. Fast Adaptation to New Objects in Cluttered Scenes. In Proceedings of the Conference on Robot Learning; Example Press: London, 2022; Vol. 9, pp 80–88."
+          ],
+          [
+            9,
+            "(9) Lee, K.; Rossi, M.; Brown, A.; Kim, M. A Geometric Approach to Visual Place Recognition. In Proceedings of the Conference on Robot Learning; Example Press: London, 2023; Vol. 10, pp 90–98."
+          ],
+          [
+            10,
+            "(10) Rossi, M.; Brown, A.; Kim, M.; Harris, D.; Tan, G.; Parker, A. Open World Detection Using Local Appearance Cues. In Proceedings of the Conference on Robot Learning; Example Press: London, 2024; Vol. 11, pp 100–108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "(1) de Vries, E.; Nguyen, M.; O’Neill, A.; García López, S.; Lee, J.-H. Motion Uncertainty in Low Light. Journal of Visual Computing 2015, 2 (1), 10–18."
+          ],
+          [
+            2,
+            "(2) Nguyen, M. How Does a Gripper Adapt to Uneven Contact? Journal of Visual Computing 2016, 3 (1), 20–28."
+          ],
+          [
+            3,
+            "(3) O’Neill, A.; García López, S. 3D Perception in Dense Fields of View. Journal of Visual Computing 2017, 4 (1), 30–38."
+          ],
+          [
+            4,
+            "(4) García López, S.; Lee, J.-H.; Zhang, Q.; Khan, H. Depth Completion with a Single Measurement. Journal of Visual Computing 2018, 5 (1), 40–48."
+          ],
+          [
+            5,
+            "(5) Lee, J.-H.; Zhang, Q.; Khan, H. A Survey of Control under Friction. Journal of Visual Computing 2019, 6 (1), 50–58."
+          ],
+          [
+            6,
+            "(6) Zhang, Q.; Khan, H.; Müller, M.; Kim, J.; van der Meer, J. Robust Strategies for Unseen Object Categories. In Proceedings of the Conference on Robot Learning; Example Press: London, 2020; Vol. 7, pp 60–68."
+          ],
+          [
+            7,
+            "(7) Khan, H.; Müller, M. Adaptive Grasp Selection with Uncertain Geometry. In Proceedings of the Conference on Robot Learning; Example Press: London, 2021; Vol. 8, pp 70–78."
+          ],
+          [
+            8,
+            "(8) Müller, M.; Kim, J.; van der Meer, J.; de Vries, E.; Nguyen, M.; O’Neill, A. Estimating Robot Joint Limits from Visual Observations. In Proceedings of the Conference on Robot Learning; Example Press: London, 2022; Vol. 9, pp 80–88."
+          ],
+          [
+            9,
+            "(9) Kim, J.; van der Meer, J.; de Vries, E. Minimal Camera Setups for Reliable Object Tracking. In Proceedings of the Conference on Robot Learning; Example Press: London, 2023; Vol. 10, pp 90–98."
+          ],
+          [
+            10,
+            "(10) van der Meer, J.; de Vries, E.; Nguyen, M.; O’Neill, A. An Analysis of Sensor Drift during Long Trajectories. In Proceedings of the Conference on Robot Learning; Example Press: London, 2024; Vol. 11, pp 100–108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "american-geophysical-union"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed, D., & Park, J. E. (2021). Scene reconstruction with sparse depth measurements. In Proceedings of the Conference on Robot Learning (Vol. 8, pp. 70–78). London: Example Press."
+          ],
+          [
+            1,
+            "Brown, A. (2015). Learning visual descriptors from noisy observations. Journal of Visual Computing, 2(1), 10–18."
+          ],
+          [
+            6,
+            "Chen, W. (2020). Estimating joint stiffness during robot manipulation. In Proceedings of the Conference on Robot Learning (Vol. 7, pp. 60–68). London: Example Press."
+          ],
+          [
+            3,
+            "Harris, D., Tan, G., & Parker, A. (2017). Reliable object tracking under partial occlusion. Journal of Visual Computing, 4(1), 30–38."
+          ],
+          [
+            2,
+            "Kim, M., & Harris, D. (2016). Calibration of sensors for mobile manipulators. Journal of Visual Computing, 3(1), 20–28."
+          ],
+          [
+            9,
+            "Lee, K., Rossi, M., Brown, A., & Kim, M. (2023). A geometric approach to visual place recognition. In Proceedings of the Conference on Robot Learning (Vol. 10, pp. 90–98). London: Example Press."
+          ],
+          [
+            8,
+            "Park, J. E., Lee, K., & Rossi, M. (2022). Fast adaptation to new objects in cluttered scenes. In Proceedings of the Conference on Robot Learning (Vol. 9, pp. 80–88). London: Example Press."
+          ],
+          [
+            5,
+            "Parker, A., Chen, W., Ahmed, D., Park, J. E., Lee, K., & Rossi, M. (2019). Optimal camera placement for indoor navigation. Journal of Visual Computing, 6(1), 50–58."
+          ],
+          [
+            10,
+            "Rossi, M., Brown, A., Kim, M., Harris, D., Tan, G., & Parker, A. (2024). Open world detection using local appearance cues. In Proceedings of the Conference on Robot Learning (Vol. 11, pp. 100–108). London: Example Press."
+          ],
+          [
+            4,
+            "Tan, G., Parker, A., Chen, W., & Ahmed, D. (2018). Learning from texture: A study of surface recognition. Journal of Visual Computing, 5(1), 40–48."
+          ]
+        ],
+        "complex": [
+          [
+            4,
+            "García López, S., Lee, J.-H., Zhang, Q., & Khan, H. (2018). Depth completion with a single measurement. Journal of Visual Computing, 5(1), 40–48."
+          ],
+          [
+            7,
+            "Khan, H., & Müller, M. (2021). Adaptive grasp selection with uncertain geometry. In Proceedings of the Conference on Robot Learning (Vol. 8, pp. 70–78). London: Example Press."
+          ],
+          [
+            9,
+            "Kim, J., van der Meer, J., & de Vries, E. (2023). Minimal camera setups for reliable object tracking. In Proceedings of the Conference on Robot Learning (Vol. 10, pp. 90–98). London: Example Press."
+          ],
+          [
+            5,
+            "Lee, J.-H., Zhang, Q., & Khan, H. (2019). A survey of control under friction. Journal of Visual Computing, 6(1), 50–58."
+          ],
+          [
+            10,
+            "van der Meer, J., de Vries, E., Nguyen, M., & O’Neill, A. (2024). An analysis of sensor drift during long trajectories. In Proceedings of the Conference on Robot Learning (Vol. 11, pp. 100–108). London: Example Press."
+          ],
+          [
+            8,
+            "Müller, M., Kim, J., van der Meer, J., de Vries, E., Nguyen, M., & O’Neill, A. (2022). Estimating robot joint limits from visual observations. In Proceedings of the Conference on Robot Learning (Vol. 9, pp. 80–88). London: Example Press."
+          ],
+          [
+            2,
+            "Nguyen, M. (2016). How does a gripper adapt to uneven contact? Journal of Visual Computing, 3(1), 20–28."
+          ],
+          [
+            3,
+            "O’Neill, A., & García López, S. (2017). 3D perception in dense fields of view. Journal of Visual Computing, 4(1), 30–38."
+          ],
+          [
+            1,
+            "de Vries, E., Nguyen, M., O’Neill, A., García López, S., & Lee, J.-H. (2015). Motion uncertainty in low light. Journal of Visual Computing, 2(1), 10–18."
+          ],
+          [
+            6,
+            "Zhang, Q., Khan, H., Müller, M., Kim, J., & van der Meer, J. (2020). Robust strategies for unseen object categories. In Proceedings of the Conference on Robot Learning (Vol. 7, pp. 60–68). London: Example Press."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "american-institute-of-physics"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1 A. Brown, “Learning visual descriptors from noisy observations,” Journal of Visual Computing 2(1), 10–18 (2015)."
+          ],
+          [
+            2,
+            "2 M. Kim, and D. Harris, “Calibration of sensors for mobile manipulators,” Journal of Visual Computing 3(1), 20–28 (2016)."
+          ],
+          [
+            3,
+            "3 D. Harris, G. Tan, and A. Parker, “Reliable object tracking under partial occlusion,” Journal of Visual Computing 4(1), 30–38 (2017)."
+          ],
+          [
+            4,
+            "4 G. Tan, A. Parker, W. Chen, and D. Ahmed, “Learning from texture: A study of surface recognition,” Journal of Visual Computing 5(1), 40–48 (2018)."
+          ],
+          [
+            5,
+            "5 A. Parker, W. Chen, D. Ahmed, J.E. Park, K. Lee, and M. Rossi, “Optimal camera placement for indoor navigation,” Journal of Visual Computing 6(1), 50–58 (2019)."
+          ],
+          [
+            6,
+            "6 W. Chen, “Estimating joint stiffness during robot manipulation,” in Proceedings of the Conference on Robot Learning, (Example Press, London, 2020), pp. 60–68."
+          ],
+          [
+            7,
+            "7 D. Ahmed, and J.E. Park, “Scene reconstruction with sparse depth measurements,” in Proceedings of the Conference on Robot Learning, (Example Press, London, 2021), pp. 70–78."
+          ],
+          [
+            8,
+            "8 J.E. Park, K. Lee, and M. Rossi, “Fast adaptation to new objects in cluttered scenes,” in Proceedings of the Conference on Robot Learning, (Example Press, London, 2022), pp. 80–88."
+          ],
+          [
+            9,
+            "9 K. Lee, M. Rossi, A. Brown, and M. Kim, “A geometric approach to visual place recognition,” in Proceedings of the Conference on Robot Learning, (Example Press, London, 2023), pp. 90–98."
+          ],
+          [
+            10,
+            "10 M. Rossi, A. Brown, M. Kim, D. Harris, G. Tan, and A. Parker, “Open world detection using local appearance cues,” in Proceedings of the Conference on Robot Learning, (Example Press, London, 2024), pp. 100–108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1 E. de Vries, M. Nguyen, A. O’Neill, S. García López, and J.-H. Lee, “Motion uncertainty in low light,” Journal of Visual Computing 2(1), 10–18 (2015)."
+          ],
+          [
+            2,
+            "2 M. Nguyen, “How does a gripper adapt to uneven contact?,” Journal of Visual Computing 3(1), 20–28 (2016)."
+          ],
+          [
+            3,
+            "3 A. O’Neill, and S. García López, “3D perception in dense fields of view,” Journal of Visual Computing 4(1), 30–38 (2017)."
+          ],
+          [
+            4,
+            "4 S. García López, J.-H. Lee, Q. Zhang, and H. Khan, “Depth completion with a single measurement,” Journal of Visual Computing 5(1), 40–48 (2018)."
+          ],
+          [
+            5,
+            "5 J.-H. Lee, Q. Zhang, and H. Khan, “A survey of control under friction,” Journal of Visual Computing 6(1), 50–58 (2019)."
+          ],
+          [
+            6,
+            "6 Q. Zhang, H. Khan, M. Müller, J. Kim, and J. van der Meer, “Robust strategies for unseen object categories,” in Proceedings of the Conference on Robot Learning, (Example Press, London, 2020), pp. 60–68."
+          ],
+          [
+            7,
+            "7 H. Khan, and M. Müller, “Adaptive grasp selection with uncertain geometry,” in Proceedings of the Conference on Robot Learning, (Example Press, London, 2021), pp. 70–78."
+          ],
+          [
+            8,
+            "8 M. Müller, J. Kim, J. van der Meer, E. de Vries, M. Nguyen, and A. O’Neill, “Estimating robot joint limits from visual observations,” in Proceedings of the Conference on Robot Learning, (Example Press, London, 2022), pp. 80–88."
+          ],
+          [
+            9,
+            "9 J. Kim, J. van der Meer, and E. de Vries, “Minimal camera setups for reliable object tracking,” in Proceedings of the Conference on Robot Learning, (Example Press, London, 2023), pp. 90–98."
+          ],
+          [
+            10,
+            "10 J. van der Meer, E. de Vries, M. Nguyen, and A. O’Neill, “An analysis of sensor drift during long trajectories,” in Proceedings of the Conference on Robot Learning, (Example Press, London, 2024), pp. 100–108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "american-medical-association"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1. Brown A. Learning visual descriptors from noisy observations. Journal of Visual Computing. 2015;2(1):10-18."
+          ],
+          [
+            2,
+            "2. Kim M, Harris D. Calibration of sensors for mobile manipulators. Journal of Visual Computing. 2016;3(1):20-28."
+          ],
+          [
+            3,
+            "3. Harris D, Tan G, Parker A. Reliable object tracking under partial occlusion. Journal of Visual Computing. 2017;4(1):30-38."
+          ],
+          [
+            4,
+            "4. Tan G, Parker A, Chen W, Ahmed D. Learning from texture: A study of surface recognition. Journal of Visual Computing. 2018;5(1):40-48."
+          ],
+          [
+            5,
+            "5. Parker A, Chen W, Ahmed D, Park JE, Lee K, Rossi M. Optimal camera placement for indoor navigation. Journal of Visual Computing. 2019;6(1):50-58."
+          ],
+          [
+            6,
+            "6. Chen W. Estimating joint stiffness during robot manipulation. In: Proceedings of the Conference on Robot Learning. Vol 7. Example Press; 2020:60-68."
+          ],
+          [
+            7,
+            "7. Ahmed D, Park JE. Scene reconstruction with sparse depth measurements. In: Proceedings of the Conference on Robot Learning. Vol 8. Example Press; 2021:70-78."
+          ],
+          [
+            8,
+            "8. Park JE, Lee K, Rossi M. Fast adaptation to new objects in cluttered scenes. In: Proceedings of the Conference on Robot Learning. Vol 9. Example Press; 2022:80-88."
+          ],
+          [
+            9,
+            "9. Lee K, Rossi M, Brown A, Kim M. A geometric approach to visual place recognition. In: Proceedings of the Conference on Robot Learning. Vol 10. Example Press; 2023:90-98."
+          ],
+          [
+            10,
+            "10. Rossi M, Brown A, Kim M, Harris D, Tan G, Parker A. Open world detection using local appearance cues. In: Proceedings of the Conference on Robot Learning. Vol 11. Example Press; 2024:100-108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1. de Vries E, Nguyen M, O’Neill A, García López S, Lee JH. Motion uncertainty in low light. Journal of Visual Computing. 2015;2(1):10-18."
+          ],
+          [
+            2,
+            "2. Nguyen M. How does a gripper adapt to uneven contact? Journal of Visual Computing. 2016;3(1):20-28."
+          ],
+          [
+            3,
+            "3. O’Neill A, García López S. 3D perception in dense fields of view. Journal of Visual Computing. 2017;4(1):30-38."
+          ],
+          [
+            4,
+            "4. García López S, Lee JH, Zhang Q, Khan H. Depth completion with a single measurement. Journal of Visual Computing. 2018;5(1):40-48."
+          ],
+          [
+            5,
+            "5. Lee JH, Zhang Q, Khan H. A survey of control under friction. Journal of Visual Computing. 2019;6(1):50-58."
+          ],
+          [
+            6,
+            "6. Zhang Q, Khan H, Müller M, Kim J, van der Meer J. Robust strategies for unseen object categories. In: Proceedings of the Conference on Robot Learning. Vol 7. Example Press; 2020:60-68."
+          ],
+          [
+            7,
+            "7. Khan H, Müller M. Adaptive grasp selection with uncertain geometry. In: Proceedings of the Conference on Robot Learning. Vol 8. Example Press; 2021:70-78."
+          ],
+          [
+            8,
+            "8. Müller M, Kim J, van der Meer J, de Vries E, Nguyen M, O’Neill A. Estimating robot joint limits from visual observations. In: Proceedings of the Conference on Robot Learning. Vol 9. Example Press; 2022:80-88."
+          ],
+          [
+            9,
+            "9. Kim J, van der Meer J, de Vries E. Minimal camera setups for reliable object tracking. In: Proceedings of the Conference on Robot Learning. Vol 10. Example Press; 2023:90-98."
+          ],
+          [
+            10,
+            "10. van der Meer J, de Vries E, Nguyen M, O’Neill A. An analysis of sensor drift during long trajectories. In: Proceedings of the Conference on Robot Learning. Vol 11. Example Press; 2024:100-108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "american-physics-society"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "[1] A. Brown, Learning visual descriptors from noisy observations, Journal of Visual Computing 2, 10 (2015)."
+          ],
+          [
+            2,
+            "[2] M. Kim and D. Harris, Calibration of sensors for mobile manipulators, Journal of Visual Computing 3, 20 (2016)."
+          ],
+          [
+            3,
+            "[3] D. Harris, G. Tan, and A. Parker, Reliable object tracking under partial occlusion, Journal of Visual Computing 4, 30 (2017)."
+          ],
+          [
+            4,
+            "[4] G. Tan, A. Parker, W. Chen, and D. Ahmed, Learning from texture: A study of surface recognition, Journal of Visual Computing 5, 40 (2018)."
+          ],
+          [
+            5,
+            "[5] A. Parker, W. Chen, D. Ahmed, J. E. Park, K. Lee, and M. Rossi, Optimal camera placement for indoor navigation, Journal of Visual Computing 6, 50 (2019)."
+          ],
+          [
+            6,
+            "[6] W. Chen, Estimating Joint Stiffness during Robot Manipulation, in Proceedings of the Conference on Robot Learning, Vol. 7 (Example Press, London, 2020), pp. 60–68."
+          ],
+          [
+            7,
+            "[7] D. Ahmed and J. E. Park, Scene Reconstruction with Sparse Depth Measurements, in Proceedings of the Conference on Robot Learning, Vol. 8 (Example Press, London, 2021), pp. 70–78."
+          ],
+          [
+            8,
+            "[8] J. E. Park, K. Lee, and M. Rossi, Fast Adaptation to New Objects in Cluttered Scenes, in Proceedings of the Conference on Robot Learning, Vol. 9 (Example Press, London, 2022), pp. 80–88."
+          ],
+          [
+            9,
+            "[9] K. Lee, M. Rossi, A. Brown, and M. Kim, A Geometric Approach to Visual Place Recognition, in Proceedings of the Conference on Robot Learning, Vol. 10 (Example Press, London, 2023), pp. 90–98."
+          ],
+          [
+            10,
+            "[10] M. Rossi, A. Brown, M. Kim, D. Harris, G. Tan, and A. Parker, Open World Detection Using Local Appearance Cues, in Proceedings of the Conference on Robot Learning, Vol. 11 (Example Press, London, 2024), pp. 100–108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "[1] E. de Vries, M. Nguyen, A. O’Neill, S. García López, and J.-H. Lee, Motion uncertainty in low light, Journal of Visual Computing 2, 10 (2015)."
+          ],
+          [
+            2,
+            "[2] M. Nguyen, How does a gripper adapt to uneven contact?, Journal of Visual Computing 3, 20 (2016)."
+          ],
+          [
+            3,
+            "[3] A. O’Neill and S. García López, 3D perception in dense fields of view, Journal of Visual Computing 4, 30 (2017)."
+          ],
+          [
+            4,
+            "[4] S. García López, J.-H. Lee, Q. Zhang, and H. Khan, Depth completion with a single measurement, Journal of Visual Computing 5, 40 (2018)."
+          ],
+          [
+            5,
+            "[5] J.-H. Lee, Q. Zhang, and H. Khan, A survey of control under friction, Journal of Visual Computing 6, 50 (2019)."
+          ],
+          [
+            6,
+            "[6] Q. Zhang, H. Khan, M. Müller, J. Kim, and J. van der Meer, Robust Strategies for Unseen Object Categories, in Proceedings of the Conference on Robot Learning, Vol. 7 (Example Press, London, 2020), pp. 60–68."
+          ],
+          [
+            7,
+            "[7] H. Khan and M. Müller, Adaptive Grasp Selection with Uncertain Geometry, in Proceedings of the Conference on Robot Learning, Vol. 8 (Example Press, London, 2021), pp. 70–78."
+          ],
+          [
+            8,
+            "[8] M. Müller, J. Kim, J. van der Meer, E. de Vries, M. Nguyen, and A. O’Neill, Estimating Robot Joint Limits from Visual Observations, in Proceedings of the Conference on Robot Learning, Vol. 9 (Example Press, London, 2022), pp. 80–88."
+          ],
+          [
+            9,
+            "[9] J. Kim, J. van der Meer, and E. de Vries, Minimal Camera Setups for Reliable Object Tracking, in Proceedings of the Conference on Robot Learning, Vol. 10 (Example Press, London, 2023), pp. 90–98."
+          ],
+          [
+            10,
+            "[10] J. van der Meer, E. de Vries, M. Nguyen, and A. O’Neill, An Analysis of Sensor Drift during Long Trajectories, in Proceedings of the Conference on Robot Learning, Vol. 11 (Example Press, London, 2024), pp. 100–108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "american-physics-society-without-titles"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "[1] A. Brown, Journal of Visual Computing 2, 10 (2015)."
+          ],
+          [
+            2,
+            "[2] M. Kim and D. Harris, Journal of Visual Computing 3, 20 (2016)."
+          ],
+          [
+            3,
+            "[3] D. Harris, G. Tan, and A. Parker, Journal of Visual Computing 4, 30 (2017)."
+          ],
+          [
+            4,
+            "[4] G. Tan, A. Parker, W. Chen, and D. Ahmed, Journal of Visual Computing 5, 40 (2018)."
+          ],
+          [
+            5,
+            "[5] A. Parker, W. Chen, D. Ahmed, J. E. Park, K. Lee, and M. Rossi, Journal of Visual Computing 6, 50 (2019)."
+          ],
+          [
+            6,
+            "[6] W. Chen, in Proceedings of the Conference on Robot Learning, Vol. 7 (Example Press, London, 2020), pp. 60–68."
+          ],
+          [
+            7,
+            "[7] D. Ahmed and J. E. Park, in Proceedings of the Conference on Robot Learning, Vol. 8 (Example Press, London, 2021), pp. 70–78."
+          ],
+          [
+            8,
+            "[8] J. E. Park, K. Lee, and M. Rossi, in Proceedings of the Conference on Robot Learning, Vol. 9 (Example Press, London, 2022), pp. 80–88."
+          ],
+          [
+            9,
+            "[9] K. Lee, M. Rossi, A. Brown, and M. Kim, in Proceedings of the Conference on Robot Learning, Vol. 10 (Example Press, London, 2023), pp. 90–98."
+          ],
+          [
+            10,
+            "[10] M. Rossi, A. Brown, M. Kim, D. Harris, G. Tan, and A. Parker, in Proceedings of the Conference on Robot Learning, Vol. 11 (Example Press, London, 2024), pp. 100–108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "[1] E. de Vries, M. Nguyen, A. O’Neill, S. García López, and J.-H. Lee, Journal of Visual Computing 2, 10 (2015)."
+          ],
+          [
+            2,
+            "[2] M. Nguyen, Journal of Visual Computing 3, 20 (2016)."
+          ],
+          [
+            3,
+            "[3] A. O’Neill and S. García López, Journal of Visual Computing 4, 30 (2017)."
+          ],
+          [
+            4,
+            "[4] S. García López, J.-H. Lee, Q. Zhang, and H. Khan, Journal of Visual Computing 5, 40 (2018)."
+          ],
+          [
+            5,
+            "[5] J.-H. Lee, Q. Zhang, and H. Khan, Journal of Visual Computing 6, 50 (2019)."
+          ],
+          [
+            6,
+            "[6] Q. Zhang, H. Khan, M. Müller, J. Kim, and J. van der Meer, in Proceedings of the Conference on Robot Learning, Vol. 7 (Example Press, London, 2020), pp. 60–68."
+          ],
+          [
+            7,
+            "[7] H. Khan and M. Müller, in Proceedings of the Conference on Robot Learning, Vol. 8 (Example Press, London, 2021), pp. 70–78."
+          ],
+          [
+            8,
+            "[8] M. Müller, J. Kim, J. van der Meer, E. de Vries, M. Nguyen, and A. O’Neill, in Proceedings of the Conference on Robot Learning, Vol. 9 (Example Press, London, 2022), pp. 80–88."
+          ],
+          [
+            9,
+            "[9] J. Kim, J. van der Meer, and E. de Vries, in Proceedings of the Conference on Robot Learning, Vol. 10 (Example Press, London, 2023), pp. 90–98."
+          ],
+          [
+            10,
+            "[10] J. van der Meer, E. de Vries, M. Nguyen, and A. O’Neill, in Proceedings of the Conference on Robot Learning, Vol. 11 (Example Press, London, 2024), pp. 100–108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "american-physiological-society"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1. Brown A. Learning visual descriptors from noisy observations. Journal of Visual Computing 2: 10–18, 2015."
+          ],
+          [
+            2,
+            "2. Kim M, Harris D. Calibration of sensors for mobile manipulators. Journal of Visual Computing 3: 20–28, 2016."
+          ],
+          [
+            3,
+            "3. Harris D, Tan G, Parker A. Reliable object tracking under partial occlusion. Journal of Visual Computing 4: 30–38, 2017."
+          ],
+          [
+            4,
+            "4. Tan G, Parker A, Chen W, Ahmed D. Learning from texture: A study of surface recognition. Journal of Visual Computing 5: 40–48, 2018."
+          ],
+          [
+            5,
+            "5. Parker A, Chen W, Ahmed D, Park JE, Lee K, Rossi M. Optimal camera placement for indoor navigation. Journal of Visual Computing 6: 50–58, 2019."
+          ],
+          [
+            6,
+            "6. Chen W. Estimating joint stiffness during robot manipulation. In: Proceedings of the Conference on Robot Learning. London: Example Press, 2020, p. 60–68."
+          ],
+          [
+            7,
+            "7. Ahmed D, Park JE. Scene reconstruction with sparse depth measurements. In: Proceedings of the Conference on Robot Learning. London: Example Press, 2021, p. 70–78."
+          ],
+          [
+            8,
+            "8. Park JE, Lee K, Rossi M. Fast adaptation to new objects in cluttered scenes. In: Proceedings of the Conference on Robot Learning. London: Example Press, 2022, p. 80–88."
+          ],
+          [
+            9,
+            "9. Lee K, Rossi M, Brown A, Kim M. A geometric approach to visual place recognition. In: Proceedings of the Conference on Robot Learning. London: Example Press, 2023, p. 90–98."
+          ],
+          [
+            10,
+            "10. Rossi M, Brown A, Kim M, Harris D, Tan G, Parker A. Open world detection using local appearance cues. In: Proceedings of the Conference on Robot Learning. London: Example Press, 2024, p. 100–108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1. de Vries E, Nguyen M, O’Neill A, García López S, Lee J-H. Motion uncertainty in low light. Journal of Visual Computing 2: 10–18, 2015."
+          ],
+          [
+            2,
+            "2. Nguyen M. How does a gripper adapt to uneven contact? Journal of Visual Computing 3: 20–28, 2016."
+          ],
+          [
+            3,
+            "3. O’Neill A, García López S. 3D perception in dense fields of view. Journal of Visual Computing 4: 30–38, 2017."
+          ],
+          [
+            4,
+            "4. García López S, Lee J-H, Zhang Q, Khan H. Depth completion with a single measurement. Journal of Visual Computing 5: 40–48, 2018."
+          ],
+          [
+            5,
+            "5. Lee J-H, Zhang Q, Khan H. A survey of control under friction. Journal of Visual Computing 6: 50–58, 2019."
+          ],
+          [
+            6,
+            "6. Zhang Q, Khan H, Müller M, Kim J, van der Meer J. Robust strategies for unseen object categories. In: Proceedings of the Conference on Robot Learning. London: Example Press, 2020, p. 60–68."
+          ],
+          [
+            7,
+            "7. Khan H, Müller M. Adaptive grasp selection with uncertain geometry. In: Proceedings of the Conference on Robot Learning. London: Example Press, 2021, p. 70–78."
+          ],
+          [
+            8,
+            "8. Müller M, Kim J, van der Meer J, de Vries E, Nguyen M, O’Neill A. Estimating robot joint limits from visual observations. In: Proceedings of the Conference on Robot Learning. London: Example Press, 2022, p. 80–88."
+          ],
+          [
+            9,
+            "9. Kim J, van der Meer J, de Vries E. Minimal camera setups for reliable object tracking. In: Proceedings of the Conference on Robot Learning. London: Example Press, 2023, p. 90–98."
+          ],
+          [
+            10,
+            "10. van der Meer J, de Vries E, Nguyen M, O’Neill A. An analysis of sensor drift during long trajectories. In: Proceedings of the Conference on Robot Learning. London: Example Press, 2024, p. 100–108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "american-political-science-association"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed, Diana, and Ji Eun Park. 2021. “Scene Reconstruction with Sparse Depth Measurements.” In Proceedings of the Conference on Robot Learning, London: Example Press, 70–78."
+          ],
+          [
+            1,
+            "Brown, Anna. 2015. “Learning Visual Descriptors from Noisy Observations.” Journal of Visual Computing 2(1): 10–18."
+          ],
+          [
+            6,
+            "Chen, Wei. 2020. “Estimating Joint Stiffness during Robot Manipulation.” In Proceedings of the Conference on Robot Learning, London: Example Press, 60–68."
+          ],
+          [
+            3,
+            "Harris, David, George Tan, and Adam Parker. 2017. “Reliable Object Tracking under Partial Occlusion.” Journal of Visual Computing 4(1): 30–38."
+          ],
+          [
+            2,
+            "Kim, Min, and David Harris. 2016. “Calibration of Sensors for Mobile Manipulators.” Journal of Visual Computing 3(1): 20–28."
+          ],
+          [
+            9,
+            "Lee, Kate, Mary Rossi, Anna Brown, and Min Kim. 2023. “A Geometric Approach to Visual Place Recognition.” In Proceedings of the Conference on Robot Learning, London: Example Press, 90–98."
+          ],
+          [
+            8,
+            "Park, Ji Eun, Kate Lee, and Mary Rossi. 2022. “Fast Adaptation to New Objects in Cluttered Scenes.” In Proceedings of the Conference on Robot Learning, London: Example Press, 80–88."
+          ],
+          [
+            5,
+            "Parker, Adam, Wei Chen, Diana Ahmed, Ji Eun Park, Kate Lee, and Mary Rossi. 2019. “Optimal Camera Placement for Indoor Navigation.” Journal of Visual Computing 6(1): 50–58."
+          ],
+          [
+            10,
+            "Rossi, Mary, Anna Brown, Min Kim, David Harris, George Tan, and Adam Parker. 2024. “Open World Detection Using Local Appearance Cues.” In Proceedings of the Conference on Robot Learning, London: Example Press, 100–108."
+          ],
+          [
+            4,
+            "Tan, George, Adam Parker, Wei Chen, and Diana Ahmed. 2018. “Learning from Texture: A Study of Surface Recognition.” Journal of Visual Computing 5(1): 40–48."
+          ]
+        ],
+        "complex": [
+          [
+            4,
+            "García López, Sara, Ji-Hoon Lee, Qiang Zhang, and Hira Khan. 2018. “Depth Completion with a Single Measurement.” Journal of Visual Computing 5(1): 40–48."
+          ],
+          [
+            7,
+            "Khan, Hira, and Marie Müller. 2021. “Adaptive Grasp Selection with Uncertain Geometry.” In Proceedings of the Conference on Robot Learning, London: Example Press, 70–78."
+          ],
+          [
+            9,
+            "Kim, Jin, Johannes van der Meer, and Eva de Vries. 2023. “Minimal Camera Setups for Reliable Object Tracking.” In Proceedings of the Conference on Robot Learning, London: Example Press, 90–98."
+          ],
+          [
+            5,
+            "Lee, Ji-Hoon, Qiang Zhang, and Hira Khan. 2019. “A Survey of Control under Friction.” Journal of Visual Computing 6(1): 50–58."
+          ],
+          [
+            10,
+            "van der Meer, Johannes, Eva de Vries, Minh Nguyen, and Alex O’Neill. 2024. “An Analysis of Sensor Drift during Long Trajectories.” In Proceedings of the Conference on Robot Learning, London: Example Press, 100–108."
+          ],
+          [
+            8,
+            "Müller, Marie, Jin Kim, Johannes van der Meer, Eva de Vries, Minh Nguyen, and Alex O’Neill. 2022. “Estimating Robot Joint Limits from Visual Observations.” In Proceedings of the Conference on Robot Learning, London: Example Press, 80–88."
+          ],
+          [
+            2,
+            "Nguyen, Minh. 2016. “How Does a Gripper Adapt to Uneven Contact?” Journal of Visual Computing 3(1): 20–28."
+          ],
+          [
+            3,
+            "O’Neill, Alex, and Sara García López. 2017. “3D Perception in Dense Fields of View.” Journal of Visual Computing 4(1): 30–38."
+          ],
+          [
+            1,
+            "de Vries, Eva, Minh Nguyen, Alex O’Neill, Sara García López, and Ji-Hoon Lee. 2015. “Motion Uncertainty in Low Light.” Journal of Visual Computing 2(1): 10–18."
+          ],
+          [
+            6,
+            "Zhang, Qiang, Hira Khan, Marie Müller, Jin Kim, and Johannes van der Meer. 2020. “Robust Strategies for Unseen Object Categories.” In Proceedings of the Conference on Robot Learning, London: Example Press, 60–68."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "american-society-for-microbiology"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1. Brown A. 2015. Learning visual descriptors from noisy observations. Journal of Visual Computing 2:10–18."
+          ],
+          [
+            2,
+            "2. Kim M, Harris D. 2016. Calibration of sensors for mobile manipulators. Journal of Visual Computing 3:20–28."
+          ],
+          [
+            3,
+            "3. Harris D, Tan G, Parker A. 2017. Reliable object tracking under partial occlusion. Journal of Visual Computing 4:30–38."
+          ],
+          [
+            4,
+            "4. Tan G, Parker A, Chen W, Ahmed D. 2018. Learning from texture: A study of surface recognition. Journal of Visual Computing 5:40–48."
+          ],
+          [
+            5,
+            "5. Parker A, Chen W, Ahmed D, Park JE, Lee K, Rossi M. 2019. Optimal camera placement for indoor navigation. Journal of Visual Computing 6:50–58."
+          ],
+          [
+            6,
+            "6. Chen W. 2020. Estimating joint stiffness during robot manipulation, p. 60–68. In Proceedings of the Conference on Robot Learning. Example Press, London."
+          ],
+          [
+            7,
+            "7. Ahmed D, Park JE. 2021. Scene reconstruction with sparse depth measurements, p. 70–78. In Proceedings of the Conference on Robot Learning. Example Press, London."
+          ],
+          [
+            8,
+            "8. Park JE, Lee K, Rossi M. 2022. Fast adaptation to new objects in cluttered scenes, p. 80–88. In Proceedings of the Conference on Robot Learning. Example Press, London."
+          ],
+          [
+            9,
+            "9. Lee K, Rossi M, Brown A, Kim M. 2023. A geometric approach to visual place recognition, p. 90–98. In Proceedings of the Conference on Robot Learning. Example Press, London."
+          ],
+          [
+            10,
+            "10. Rossi M, Brown A, Kim M, Harris D, Tan G, Parker A. 2024. Open world detection using local appearance cues, p. 100–108. In Proceedings of the Conference on Robot Learning. Example Press, London."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1. de Vries E, Nguyen M, O’Neill A, García López S, Lee J-H. 2015. Motion uncertainty in low light. Journal of Visual Computing 2:10–18."
+          ],
+          [
+            2,
+            "2. Nguyen M. 2016. How does a gripper adapt to uneven contact? Journal of Visual Computing 3:20–28."
+          ],
+          [
+            3,
+            "3. O’Neill A, García López S. 2017. 3D perception in dense fields of view. Journal of Visual Computing 4:30–38."
+          ],
+          [
+            4,
+            "4. García López S, Lee J-H, Zhang Q, Khan H. 2018. Depth completion with a single measurement. Journal of Visual Computing 5:40–48."
+          ],
+          [
+            5,
+            "5. Lee J-H, Zhang Q, Khan H. 2019. A survey of control under friction. Journal of Visual Computing 6:50–58."
+          ],
+          [
+            6,
+            "6. Zhang Q, Khan H, Müller M, Kim J, van der Meer J. 2020. Robust strategies for unseen object categories, p. 60–68. In Proceedings of the Conference on Robot Learning. Example Press, London."
+          ],
+          [
+            7,
+            "7. Khan H, Müller M. 2021. Adaptive grasp selection with uncertain geometry, p. 70–78. In Proceedings of the Conference on Robot Learning. Example Press, London."
+          ],
+          [
+            8,
+            "8. Müller M, Kim J, van der Meer J, de Vries E, Nguyen M, O’Neill A. 2022. Estimating robot joint limits from visual observations, p. 80–88. In Proceedings of the Conference on Robot Learning. Example Press, London."
+          ],
+          [
+            9,
+            "9. Kim J, van der Meer J, de Vries E. 2023. Minimal camera setups for reliable object tracking, p. 90–98. In Proceedings of the Conference on Robot Learning. Example Press, London."
+          ],
+          [
+            10,
+            "10. van der Meer J, de Vries E, Nguyen M, O’Neill A. 2024. An analysis of sensor drift during long trajectories, p. 100–108. In Proceedings of the Conference on Robot Learning. Example Press, London."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "american-sociological-association"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed, Diana, and Ji Eun Park. 2021. “Scene Reconstruction with Sparse Depth Measurements.” Pp. 70–78 in Proceedings of the Conference on Robot Learning. Vol. 8. London: Example Press."
+          ],
+          [
+            1,
+            "Brown, Anna. 2015. “Learning Visual Descriptors from Noisy Observations.” Journal of Visual Computing 2(1):10–18."
+          ],
+          [
+            6,
+            "Chen, Wei. 2020. “Estimating Joint Stiffness during Robot Manipulation.” Pp. 60–68 in Proceedings of the Conference on Robot Learning. Vol. 7. London: Example Press."
+          ],
+          [
+            3,
+            "Harris, David, George Tan, and Adam Parker. 2017. “Reliable Object Tracking under Partial Occlusion.” Journal of Visual Computing 4(1):30–38."
+          ],
+          [
+            2,
+            "Kim, Min, and David Harris. 2016. “Calibration of Sensors for Mobile Manipulators.” Journal of Visual Computing 3(1):20–28."
+          ],
+          [
+            9,
+            "Lee, Kate, Mary Rossi, Anna Brown, and Min Kim. 2023. “A Geometric Approach to Visual Place Recognition.” Pp. 90–98 in Proceedings of the Conference on Robot Learning. Vol. 10. London: Example Press."
+          ],
+          [
+            8,
+            "Park, Ji Eun, Kate Lee, and Mary Rossi. 2022. “Fast Adaptation to New Objects in Cluttered Scenes.” Pp. 80–88 in Proceedings of the Conference on Robot Learning. Vol. 9. London: Example Press."
+          ],
+          [
+            5,
+            "Parker, Adam, Wei Chen, Diana Ahmed, Ji Eun Park, Kate Lee, and Mary Rossi. 2019. “Optimal Camera Placement for Indoor Navigation.” Journal of Visual Computing 6(1):50–58."
+          ],
+          [
+            10,
+            "Rossi, Mary, Anna Brown, Min Kim, David Harris, George Tan, and Adam Parker. 2024. “Open World Detection Using Local Appearance Cues.” Pp. 100–108 in Proceedings of the Conference on Robot Learning. Vol. 11. London: Example Press."
+          ],
+          [
+            4,
+            "Tan, George, Adam Parker, Wei Chen, and Diana Ahmed. 2018. “Learning from Texture: A Study of Surface Recognition.” Journal of Visual Computing 5(1):40–48."
+          ]
+        ],
+        "complex": [
+          [
+            4,
+            "García López, Sara, Ji-Hoon Lee, Qiang Zhang, and Hira Khan. 2018. “Depth Completion with a Single Measurement.” Journal of Visual Computing 5(1):40–48."
+          ],
+          [
+            7,
+            "Khan, Hira, and Marie Müller. 2021. “Adaptive Grasp Selection with Uncertain Geometry.” Pp. 70–78 in Proceedings of the Conference on Robot Learning. Vol. 8. London: Example Press."
+          ],
+          [
+            9,
+            "Kim, Jin, Johannes van der Meer, and Eva de Vries. 2023. “Minimal Camera Setups for Reliable Object Tracking.” Pp. 90–98 in Proceedings of the Conference on Robot Learning. Vol. 10. London: Example Press."
+          ],
+          [
+            5,
+            "Lee, Ji-Hoon, Qiang Zhang, and Hira Khan. 2019. “A Survey of Control under Friction.” Journal of Visual Computing 6(1):50–58."
+          ],
+          [
+            10,
+            "van der Meer, Johannes, Eva de Vries, Minh Nguyen, and Alex O’Neill. 2024. “An Analysis of Sensor Drift during Long Trajectories.” Pp. 100–108 in Proceedings of the Conference on Robot Learning. Vol. 11. London: Example Press."
+          ],
+          [
+            8,
+            "Müller, Marie, Jin Kim, Johannes van der Meer, Eva de Vries, Minh Nguyen, and Alex O’Neill. 2022. “Estimating Robot Joint Limits from Visual Observations.” Pp. 80–88 in Proceedings of the Conference on Robot Learning. Vol. 9. London: Example Press."
+          ],
+          [
+            2,
+            "Nguyen, Minh. 2016. “How Does a Gripper Adapt to Uneven Contact?” Journal of Visual Computing 3(1):20–28."
+          ],
+          [
+            3,
+            "O’Neill, Alex, and Sara García López. 2017. “3D Perception in Dense Fields of View.” Journal of Visual Computing 4(1):30–38."
+          ],
+          [
+            1,
+            "de Vries, Eva, Minh Nguyen, Alex O’Neill, Sara García López, and Ji-Hoon Lee. 2015. “Motion Uncertainty in Low Light.” Journal of Visual Computing 2(1):10–18."
+          ],
+          [
+            6,
+            "Zhang, Qiang, Hira Khan, Marie Müller, Jin Kim, and Johannes van der Meer. 2020. “Robust Strategies for Unseen Object Categories.” Pp. 60–68 in Proceedings of the Conference on Robot Learning. Vol. 7. London: Example Press."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "american-statistical-association"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed, D., and Park, J. E. (2021), “Scene reconstruction with sparse depth measurements,” in Proceedings of the Conference on Robot Learning, London: Example Press, pp. 70–78."
+          ],
+          [
+            1,
+            "Brown, A. (2015), “Learning visual descriptors from noisy observations,” Journal of Visual Computing, London: Example Press, 2, 10–18."
+          ],
+          [
+            6,
+            "Chen, W. (2020), “Estimating joint stiffness during robot manipulation,” in Proceedings of the Conference on Robot Learning, London: Example Press, pp. 60–68."
+          ],
+          [
+            3,
+            "Harris, D., Tan, G., and Parker, A. (2017), “Reliable object tracking under partial occlusion,” Journal of Visual Computing, London: Example Press, 4, 30–38."
+          ],
+          [
+            2,
+            "Kim, M., and Harris, D. (2016), “Calibration of sensors for mobile manipulators,” Journal of Visual Computing, London: Example Press, 3, 20–28."
+          ],
+          [
+            9,
+            "Lee, K., Rossi, M., Brown, A., and Kim, M. (2023), “A geometric approach to visual place recognition,” in Proceedings of the Conference on Robot Learning, London: Example Press, pp. 90–98."
+          ],
+          [
+            8,
+            "Park, J. E., Lee, K., and Rossi, M. (2022), “Fast adaptation to new objects in cluttered scenes,” in Proceedings of the Conference on Robot Learning, London: Example Press, pp. 80–88."
+          ],
+          [
+            5,
+            "Parker, A., Chen, W., Ahmed, D., Park, J. E., Lee, K., and Rossi, M. (2019), “Optimal camera placement for indoor navigation,” Journal of Visual Computing, London: Example Press, 6, 50–58."
+          ],
+          [
+            10,
+            "Rossi, M., Brown, A., Kim, M., Harris, D., Tan, G., and Parker, A. (2024), “Open world detection using local appearance cues,” in Proceedings of the Conference on Robot Learning, London: Example Press, pp. 100–108."
+          ],
+          [
+            4,
+            "Tan, G., Parker, A., Chen, W., and Ahmed, D. (2018), “Learning from texture: A study of surface recognition,” Journal of Visual Computing, London: Example Press, 5, 40–48."
+          ]
+        ],
+        "complex": [
+          [
+            4,
+            "García López, S., Lee, J.-H., Zhang, Q., and Khan, H. (2018), “Depth completion with a single measurement,” Journal of Visual Computing, London: Example Press, 5, 40–48."
+          ],
+          [
+            7,
+            "Khan, H., and Müller, M. (2021), “Adaptive grasp selection with uncertain geometry,” in Proceedings of the Conference on Robot Learning, London: Example Press, pp. 70–78."
+          ],
+          [
+            9,
+            "Kim, J., van der Meer, J., and de Vries, E. (2023), “Minimal camera setups for reliable object tracking,” in Proceedings of the Conference on Robot Learning, London: Example Press, pp. 90–98."
+          ],
+          [
+            5,
+            "Lee, J.-H., Zhang, Q., and Khan, H. (2019), “A survey of control under friction,” Journal of Visual Computing, London: Example Press, 6, 50–58."
+          ],
+          [
+            10,
+            "van der Meer, J., de Vries, E., Nguyen, M., and O’Neill, A. (2024), “An analysis of sensor drift during long trajectories,” in Proceedings of the Conference on Robot Learning, London: Example Press, pp. 100–108."
+          ],
+          [
+            8,
+            "Müller, M., Kim, J., van der Meer, J., de Vries, E., Nguyen, M., and O’Neill, A. (2022), “Estimating robot joint limits from visual observations,” in Proceedings of the Conference on Robot Learning, London: Example Press, pp. 80–88."
+          ],
+          [
+            2,
+            "Nguyen, M. (2016), “How does a gripper adapt to uneven contact?,” Journal of Visual Computing, London: Example Press, 3, 20–28."
+          ],
+          [
+            3,
+            "O’Neill, A., and García López, S. (2017), “3D perception in dense fields of view,” Journal of Visual Computing, London: Example Press, 4, 30–38."
+          ],
+          [
+            1,
+            "de Vries, E., Nguyen, M., O’Neill, A., García López, S., and Lee, J.-H. (2015), “Motion uncertainty in low light,” Journal of Visual Computing, London: Example Press, 2, 10–18."
+          ],
+          [
+            6,
+            "Zhang, Q., Khan, H., Müller, M., Kim, J., and van der Meer, J. (2020), “Robust strategies for unseen object categories,” in Proceedings of the Conference on Robot Learning, London: Example Press, pp. 60–68."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "annual-reviews"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1. Brown A. 2015. Learning visual descriptors from noisy observations. Journal of Visual Computing. 2(1):10–18"
+          ],
+          [
+            2,
+            "2. Kim M, Harris D. 2016. Calibration of sensors for mobile manipulators. Journal of Visual Computing. 3(1):20–28"
+          ],
+          [
+            3,
+            "3. Harris D, Tan G, Parker A. 2017. Reliable object tracking under partial occlusion. Journal of Visual Computing. 4(1):30–38"
+          ],
+          [
+            4,
+            "4. Tan G, Parker A, Chen W, Ahmed D. 2018. Learning from texture: A study of surface recognition. Journal of Visual Computing. 5(1):40–48"
+          ],
+          [
+            5,
+            "5. Parker A, Chen W, Ahmed D, Park JE, Lee K, Rossi M. 2019. Optimal camera placement for indoor navigation. Journal of Visual Computing. 6(1):50–58"
+          ],
+          [
+            6,
+            "6. Chen W. 2020. Estimating joint stiffness during robot manipulation"
+          ],
+          [
+            7,
+            "7. Ahmed D, Park JE. 2021. Scene reconstruction with sparse depth measurements"
+          ],
+          [
+            8,
+            "8. Park JE, Lee K, Rossi M. 2022. Fast adaptation to new objects in cluttered scenes"
+          ],
+          [
+            9,
+            "9. Lee K, Rossi M, Brown A, Kim M. 2023. A geometric approach to visual place recognition"
+          ],
+          [
+            10,
+            "10. Rossi M, Brown A, Kim M, Harris D, Tan G, Parker A. 2024. Open world detection using local appearance cues"
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1. de Vries E, Nguyen M, O’Neill A, García López S, Lee J-H. 2015. Motion uncertainty in low light. Journal of Visual Computing. 2(1):10–18"
+          ],
+          [
+            2,
+            "2. Nguyen M. 2016. How does a gripper adapt to uneven contact? Journal of Visual Computing. 3(1):20–28"
+          ],
+          [
+            3,
+            "3. O’Neill A, García López S. 2017. 3D perception in dense fields of view. Journal of Visual Computing. 4(1):30–38"
+          ],
+          [
+            4,
+            "4. García López S, Lee J-H, Zhang Q, Khan H. 2018. Depth completion with a single measurement. Journal of Visual Computing. 5(1):40–48"
+          ],
+          [
+            5,
+            "5. Lee J-H, Zhang Q, Khan H. 2019. A survey of control under friction. Journal of Visual Computing. 6(1):50–58"
+          ],
+          [
+            6,
+            "6. Zhang Q, Khan H, Müller M, Kim J, van der Meer J. 2020. Robust strategies for unseen object categories"
+          ],
+          [
+            7,
+            "7. Khan H, Müller M. 2021. Adaptive grasp selection with uncertain geometry"
+          ],
+          [
+            8,
+            "8. Müller M, Kim J, van der Meer J, de Vries E, Nguyen M, O’Neill A. 2022. Estimating robot joint limits from visual observations"
+          ],
+          [
+            9,
+            "9. Kim J, van der Meer J, de Vries E. 2023. Minimal camera setups for reliable object tracking"
+          ],
+          [
+            10,
+            "10. van der Meer J, de Vries E, Nguyen M, O’Neill A. 2024. An analysis of sensor drift during long trajectories"
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "apa"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed, D., & Park, J. E. (2021). Scene reconstruction with sparse depth measurements. Proceedings of the Conference on Robot Learning, 8(1), 70–78."
+          ],
+          [
+            1,
+            "Brown, A. (2015). Learning visual descriptors from noisy observations. Journal of Visual Computing, 2(1), 10–18."
+          ],
+          [
+            6,
+            "Chen, W. (2020). Estimating joint stiffness during robot manipulation. Proceedings of the Conference on Robot Learning, 7(1), 60–68."
+          ],
+          [
+            3,
+            "Harris, D., Tan, G., & Parker, A. (2017). Reliable object tracking under partial occlusion. Journal of Visual Computing, 4(1), 30–38."
+          ],
+          [
+            2,
+            "Kim, M., & Harris, D. (2016). Calibration of sensors for mobile manipulators. Journal of Visual Computing, 3(1), 20–28."
+          ],
+          [
+            9,
+            "Lee, K., Rossi, M., Brown, A., & Kim, M. (2023). A geometric approach to visual place recognition. Proceedings of the Conference on Robot Learning, 10(1), 90–98."
+          ],
+          [
+            8,
+            "Park, J. E., Lee, K., & Rossi, M. (2022). Fast adaptation to new objects in cluttered scenes. Proceedings of the Conference on Robot Learning, 9(1), 80–88."
+          ],
+          [
+            5,
+            "Parker, A., Chen, W., Ahmed, D., Park, J. E., Lee, K., & Rossi, M. (2019). Optimal camera placement for indoor navigation. Journal of Visual Computing, 6(1), 50–58."
+          ],
+          [
+            10,
+            "Rossi, M., Brown, A., Kim, M., Harris, D., Tan, G., & Parker, A. (2024). Open world detection using local appearance cues. Proceedings of the Conference on Robot Learning, 11(1), 100–108."
+          ],
+          [
+            4,
+            "Tan, G., Parker, A., Chen, W., & Ahmed, D. (2018). Learning from texture: A study of surface recognition. Journal of Visual Computing, 5(1), 40–48."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "de Vries, E., Nguyen, M., O’Neill, A., García López, S., & Lee, J.-H. (2015). Motion uncertainty in low light. Journal of Visual Computing, 2(1), 10–18."
+          ],
+          [
+            4,
+            "García López, S., Lee, J.-H., Zhang, Q., & Khan, H. (2018). Depth completion with a single measurement. Journal of Visual Computing, 5(1), 40–48."
+          ],
+          [
+            7,
+            "Khan, H., & Müller, M. (2021). Adaptive grasp selection with uncertain geometry. Proceedings of the Conference on Robot Learning, 8(1), 70–78."
+          ],
+          [
+            9,
+            "Kim, J., van der Meer, J., & de Vries, E. (2023). Minimal camera setups for reliable object tracking. Proceedings of the Conference on Robot Learning, 10(1), 90–98."
+          ],
+          [
+            5,
+            "Lee, J.-H., Zhang, Q., & Khan, H. (2019). A survey of control under friction. Journal of Visual Computing, 6(1), 50–58."
+          ],
+          [
+            8,
+            "Müller, M., Kim, J., van der Meer, J., de Vries, E., Nguyen, M., & O’Neill, A. (2022). Estimating robot joint limits from visual observations. Proceedings of the Conference on Robot Learning, 9(1), 80–88."
+          ],
+          [
+            2,
+            "Nguyen, M. (2016). How does a gripper adapt to uneven contact? Journal of Visual Computing, 3(1), 20–28."
+          ],
+          [
+            3,
+            "O’Neill, A., & García López, S. (2017). 3D perception in dense fields of view. Journal of Visual Computing, 4(1), 30–38."
+          ],
+          [
+            10,
+            "van der Meer, J., de Vries, E., Nguyen, M., & O’Neill, A. (2024). An analysis of sensor drift during long trajectories. Proceedings of the Conference on Robot Learning, 11(1), 100–108."
+          ],
+          [
+            6,
+            "Zhang, Q., Khan, H., Müller, M., Kim, J., & van der Meer, J. (2020). Robust strategies for unseen object categories. Proceedings of the Conference on Robot Learning, 7(1), 60–68."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "association-for-computational-linguistics"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Diana Ahmed and Ji Eun Park. 2021. Scene reconstruction with sparse depth measurements. In Proceedings of the Conference on Robot Learning, volume 8, pages 70–78, London. Example Press."
+          ],
+          [
+            1,
+            "Anna Brown. 2015. Learning visual descriptors from noisy observations. Journal of Visual Computing, 2(1):10–18."
+          ],
+          [
+            6,
+            "Wei Chen. 2020. Estimating joint stiffness during robot manipulation. In Proceedings of the Conference on Robot Learning, volume 7, pages 60–68, London. Example Press."
+          ],
+          [
+            3,
+            "David Harris, George Tan, and Adam Parker. 2017. Reliable object tracking under partial occlusion. Journal of Visual Computing, 4(1):30–38."
+          ],
+          [
+            2,
+            "Min Kim and David Harris. 2016. Calibration of sensors for mobile manipulators. Journal of Visual Computing, 3(1):20–28."
+          ],
+          [
+            9,
+            "Kate Lee, Mary Rossi, Anna Brown, and Min Kim. 2023. A geometric approach to visual place recognition. In Proceedings of the Conference on Robot Learning, volume 10, pages 90–98, London. Example Press."
+          ],
+          [
+            8,
+            "Ji Eun Park, Kate Lee, and Mary Rossi. 2022. Fast adaptation to new objects in cluttered scenes. In Proceedings of the Conference on Robot Learning, volume 9, pages 80–88, London. Example Press."
+          ],
+          [
+            5,
+            "Adam Parker, Wei Chen, Diana Ahmed, Ji Eun Park, Kate Lee, and Mary Rossi. 2019. Optimal camera placement for indoor navigation. Journal of Visual Computing, 6(1):50–58."
+          ],
+          [
+            10,
+            "Mary Rossi, Anna Brown, Min Kim, David Harris, George Tan, and Adam Parker. 2024. Open world detection using local appearance cues. In Proceedings of the Conference on Robot Learning, volume 11, pages 100–108, London. Example Press."
+          ],
+          [
+            4,
+            "George Tan, Adam Parker, Wei Chen, and Diana Ahmed. 2018. Learning from texture: A study of surface recognition. Journal of Visual Computing, 5(1):40–48."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "Eva de Vries, Minh Nguyen, Alex O’Neill, Sara García López, and Ji-Hoon Lee. 2015. Motion uncertainty in low light. Journal of Visual Computing, 2(1):10–18."
+          ],
+          [
+            4,
+            "Sara García López, Ji-Hoon Lee, Qiang Zhang, and Hira Khan. 2018. Depth completion with a single measurement. Journal of Visual Computing, 5(1):40–48."
+          ],
+          [
+            7,
+            "Hira Khan and Marie Müller. 2021. Adaptive grasp selection with uncertain geometry. In Proceedings of the Conference on Robot Learning, volume 8, pages 70–78, London. Example Press."
+          ],
+          [
+            9,
+            "Jin Kim, Johannes van der Meer, and Eva de Vries. 2023. Minimal camera setups for reliable object tracking. In Proceedings of the Conference on Robot Learning, volume 10, pages 90–98, London. Example Press."
+          ],
+          [
+            5,
+            "Ji-Hoon Lee, Qiang Zhang, and Hira Khan. 2019. A survey of control under friction. Journal of Visual Computing, 6(1):50–58."
+          ],
+          [
+            8,
+            "Marie Müller, Jin Kim, Johannes van der Meer, Eva de Vries, Minh Nguyen, and Alex O’Neill. 2022. Estimating robot joint limits from visual observations. In Proceedings of the Conference on Robot Learning, volume 9, pages 80–88, London. Example Press."
+          ],
+          [
+            2,
+            "Minh Nguyen. 2016. How does a gripper adapt to uneven contact? Journal of Visual Computing, 3(1):20–28."
+          ],
+          [
+            3,
+            "Alex O’Neill and Sara García López. 2017. 3D perception in dense fields of view. Journal of Visual Computing, 4(1):30–38."
+          ],
+          [
+            10,
+            "Johannes van der Meer, Eva de Vries, Minh Nguyen, and Alex O’Neill. 2024. An analysis of sensor drift during long trajectories. In Proceedings of the Conference on Robot Learning, volume 11, pages 100–108, London. Example Press."
+          ],
+          [
+            6,
+            "Qiang Zhang, Hira Khan, Marie Müller, Jin Kim, and Johannes van der Meer. 2020. Robust strategies for unseen object categories. In Proceedings of the Conference on Robot Learning, volume 7, pages 60–68, London. Example Press."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "association-for-computing-machinery"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "[1] Diana Ahmed and Ji Eun Park. 2021. Scene reconstruction with sparse depth measurements. In Proceedings of the Conference on Robot Learning, 2021. Example Press, London, 70–78."
+          ],
+          [
+            1,
+            "[2] Anna Brown. 2015. Learning visual descriptors from noisy observations. Journal of Visual Computing 2, 1 (2015), 10–18."
+          ],
+          [
+            6,
+            "[3] Wei Chen. 2020. Estimating joint stiffness during robot manipulation. In Proceedings of the Conference on Robot Learning, 2020. Example Press, London, 60–68."
+          ],
+          [
+            3,
+            "[4] David Harris, George Tan, and Adam Parker. 2017. Reliable object tracking under partial occlusion. Journal of Visual Computing 4, 1 (2017), 30–38."
+          ],
+          [
+            2,
+            "[5] Min Kim and David Harris. 2016. Calibration of sensors for mobile manipulators. Journal of Visual Computing 3, 1 (2016), 20–28."
+          ],
+          [
+            9,
+            "[6] Kate Lee, Mary Rossi, Anna Brown, and Min Kim. 2023. A geometric approach to visual place recognition. In Proceedings of the Conference on Robot Learning, 2023. Example Press, London, 90–98."
+          ],
+          [
+            8,
+            "[7] Ji Eun Park, Kate Lee, and Mary Rossi. 2022. Fast adaptation to new objects in cluttered scenes. In Proceedings of the Conference on Robot Learning, 2022. Example Press, London, 80–88."
+          ],
+          [
+            5,
+            "[8] Adam Parker, Wei Chen, Diana Ahmed, Ji Eun Park, Kate Lee, and Mary Rossi. 2019. Optimal camera placement for indoor navigation. Journal of Visual Computing 6, 1 (2019), 50–58."
+          ],
+          [
+            10,
+            "[9] Mary Rossi, Anna Brown, Min Kim, David Harris, George Tan, and Adam Parker. 2024. Open world detection using local appearance cues. In Proceedings of the Conference on Robot Learning, 2024. Example Press, London, 100–108."
+          ],
+          [
+            4,
+            "[10] George Tan, Adam Parker, Wei Chen, and Diana Ahmed. 2018. Learning from texture: A study of surface recognition. Journal of Visual Computing 5, 1 (2018), 40–48."
+          ]
+        ],
+        "complex": [
+          [
+            4,
+            "[1] Sara García López, Ji-Hoon Lee, Qiang Zhang, and Hira Khan. 2018. Depth completion with a single measurement. Journal of Visual Computing 5, 1 (2018), 40–48."
+          ],
+          [
+            7,
+            "[2] Hira Khan and Marie Müller. 2021. Adaptive grasp selection with uncertain geometry. In Proceedings of the Conference on Robot Learning, 2021. Example Press, London, 70–78."
+          ],
+          [
+            9,
+            "[3] Jin Kim, Johannes van der Meer, and Eva de Vries. 2023. Minimal camera setups for reliable object tracking. In Proceedings of the Conference on Robot Learning, 2023. Example Press, London, 90–98."
+          ],
+          [
+            5,
+            "[4] Ji-Hoon Lee, Qiang Zhang, and Hira Khan. 2019. A survey of control under friction. Journal of Visual Computing 6, 1 (2019), 50–58."
+          ],
+          [
+            10,
+            "[5] Johannes van der Meer, Eva de Vries, Minh Nguyen, and Alex O’Neill. 2024. An analysis of sensor drift during long trajectories. In Proceedings of the Conference on Robot Learning, 2024. Example Press, London, 100–108."
+          ],
+          [
+            8,
+            "[6] Marie Müller, Jin Kim, Johannes van der Meer, Eva de Vries, Minh Nguyen, and Alex O’Neill. 2022. Estimating robot joint limits from visual observations. In Proceedings of the Conference on Robot Learning, 2022. Example Press, London, 80–88."
+          ],
+          [
+            2,
+            "[7] Minh Nguyen. 2016. How does a gripper adapt to uneven contact? Journal of Visual Computing 3, 1 (2016), 20–28."
+          ],
+          [
+            3,
+            "[8] Alex O’Neill and Sara García López. 2017. 3D perception in dense fields of view. Journal of Visual Computing 4, 1 (2017), 30–38."
+          ],
+          [
+            1,
+            "[9] Eva de Vries, Minh Nguyen, Alex O’Neill, Sara García López, and Ji-Hoon Lee. 2015. Motion uncertainty in low light. Journal of Visual Computing 2, 1 (2015), 10–18."
+          ],
+          [
+            6,
+            "[10] Qiang Zhang, Hira Khan, Marie Müller, Jin Kim, and Johannes van der Meer. 2020. Robust strategies for unseen object categories. In Proceedings of the Conference on Robot Learning, 2020. Example Press, London, 60–68."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "biomed-central"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1. Brown A. Learning visual descriptors from noisy observations. Journal of Visual Computing. 2015;2:10–8."
+          ],
+          [
+            2,
+            "2. Kim M, Harris D. Calibration of sensors for mobile manipulators. Journal of Visual Computing. 2016;3:20–8."
+          ],
+          [
+            3,
+            "3. Harris D, Tan G, Parker A. Reliable object tracking under partial occlusion. Journal of Visual Computing. 2017;4:30–8."
+          ],
+          [
+            4,
+            "4. Tan G, Parker A, Chen W, Ahmed D. Learning from texture: A study of surface recognition. Journal of Visual Computing. 2018;5:40–8."
+          ],
+          [
+            5,
+            "5. Parker A, Chen W, Ahmed D, Park JE, Lee K, Rossi M. Optimal camera placement for indoor navigation. Journal of Visual Computing. 2019;6:50–8."
+          ],
+          [
+            6,
+            "6. Chen W. Estimating joint stiffness during robot manipulation. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2020. p. 60–8."
+          ],
+          [
+            7,
+            "7. Ahmed D, Park JE. Scene reconstruction with sparse depth measurements. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2021. p. 70–8."
+          ],
+          [
+            8,
+            "8. Park JE, Lee K, Rossi M. Fast adaptation to new objects in cluttered scenes. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2022. p. 80–8."
+          ],
+          [
+            9,
+            "9. Lee K, Rossi M, Brown A, Kim M. A geometric approach to visual place recognition. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2023. p. 90–8."
+          ],
+          [
+            10,
+            "10. Rossi M, Brown A, Kim M, Harris D, Tan G, Parker A. Open world detection using local appearance cues. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2024. p. 100–8."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1. de Vries E, Nguyen M, O’Neill A, García López S, Lee J-H. Motion uncertainty in low light. Journal of Visual Computing. 2015;2:10–8."
+          ],
+          [
+            2,
+            "2. Nguyen M. How does a gripper adapt to uneven contact? Journal of Visual Computing. 2016;3:20–8."
+          ],
+          [
+            3,
+            "3. O’Neill A, García López S. 3D perception in dense fields of view. Journal of Visual Computing. 2017;4:30–8."
+          ],
+          [
+            4,
+            "4. García López S, Lee J-H, Zhang Q, Khan H. Depth completion with a single measurement. Journal of Visual Computing. 2018;5:40–8."
+          ],
+          [
+            5,
+            "5. Lee J-H, Zhang Q, Khan H. A survey of control under friction. Journal of Visual Computing. 2019;6:50–8."
+          ],
+          [
+            6,
+            "6. Zhang Q, Khan H, Müller M, Kim J, van der Meer J. Robust strategies for unseen object categories. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2020. p. 60–8."
+          ],
+          [
+            7,
+            "7. Khan H, Müller M. Adaptive grasp selection with uncertain geometry. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2021. p. 70–8."
+          ],
+          [
+            8,
+            "8. Müller M, Kim J, van der Meer J, de Vries E, Nguyen M, O’Neill A. Estimating robot joint limits from visual observations. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2022. p. 80–8."
+          ],
+          [
+            9,
+            "9. Kim J, van der Meer J, de Vries E. Minimal camera setups for reliable object tracking. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2023. p. 90–8."
+          ],
+          [
+            10,
+            "10. van der Meer J, de Vries E, Nguyen M, O’Neill A. An analysis of sensor drift during long trajectories. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2024. p. 100–8."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "cell"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1. Brown, A. (2015). Learning visual descriptors from noisy observations. Journal of Visual Computing 2, 10–18."
+          ],
+          [
+            2,
+            "2. Kim, M., and Harris, D. (2016). Calibration of sensors for mobile manipulators. Journal of Visual Computing 3, 20–28."
+          ],
+          [
+            3,
+            "3. Harris, D., Tan, G., and Parker, A. (2017). Reliable object tracking under partial occlusion. Journal of Visual Computing 4, 30–38."
+          ],
+          [
+            4,
+            "4. Tan, G., Parker, A., Chen, W., and Ahmed, D. (2018). Learning from texture: A study of surface recognition. Journal of Visual Computing 5, 40–48."
+          ],
+          [
+            5,
+            "5. Parker, A., Chen, W., Ahmed, D., Park, J.E., Lee, K., and Rossi, M. (2019). Optimal camera placement for indoor navigation. Journal of Visual Computing 6, 50–58."
+          ],
+          [
+            6,
+            "6. Chen, W. (2020). Estimating joint stiffness during robot manipulation. In Proceedings of the Conference on Robot Learning (Example Press), pp. 60–68."
+          ],
+          [
+            7,
+            "7. Ahmed, D., and Park, J.E. (2021). Scene reconstruction with sparse depth measurements. In Proceedings of the Conference on Robot Learning (Example Press), pp. 70–78."
+          ],
+          [
+            8,
+            "8. Park, J.E., Lee, K., and Rossi, M. (2022). Fast adaptation to new objects in cluttered scenes. In Proceedings of the Conference on Robot Learning (Example Press), pp. 80–88."
+          ],
+          [
+            9,
+            "9. Lee, K., Rossi, M., Brown, A., and Kim, M. (2023). A geometric approach to visual place recognition. In Proceedings of the Conference on Robot Learning (Example Press), pp. 90–98."
+          ],
+          [
+            10,
+            "10. Rossi, M., Brown, A., Kim, M., Harris, D., Tan, G., and Parker, A. (2024). Open world detection using local appearance cues. In Proceedings of the Conference on Robot Learning (Example Press), pp. 100–108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1. de Vries, E., Nguyen, M., O’Neill, A., García López, S., and Lee, J.-H. (2015). Motion uncertainty in low light. Journal of Visual Computing 2, 10–18."
+          ],
+          [
+            2,
+            "2. Nguyen, M. (2016). How does a gripper adapt to uneven contact? Journal of Visual Computing 3, 20–28."
+          ],
+          [
+            3,
+            "3. O’Neill, A., and García López, S. (2017). 3D perception in dense fields of view. Journal of Visual Computing 4, 30–38."
+          ],
+          [
+            4,
+            "4. García López, S., Lee, J.-H., Zhang, Q., and Khan, H. (2018). Depth completion with a single measurement. Journal of Visual Computing 5, 40–48."
+          ],
+          [
+            5,
+            "5. Lee, J.-H., Zhang, Q., and Khan, H. (2019). A survey of control under friction. Journal of Visual Computing 6, 50–58."
+          ],
+          [
+            6,
+            "6. Zhang, Q., Khan, H., Müller, M., Kim, J., and van der Meer, J. (2020). Robust strategies for unseen object categories. In Proceedings of the Conference on Robot Learning (Example Press), pp. 60–68."
+          ],
+          [
+            7,
+            "7. Khan, H., and Müller, M. (2021). Adaptive grasp selection with uncertain geometry. In Proceedings of the Conference on Robot Learning (Example Press), pp. 70–78."
+          ],
+          [
+            8,
+            "8. Müller, M., Kim, J., van der Meer, J., de Vries, E., Nguyen, M., and O’Neill, A. (2022). Estimating robot joint limits from visual observations. In Proceedings of the Conference on Robot Learning (Example Press), pp. 80–88."
+          ],
+          [
+            9,
+            "9. Kim, J., van der Meer, J., and de Vries, E. (2023). Minimal camera setups for reliable object tracking. In Proceedings of the Conference on Robot Learning (Example Press), pp. 90–98."
+          ],
+          [
+            10,
+            "10. van der Meer, J., de Vries, E., Nguyen, M., and O’Neill, A. (2024). An analysis of sensor drift during long trajectories. In Proceedings of the Conference on Robot Learning (Example Press), pp. 100–108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "chicago-author-date"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed, Diana, and Ji Eun Park. 2021. “Scene Reconstruction with Sparse Depth Measurements.” Proceedings of the Conference on Robot Learning (London) 8 (1): 70–78."
+          ],
+          [
+            1,
+            "Brown, Anna. 2015. “Learning Visual Descriptors from Noisy Observations.” Journal of Visual Computing (London) 2 (1): 10–18."
+          ],
+          [
+            6,
+            "Chen, Wei. 2020. “Estimating Joint Stiffness during Robot Manipulation.” Proceedings of the Conference on Robot Learning (London) 7 (1): 60–68."
+          ],
+          [
+            3,
+            "Harris, David, George Tan, and Adam Parker. 2017. “Reliable Object Tracking under Partial Occlusion.” Journal of Visual Computing (London) 4 (1): 30–38."
+          ],
+          [
+            2,
+            "Kim, Min, and David Harris. 2016. “Calibration of Sensors for Mobile Manipulators.” Journal of Visual Computing (London) 3 (1): 20–28."
+          ],
+          [
+            9,
+            "Lee, Kate, Mary Rossi, Anna Brown, and Min Kim. 2023. “A Geometric Approach to Visual Place Recognition.” Proceedings of the Conference on Robot Learning (London) 10 (1): 90–98."
+          ],
+          [
+            8,
+            "Park, Ji Eun, Kate Lee, and Mary Rossi. 2022. “Fast Adaptation to New Objects in Cluttered Scenes.” Proceedings of the Conference on Robot Learning (London) 9 (1): 80–88."
+          ],
+          [
+            5,
+            "Parker, Adam, Wei Chen, Diana Ahmed, Ji Eun Park, Kate Lee, and Mary Rossi. 2019. “Optimal Camera Placement for Indoor Navigation.” Journal of Visual Computing (London) 6 (1): 50–58."
+          ],
+          [
+            10,
+            "Rossi, Mary, Anna Brown, Min Kim, David Harris, George Tan, and Adam Parker. 2024. “Open World Detection Using Local Appearance Cues.” Proceedings of the Conference on Robot Learning (London) 11 (1): 100–108."
+          ],
+          [
+            4,
+            "Tan, George, Adam Parker, Wei Chen, and Diana Ahmed. 2018. “Learning from Texture: A Study of Surface Recognition.” Journal of Visual Computing (London) 5 (1): 40–48."
+          ]
+        ],
+        "complex": [
+          [
+            4,
+            "García López, Sara, Ji-Hoon Lee, Qiang Zhang, and Hira Khan. 2018. “Depth Completion with a Single Measurement.” Journal of Visual Computing (London) 5 (1): 40–48."
+          ],
+          [
+            7,
+            "Khan, Hira, and Marie Müller. 2021. “Adaptive Grasp Selection with Uncertain Geometry.” Proceedings of the Conference on Robot Learning (London) 8 (1): 70–78."
+          ],
+          [
+            9,
+            "Kim, Jin, Johannes van der Meer, and Eva de Vries. 2023. “Minimal Camera Setups for Reliable Object Tracking.” Proceedings of the Conference on Robot Learning (London) 10 (1): 90–98."
+          ],
+          [
+            5,
+            "Lee, Ji-Hoon, Qiang Zhang, and Hira Khan. 2019. “A Survey of Control under Friction.” Journal of Visual Computing (London) 6 (1): 50–58."
+          ],
+          [
+            10,
+            "Meer, Johannes van der, Eva de Vries, Minh Nguyen, and Alex O’Neill. 2024. “An Analysis of Sensor Drift during Long Trajectories.” Proceedings of the Conference on Robot Learning (London) 11 (1): 100–108."
+          ],
+          [
+            8,
+            "Müller, Marie, Jin Kim, Johannes van der Meer, Eva de Vries, Minh Nguyen, and Alex O’Neill. 2022. “Estimating Robot Joint Limits from Visual Observations.” Proceedings of the Conference on Robot Learning (London) 9 (1): 80–88."
+          ],
+          [
+            2,
+            "Nguyen, Minh. 2016. “How Does a Gripper Adapt to Uneven Contact?” Journal of Visual Computing (London) 3 (1): 20–28."
+          ],
+          [
+            3,
+            "O’Neill, Alex, and Sara García López. 2017. “3D Perception in Dense Fields of View.” Journal of Visual Computing (London) 4 (1): 30–38."
+          ],
+          [
+            1,
+            "Vries, Eva de, Minh Nguyen, Alex O’Neill, Sara García López, and Ji-Hoon Lee. 2015. “Motion Uncertainty in Low Light.” Journal of Visual Computing (London) 2 (1): 10–18."
+          ],
+          [
+            6,
+            "Zhang, Qiang, Hira Khan, Marie Müller, Jin Kim, and Johannes van der Meer. 2020. “Robust Strategies for Unseen Object Categories.” Proceedings of the Conference on Robot Learning (London) 7 (1): 60–68."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "chicago-notes-bibliography",
+        "chicago-shortened-notes-bibliography"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed, Diana, and Ji Eun Park. “Scene Reconstruction with Sparse Depth Measurements.” Proceedings of the Conference on Robot Learning (London) 8, no. 1 (2021): 70–78."
+          ],
+          [
+            1,
+            "Brown, Anna. “Learning Visual Descriptors from Noisy Observations.” Journal of Visual Computing (London) 2, no. 1 (2015): 10–18."
+          ],
+          [
+            6,
+            "Chen, Wei. “Estimating Joint Stiffness during Robot Manipulation.” Proceedings of the Conference on Robot Learning (London) 7, no. 1 (2020): 60–68."
+          ],
+          [
+            3,
+            "Harris, David, George Tan, and Adam Parker. “Reliable Object Tracking under Partial Occlusion.” Journal of Visual Computing (London) 4, no. 1 (2017): 30–38."
+          ],
+          [
+            2,
+            "Kim, Min, and David Harris. “Calibration of Sensors for Mobile Manipulators.” Journal of Visual Computing (London) 3, no. 1 (2016): 20–28."
+          ],
+          [
+            9,
+            "Lee, Kate, Mary Rossi, Anna Brown, and Min Kim. “A Geometric Approach to Visual Place Recognition.” Proceedings of the Conference on Robot Learning (London) 10, no. 1 (2023): 90–98."
+          ],
+          [
+            8,
+            "Park, Ji Eun, Kate Lee, and Mary Rossi. “Fast Adaptation to New Objects in Cluttered Scenes.” Proceedings of the Conference on Robot Learning (London) 9, no. 1 (2022): 80–88."
+          ],
+          [
+            5,
+            "Parker, Adam, Wei Chen, Diana Ahmed, Ji Eun Park, Kate Lee, and Mary Rossi. “Optimal Camera Placement for Indoor Navigation.” Journal of Visual Computing (London) 6, no. 1 (2019): 50–58."
+          ],
+          [
+            10,
+            "Rossi, Mary, Anna Brown, Min Kim, David Harris, George Tan, and Adam Parker. “Open World Detection Using Local Appearance Cues.” Proceedings of the Conference on Robot Learning (London) 11, no. 1 (2024): 100–108."
+          ],
+          [
+            4,
+            "Tan, George, Adam Parker, Wei Chen, and Diana Ahmed. “Learning from Texture: A Study of Surface Recognition.” Journal of Visual Computing (London) 5, no. 1 (2018): 40–48."
+          ]
+        ],
+        "complex": [
+          [
+            4,
+            "García López, Sara, Ji-Hoon Lee, Qiang Zhang, and Hira Khan. “Depth Completion with a Single Measurement.” Journal of Visual Computing (London) 5, no. 1 (2018): 40–48."
+          ],
+          [
+            7,
+            "Khan, Hira, and Marie Müller. “Adaptive Grasp Selection with Uncertain Geometry.” Proceedings of the Conference on Robot Learning (London) 8, no. 1 (2021): 70–78."
+          ],
+          [
+            9,
+            "Kim, Jin, Johannes van der Meer, and Eva de Vries. “Minimal Camera Setups for Reliable Object Tracking.” Proceedings of the Conference on Robot Learning (London) 10, no. 1 (2023): 90–98."
+          ],
+          [
+            5,
+            "Lee, Ji-Hoon, Qiang Zhang, and Hira Khan. “A Survey of Control under Friction.” Journal of Visual Computing (London) 6, no. 1 (2019): 50–58."
+          ],
+          [
+            10,
+            "Meer, Johannes van der, Eva de Vries, Minh Nguyen, and Alex O’Neill. “An Analysis of Sensor Drift during Long Trajectories.” Proceedings of the Conference on Robot Learning (London) 11, no. 1 (2024): 100–108."
+          ],
+          [
+            8,
+            "Müller, Marie, Jin Kim, Johannes van der Meer, Eva de Vries, Minh Nguyen, and Alex O’Neill. “Estimating Robot Joint Limits from Visual Observations.” Proceedings of the Conference on Robot Learning (London) 9, no. 1 (2022): 80–88."
+          ],
+          [
+            2,
+            "Nguyen, Minh. “How Does a Gripper Adapt to Uneven Contact?” Journal of Visual Computing (London) 3, no. 1 (2016): 20–28."
+          ],
+          [
+            3,
+            "O’Neill, Alex, and Sara García López. “3D Perception in Dense Fields of View.” Journal of Visual Computing (London) 4, no. 1 (2017): 30–38."
+          ],
+          [
+            1,
+            "Vries, Eva de, Minh Nguyen, Alex O’Neill, Sara García López, and Ji-Hoon Lee. “Motion Uncertainty in Low Light.” Journal of Visual Computing (London) 2, no. 1 (2015): 10–18."
+          ],
+          [
+            6,
+            "Zhang, Qiang, Hira Khan, Marie Müller, Jin Kim, and Johannes van der Meer. “Robust Strategies for Unseen Object Categories.” Proceedings of the Conference on Robot Learning (London) 7, no. 1 (2020): 60–68."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "copernicus-publications"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed, D. and Park, J. E.: Scene reconstruction with sparse depth measurements, in: Proceedings of the Conference on Robot Learning, 70–78, 2021."
+          ],
+          [
+            1,
+            "Brown, A.: Learning visual descriptors from noisy observations, Journal of Visual Computing, 2, 10–18, 2015."
+          ],
+          [
+            6,
+            "Chen, W.: Estimating joint stiffness during robot manipulation, in: Proceedings of the Conference on Robot Learning, 60–68, 2020."
+          ],
+          [
+            3,
+            "Harris, D., Tan, G., and Parker, A.: Reliable object tracking under partial occlusion, Journal of Visual Computing, 4, 30–38, 2017."
+          ],
+          [
+            2,
+            "Kim, M. and Harris, D.: Calibration of sensors for mobile manipulators, Journal of Visual Computing, 3, 20–28, 2016."
+          ],
+          [
+            9,
+            "Lee, K., Rossi, M., Brown, A., and Kim, M.: A geometric approach to visual place recognition, in: Proceedings of the Conference on Robot Learning, 90–98, 2023."
+          ],
+          [
+            8,
+            "Park, J. E., Lee, K., and Rossi, M.: Fast adaptation to new objects in cluttered scenes, in: Proceedings of the Conference on Robot Learning, 80–88, 2022."
+          ],
+          [
+            5,
+            "Parker, A., Chen, W., Ahmed, D., Park, J. E., Lee, K., and Rossi, M.: Optimal camera placement for indoor navigation, Journal of Visual Computing, 6, 50–58, 2019."
+          ],
+          [
+            10,
+            "Rossi, M., Brown, A., Kim, M., Harris, D., Tan, G., and Parker, A.: Open world detection using local appearance cues, in: Proceedings of the Conference on Robot Learning, 100–108, 2024."
+          ],
+          [
+            4,
+            "Tan, G., Parker, A., Chen, W., and Ahmed, D.: Learning from texture: A study of surface recognition, Journal of Visual Computing, 5, 40–48, 2018."
+          ]
+        ],
+        "complex": [
+          [
+            4,
+            "García López, S., Lee, J.-H., Zhang, Q., and Khan, H.: Depth completion with a single measurement, Journal of Visual Computing, 5, 40–48, 2018."
+          ],
+          [
+            7,
+            "Khan, H. and Müller, M.: Adaptive grasp selection with uncertain geometry, in: Proceedings of the Conference on Robot Learning, 70–78, 2021."
+          ],
+          [
+            9,
+            "Kim, J., van der Meer, J., and de Vries, E.: Minimal camera setups for reliable object tracking, in: Proceedings of the Conference on Robot Learning, 90–98, 2023."
+          ],
+          [
+            5,
+            "Lee, J.-H., Zhang, Q., and Khan, H.: A survey of control under friction, Journal of Visual Computing, 6, 50–58, 2019."
+          ],
+          [
+            10,
+            "van der Meer, J., de Vries, E., Nguyen, M., and O’Neill, A.: An analysis of sensor drift during long trajectories, in: Proceedings of the Conference on Robot Learning, 100–108, 2024."
+          ],
+          [
+            8,
+            "Müller, M., Kim, J., van der Meer, J., de Vries, E., Nguyen, M., and O’Neill, A.: Estimating robot joint limits from visual observations, in: Proceedings of the Conference on Robot Learning, 80–88, 2022."
+          ],
+          [
+            2,
+            "Nguyen, M.: How does a gripper adapt to uneven contact?, Journal of Visual Computing, 3, 20–28, 2016."
+          ],
+          [
+            3,
+            "O’Neill, A. and García López, S.: 3D perception in dense fields of view, Journal of Visual Computing, 4, 30–38, 2017."
+          ],
+          [
+            1,
+            "de Vries, E., Nguyen, M., O’Neill, A., García López, S., and Lee, J.-H.: Motion uncertainty in low light, Journal of Visual Computing, 2, 10–18, 2015."
+          ],
+          [
+            6,
+            "Zhang, Q., Khan, H., Müller, M., Kim, J., and van der Meer, J.: Robust strategies for unseen object categories, in: Proceedings of the Conference on Robot Learning, 60–68, 2020."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "elsevier-harvard"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed, D., Park, J.E., 2021. Scene reconstruction with sparse depth measurements, in: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 70–78."
+          ],
+          [
+            1,
+            "Brown, A., 2015. Learning visual descriptors from noisy observations. Journal of Visual Computing 2, 10–18."
+          ],
+          [
+            6,
+            "Chen, W., 2020. Estimating joint stiffness during robot manipulation, in: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 60–68."
+          ],
+          [
+            3,
+            "Harris, D., Tan, G., Parker, A., 2017. Reliable object tracking under partial occlusion. Journal of Visual Computing 4, 30–38."
+          ],
+          [
+            2,
+            "Kim, M., Harris, D., 2016. Calibration of sensors for mobile manipulators. Journal of Visual Computing 3, 20–28."
+          ],
+          [
+            9,
+            "Lee, K., Rossi, M., Brown, A., Kim, M., 2023. A geometric approach to visual place recognition, in: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 90–98."
+          ],
+          [
+            8,
+            "Park, J.E., Lee, K., Rossi, M., 2022. Fast adaptation to new objects in cluttered scenes, in: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 80–88."
+          ],
+          [
+            5,
+            "Parker, A., Chen, W., Ahmed, D., Park, J.E., Lee, K., Rossi, M., 2019. Optimal camera placement for indoor navigation. Journal of Visual Computing 6, 50–58."
+          ],
+          [
+            10,
+            "Rossi, M., Brown, A., Kim, M., Harris, D., Tan, G., Parker, A., 2024. Open world detection using local appearance cues, in: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 100–108."
+          ],
+          [
+            4,
+            "Tan, G., Parker, A., Chen, W., Ahmed, D., 2018. Learning from texture: A study of surface recognition. Journal of Visual Computing 5, 40–48."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "de Vries, E., Nguyen, M., O’Neill, A., García López, S., Lee, J.-H., 2015. Motion uncertainty in low light. Journal of Visual Computing 2, 10–18."
+          ],
+          [
+            4,
+            "García López, S., Lee, J.-H., Zhang, Q., Khan, H., 2018. Depth completion with a single measurement. Journal of Visual Computing 5, 40–48."
+          ],
+          [
+            7,
+            "Khan, H., Müller, M., 2021. Adaptive grasp selection with uncertain geometry, in: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 70–78."
+          ],
+          [
+            9,
+            "Kim, J., van der Meer, J., de Vries, E., 2023. Minimal camera setups for reliable object tracking, in: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 90–98."
+          ],
+          [
+            5,
+            "Lee, J.-H., Zhang, Q., Khan, H., 2019. A survey of control under friction. Journal of Visual Computing 6, 50–58."
+          ],
+          [
+            8,
+            "Müller, M., Kim, J., van der Meer, J., de Vries, E., Nguyen, M., O’Neill, A., 2022. Estimating robot joint limits from visual observations, in: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 80–88."
+          ],
+          [
+            2,
+            "Nguyen, M., 2016. How does a gripper adapt to uneven contact? Journal of Visual Computing 3, 20–28."
+          ],
+          [
+            3,
+            "O’Neill, A., García López, S., 2017. 3D perception in dense fields of view. Journal of Visual Computing 4, 30–38."
+          ],
+          [
+            10,
+            "van der Meer, J., de Vries, E., Nguyen, M., O’Neill, A., 2024. An analysis of sensor drift during long trajectories, in: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 100–108."
+          ],
+          [
+            6,
+            "Zhang, Q., Khan, H., Müller, M., Kim, J., van der Meer, J., 2020. Robust strategies for unseen object categories, in: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 60–68."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "elsevier-harvard2"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed, D., Park, J.E., 2021. Scene reconstruction with sparse depth measurements. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 70–78."
+          ],
+          [
+            1,
+            "Brown, A., 2015. Learning visual descriptors from noisy observations. Journal of Visual Computing 2, 10–18."
+          ],
+          [
+            6,
+            "Chen, W., 2020. Estimating joint stiffness during robot manipulation. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 60–68."
+          ],
+          [
+            3,
+            "Harris, D., Tan, G., Parker, A., 2017. Reliable object tracking under partial occlusion. Journal of Visual Computing 4, 30–38."
+          ],
+          [
+            2,
+            "Kim, M., Harris, D., 2016. Calibration of sensors for mobile manipulators. Journal of Visual Computing 3, 20–28."
+          ],
+          [
+            9,
+            "Lee, K., Rossi, M., Brown, A., Kim, M., 2023. A geometric approach to visual place recognition. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 90–98."
+          ],
+          [
+            8,
+            "Park, J.E., Lee, K., Rossi, M., 2022. Fast adaptation to new objects in cluttered scenes. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 80–88."
+          ],
+          [
+            5,
+            "Parker, A., Chen, W., Ahmed, D., Park, J.E., Lee, K., Rossi, M., 2019. Optimal camera placement for indoor navigation. Journal of Visual Computing 6, 50–58."
+          ],
+          [
+            10,
+            "Rossi, M., Brown, A., Kim, M., Harris, D., Tan, G., Parker, A., 2024. Open world detection using local appearance cues. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 100–108."
+          ],
+          [
+            4,
+            "Tan, G., Parker, A., Chen, W., Ahmed, D., 2018. Learning from texture: A study of surface recognition. Journal of Visual Computing 5, 40–48."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "de Vries, E., Nguyen, M., O’Neill, A., García López, S., Lee, J.-H., 2015. Motion uncertainty in low light. Journal of Visual Computing 2, 10–18."
+          ],
+          [
+            4,
+            "García López, S., Lee, J.-H., Zhang, Q., Khan, H., 2018. Depth completion with a single measurement. Journal of Visual Computing 5, 40–48."
+          ],
+          [
+            7,
+            "Khan, H., Müller, M., 2021. Adaptive grasp selection with uncertain geometry. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 70–78."
+          ],
+          [
+            9,
+            "Kim, J., van der Meer, J., de Vries, E., 2023. Minimal camera setups for reliable object tracking. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 90–98."
+          ],
+          [
+            5,
+            "Lee, J.-H., Zhang, Q., Khan, H., 2019. A survey of control under friction. Journal of Visual Computing 6, 50–58."
+          ],
+          [
+            8,
+            "Müller, M., Kim, J., van der Meer, J., de Vries, E., Nguyen, M., O’Neill, A., 2022. Estimating robot joint limits from visual observations. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 80–88."
+          ],
+          [
+            2,
+            "Nguyen, M., 2016. How does a gripper adapt to uneven contact? Journal of Visual Computing 3, 20–28."
+          ],
+          [
+            3,
+            "O’Neill, A., García López, S., 2017. 3D perception in dense fields of view. Journal of Visual Computing 4, 30–38."
+          ],
+          [
+            10,
+            "van der Meer, J., de Vries, E., Nguyen, M., O’Neill, A., 2024. An analysis of sensor drift during long trajectories. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 100–108."
+          ],
+          [
+            6,
+            "Zhang, Q., Khan, H., Müller, M., Kim, J., van der Meer, J., 2020. Robust strategies for unseen object categories. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp. 60–68."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "elsevier-vancouver"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "[1] Brown A. Learning visual descriptors from noisy observations. Journal of Visual Computing 2015;2:10–8."
+          ],
+          [
+            2,
+            "[2] Kim M, Harris D. Calibration of sensors for mobile manipulators. Journal of Visual Computing 2016;3:20–8."
+          ],
+          [
+            3,
+            "[3] Harris D, Tan G, Parker A. Reliable object tracking under partial occlusion. Journal of Visual Computing 2017;4:30–8."
+          ],
+          [
+            4,
+            "[4] Tan G, Parker A, Chen W, Ahmed D. Learning from texture: A study of surface recognition. Journal of Visual Computing 2018;5:40–8."
+          ],
+          [
+            5,
+            "[5] Parker A, Chen W, Ahmed D, Park JE, Lee K, Rossi M. Optimal camera placement for indoor navigation. Journal of Visual Computing 2019;6:50–8."
+          ],
+          [
+            6,
+            "[6] Chen W. Estimating joint stiffness during robot manipulation. Proceedings of the Conference on Robot Learning, vol. 7, London: Example Press; 2020, p. 60–8."
+          ],
+          [
+            7,
+            "[7] Ahmed D, Park JE. Scene reconstruction with sparse depth measurements. Proceedings of the Conference on Robot Learning, vol. 8, London: Example Press; 2021, p. 70–8."
+          ],
+          [
+            8,
+            "[8] Park JE, Lee K, Rossi M. Fast adaptation to new objects in cluttered scenes. Proceedings of the Conference on Robot Learning, vol. 9, London: Example Press; 2022, p. 80–8."
+          ],
+          [
+            9,
+            "[9] Lee K, Rossi M, Brown A, Kim M. A geometric approach to visual place recognition. Proceedings of the Conference on Robot Learning, vol. 10, London: Example Press; 2023, p. 90–8."
+          ],
+          [
+            10,
+            "[10] Rossi M, Brown A, Kim M, Harris D, Tan G, Parker A. Open world detection using local appearance cues. Proceedings of the Conference on Robot Learning, vol. 11, London: Example Press; 2024, p. 100–8."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "[1] de Vries E, Nguyen M, O’Neill A, García López S, Lee J-H. Motion uncertainty in low light. Journal of Visual Computing 2015;2:10–8."
+          ],
+          [
+            2,
+            "[2] Nguyen M. How does a gripper adapt to uneven contact? Journal of Visual Computing 2016;3:20–8."
+          ],
+          [
+            3,
+            "[3] O’Neill A, García López S. 3D perception in dense fields of view. Journal of Visual Computing 2017;4:30–8."
+          ],
+          [
+            4,
+            "[4] García López S, Lee J-H, Zhang Q, Khan H. Depth completion with a single measurement. Journal of Visual Computing 2018;5:40–8."
+          ],
+          [
+            5,
+            "[5] Lee J-H, Zhang Q, Khan H. A survey of control under friction. Journal of Visual Computing 2019;6:50–8."
+          ],
+          [
+            6,
+            "[6] Zhang Q, Khan H, Müller M, Kim J, van der Meer J. Robust strategies for unseen object categories. Proceedings of the Conference on Robot Learning, vol. 7, London: Example Press; 2020, p. 60–8."
+          ],
+          [
+            7,
+            "[7] Khan H, Müller M. Adaptive grasp selection with uncertain geometry. Proceedings of the Conference on Robot Learning, vol. 8, London: Example Press; 2021, p. 70–8."
+          ],
+          [
+            8,
+            "[8] Müller M, Kim J, van der Meer J, de Vries E, Nguyen M, O’Neill A. Estimating robot joint limits from visual observations. Proceedings of the Conference on Robot Learning, vol. 9, London: Example Press; 2022, p. 80–8."
+          ],
+          [
+            9,
+            "[9] Kim J, van der Meer J, de Vries E. Minimal camera setups for reliable object tracking. Proceedings of the Conference on Robot Learning, vol. 10, London: Example Press; 2023, p. 90–8."
+          ],
+          [
+            10,
+            "[10] van der Meer J, de Vries E, Nguyen M, O’Neill A. An analysis of sensor drift during long trajectories. Proceedings of the Conference on Robot Learning, vol. 11, London: Example Press; 2024, p. 100–8."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "elsevier-with-titles"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "[1] A. Brown, Learning visual descriptors from noisy observations, Journal of Visual Computing 2 (2015) 10–18."
+          ],
+          [
+            2,
+            "[2] M. Kim, D. Harris, Calibration of sensors for mobile manipulators, Journal of Visual Computing 3 (2016) 20–28."
+          ],
+          [
+            3,
+            "[3] D. Harris, G. Tan, A. Parker, Reliable object tracking under partial occlusion, Journal of Visual Computing 4 (2017) 30–38."
+          ],
+          [
+            4,
+            "[4] G. Tan, A. Parker, W. Chen, D. Ahmed, Learning from texture: A study of surface recognition, Journal of Visual Computing 5 (2018) 40–48."
+          ],
+          [
+            5,
+            "[5] A. Parker, W. Chen, D. Ahmed, J.E. Park, K. Lee, M. Rossi, Optimal camera placement for indoor navigation, Journal of Visual Computing 6 (2019) 50–58."
+          ],
+          [
+            6,
+            "[6] W. Chen, Estimating joint stiffness during robot manipulation, in: Proceedings of the Conference on Robot Learning, Example Press, London, 2020: pp. 60–68."
+          ],
+          [
+            7,
+            "[7] D. Ahmed, J.E. Park, Scene reconstruction with sparse depth measurements, in: Proceedings of the Conference on Robot Learning, Example Press, London, 2021: pp. 70–78."
+          ],
+          [
+            8,
+            "[8] J.E. Park, K. Lee, M. Rossi, Fast adaptation to new objects in cluttered scenes, in: Proceedings of the Conference on Robot Learning, Example Press, London, 2022: pp. 80–88."
+          ],
+          [
+            9,
+            "[9] K. Lee, M. Rossi, A. Brown, M. Kim, A geometric approach to visual place recognition, in: Proceedings of the Conference on Robot Learning, Example Press, London, 2023: pp. 90–98."
+          ],
+          [
+            10,
+            "[10] M. Rossi, A. Brown, M. Kim, D. Harris, G. Tan, A. Parker, Open world detection using local appearance cues, in: Proceedings of the Conference on Robot Learning, Example Press, London, 2024: pp. 100–108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "[1] E. de Vries, M. Nguyen, A. O’Neill, S. García López, J.-H. Lee, Motion uncertainty in low light, Journal of Visual Computing 2 (2015) 10–18."
+          ],
+          [
+            2,
+            "[2] M. Nguyen, How does a gripper adapt to uneven contact?, Journal of Visual Computing 3 (2016) 20–28."
+          ],
+          [
+            3,
+            "[3] A. O’Neill, S. García López, 3D perception in dense fields of view, Journal of Visual Computing 4 (2017) 30–38."
+          ],
+          [
+            4,
+            "[4] S. García López, J.-H. Lee, Q. Zhang, H. Khan, Depth completion with a single measurement, Journal of Visual Computing 5 (2018) 40–48."
+          ],
+          [
+            5,
+            "[5] J.-H. Lee, Q. Zhang, H. Khan, A survey of control under friction, Journal of Visual Computing 6 (2019) 50–58."
+          ],
+          [
+            6,
+            "[6] Q. Zhang, H. Khan, M. Müller, J. Kim, J. van der Meer, Robust strategies for unseen object categories, in: Proceedings of the Conference on Robot Learning, Example Press, London, 2020: pp. 60–68."
+          ],
+          [
+            7,
+            "[7] H. Khan, M. Müller, Adaptive grasp selection with uncertain geometry, in: Proceedings of the Conference on Robot Learning, Example Press, London, 2021: pp. 70–78."
+          ],
+          [
+            8,
+            "[8] M. Müller, J. Kim, J. van der Meer, E. de Vries, M. Nguyen, A. O’Neill, Estimating robot joint limits from visual observations, in: Proceedings of the Conference on Robot Learning, Example Press, London, 2022: pp. 80–88."
+          ],
+          [
+            9,
+            "[9] J. Kim, J. van der Meer, E. de Vries, Minimal camera setups for reliable object tracking, in: Proceedings of the Conference on Robot Learning, Example Press, London, 2023: pp. 90–98."
+          ],
+          [
+            10,
+            "[10] J. van der Meer, E. de Vries, M. Nguyen, A. O’Neill, An analysis of sensor drift during long trajectories, in: Proceedings of the Conference on Robot Learning, Example Press, London, 2024: pp. 100–108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "harvard-cite-them-right"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed, D. and Park, J.E. (2021) “Scene reconstruction with sparse depth measurements,” Proceedings of the Conference on Robot Learning. London: Example Press, pp. 70–78."
+          ],
+          [
+            1,
+            "Brown, A. (2015) “Learning visual descriptors from noisy observations,” Journal of Visual Computing, 2(1), pp. 10–18."
+          ],
+          [
+            6,
+            "Chen, W. (2020) “Estimating joint stiffness during robot manipulation,” Proceedings of the Conference on Robot Learning. London: Example Press, pp. 60–68."
+          ],
+          [
+            3,
+            "Harris, D., Tan, G. and Parker, A. (2017) “Reliable object tracking under partial occlusion,” Journal of Visual Computing, 4(1), pp. 30–38."
+          ],
+          [
+            2,
+            "Kim, M. and Harris, D. (2016) “Calibration of sensors for mobile manipulators,” Journal of Visual Computing, 3(1), pp. 20–28."
+          ],
+          [
+            9,
+            "Lee, K. et al. (2023) “A geometric approach to visual place recognition,” Proceedings of the Conference on Robot Learning. London: Example Press, pp. 90–98."
+          ],
+          [
+            8,
+            "Park, J.E., Lee, K. and Rossi, M. (2022) “Fast adaptation to new objects in cluttered scenes,” Proceedings of the Conference on Robot Learning. London: Example Press, pp. 80–88."
+          ],
+          [
+            5,
+            "Parker, A. et al. (2019) “Optimal camera placement for indoor navigation,” Journal of Visual Computing, 6(1), pp. 50–58."
+          ],
+          [
+            10,
+            "Rossi, M. et al. (2024) “Open world detection using local appearance cues,” Proceedings of the Conference on Robot Learning. London: Example Press, pp. 100–108."
+          ],
+          [
+            4,
+            "Tan, G. et al. (2018) “Learning from texture: A study of surface recognition,” Journal of Visual Computing, 5(1), pp. 40–48."
+          ]
+        ],
+        "complex": [
+          [
+            4,
+            "García López, S. et al. (2018) “Depth completion with a single measurement,” Journal of Visual Computing, 5(1), pp. 40–48."
+          ],
+          [
+            7,
+            "Khan, H. and Müller, M. (2021) “Adaptive grasp selection with uncertain geometry,” Proceedings of the Conference on Robot Learning. London: Example Press, pp. 70–78."
+          ],
+          [
+            9,
+            "Kim, J., van der Meer, J. and de Vries, E. (2023) “Minimal camera setups for reliable object tracking,” Proceedings of the Conference on Robot Learning. London: Example Press, pp. 90–98."
+          ],
+          [
+            5,
+            "Lee, J.-H., Zhang, Q. and Khan, H. (2019) “A survey of control under friction,” Journal of Visual Computing, 6(1), pp. 50–58."
+          ],
+          [
+            10,
+            "van der Meer, J. et al. (2024) “An analysis of sensor drift during long trajectories,” Proceedings of the Conference on Robot Learning. London: Example Press, pp. 100–108."
+          ],
+          [
+            8,
+            "Müller, M. et al. (2022) “Estimating robot joint limits from visual observations,” Proceedings of the Conference on Robot Learning. London: Example Press, pp. 80–88."
+          ],
+          [
+            2,
+            "Nguyen, M. (2016) “How does a gripper adapt to uneven contact?,” Journal of Visual Computing, 3(1), pp. 20–28."
+          ],
+          [
+            3,
+            "O’Neill, A. and García López, S. (2017) “3D perception in dense fields of view,” Journal of Visual Computing, 4(1), pp. 30–38."
+          ],
+          [
+            1,
+            "de Vries, E. et al. (2015) “Motion uncertainty in low light,” Journal of Visual Computing, 2(1), pp. 10–18."
+          ],
+          [
+            6,
+            "Zhang, Q. et al. (2020) “Robust strategies for unseen object categories,” Proceedings of the Conference on Robot Learning. London: Example Press, pp. 60–68."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "ieee"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "[1] A. Brown, “Learning visual descriptors from noisy observations,” Journal of Visual Computing, vol. 2, no. 1, pp. 10–18, 2015."
+          ],
+          [
+            2,
+            "[2] M. Kim and D. Harris, “Calibration of sensors for mobile manipulators,” Journal of Visual Computing, vol. 3, no. 1, pp. 20–28, 2016."
+          ],
+          [
+            3,
+            "[3] D. Harris, G. Tan, and A. Parker, “Reliable object tracking under partial occlusion,” Journal of Visual Computing, vol. 4, no. 1, pp. 30–38, 2017."
+          ],
+          [
+            4,
+            "[4] G. Tan, A. Parker, W. Chen, and D. Ahmed, “Learning from texture: A study of surface recognition,” Journal of Visual Computing, vol. 5, no. 1, pp. 40–48, 2018."
+          ],
+          [
+            5,
+            "[5] A. Parker, W. Chen, D. Ahmed, J. E. Park, K. Lee, and M. Rossi, “Optimal camera placement for indoor navigation,” Journal of Visual Computing, vol. 6, no. 1, pp. 50–58, 2019."
+          ],
+          [
+            6,
+            "[6] W. Chen, “Estimating joint stiffness during robot manipulation,” in Proceedings of the Conference on Robot Learning, London: Example Press, 2020, pp. 60–68."
+          ],
+          [
+            7,
+            "[7] D. Ahmed and J. E. Park, “Scene reconstruction with sparse depth measurements,” in Proceedings of the Conference on Robot Learning, London: Example Press, 2021, pp. 70–78."
+          ],
+          [
+            8,
+            "[8] J. E. Park, K. Lee, and M. Rossi, “Fast adaptation to new objects in cluttered scenes,” in Proceedings of the Conference on Robot Learning, London: Example Press, 2022, pp. 80–88."
+          ],
+          [
+            9,
+            "[9] K. Lee, M. Rossi, A. Brown, and M. Kim, “A geometric approach to visual place recognition,” in Proceedings of the Conference on Robot Learning, London: Example Press, 2023, pp. 90–98."
+          ],
+          [
+            10,
+            "[10] M. Rossi, A. Brown, M. Kim, D. Harris, G. Tan, and A. Parker, “Open world detection using local appearance cues,” in Proceedings of the Conference on Robot Learning, London: Example Press, 2024, pp. 100–108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "[1] E. de Vries, M. Nguyen, A. O’Neill, S. García López, and J.-H. Lee, “Motion uncertainty in low light,” Journal of Visual Computing, vol. 2, no. 1, pp. 10–18, 2015."
+          ],
+          [
+            2,
+            "[2] M. Nguyen, “How does a gripper adapt to uneven contact?,” Journal of Visual Computing, vol. 3, no. 1, pp. 20–28, 2016."
+          ],
+          [
+            3,
+            "[3] A. O’Neill and S. García López, “3D perception in dense fields of view,” Journal of Visual Computing, vol. 4, no. 1, pp. 30–38, 2017."
+          ],
+          [
+            4,
+            "[4] S. García López, J.-H. Lee, Q. Zhang, and H. Khan, “Depth completion with a single measurement,” Journal of Visual Computing, vol. 5, no. 1, pp. 40–48, 2018."
+          ],
+          [
+            5,
+            "[5] J.-H. Lee, Q. Zhang, and H. Khan, “A survey of control under friction,” Journal of Visual Computing, vol. 6, no. 1, pp. 50–58, 2019."
+          ],
+          [
+            6,
+            "[6] Q. Zhang, H. Khan, M. Müller, J. Kim, and J. van der Meer, “Robust strategies for unseen object categories,” in Proceedings of the Conference on Robot Learning, London: Example Press, 2020, pp. 60–68."
+          ],
+          [
+            7,
+            "[7] H. Khan and M. Müller, “Adaptive grasp selection with uncertain geometry,” in Proceedings of the Conference on Robot Learning, London: Example Press, 2021, pp. 70–78."
+          ],
+          [
+            8,
+            "[8] M. Müller, J. Kim, J. van der Meer, E. de Vries, M. Nguyen, and A. O’Neill, “Estimating robot joint limits from visual observations,” in Proceedings of the Conference on Robot Learning, London: Example Press, 2022, pp. 80–88."
+          ],
+          [
+            9,
+            "[9] J. Kim, J. van der Meer, and E. de Vries, “Minimal camera setups for reliable object tracking,” in Proceedings of the Conference on Robot Learning, London: Example Press, 2023, pp. 90–98."
+          ],
+          [
+            10,
+            "[10] J. van der Meer, E. de Vries, M. Nguyen, and A. O’Neill, “An analysis of sensor drift during long trajectories,” in Proceedings of the Conference on Robot Learning, London: Example Press, 2024, pp. 100–108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "ieee-transactions-on-medical-imaging"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "[1] A. Brown, “Learning visual descriptors from noisy observations,” Journal of Visual Computing, vol. 2, no. 1, pp. 10–18, 2015."
+          ],
+          [
+            2,
+            "[2] M. Kim and D. Harris, “Calibration of sensors for mobile manipulators,” Journal of Visual Computing, vol. 3, no. 1, pp. 20–28, 2016."
+          ],
+          [
+            3,
+            "[3] D. Harris, G. Tan, and A. Parker, “Reliable object tracking under partial occlusion,” Journal of Visual Computing, vol. 4, no. 1, pp. 30–38, 2017."
+          ],
+          [
+            4,
+            "[4] G. Tan, A. Parker, W. Chen, and D. Ahmed, “Learning from texture: A study of surface recognition,” Journal of Visual Computing, vol. 5, no. 1, pp. 40–48, 2018."
+          ],
+          [
+            5,
+            "[5] A. Parker, W. Chen, D. Ahmed, J. E. Park, K. Lee, and M. Rossi, “Optimal camera placement for indoor navigation,” Journal of Visual Computing, vol. 6, no. 1, pp. 50–58, 2019."
+          ],
+          [
+            6,
+            "[6] W. Chen, “Estimating joint stiffness during robot manipulation,” in Proceedings of the Conference on Robot Learning, 2020, vol. 7, no. 1, pp. 60–68."
+          ],
+          [
+            7,
+            "[7] D. Ahmed and J. E. Park, “Scene reconstruction with sparse depth measurements,” in Proceedings of the Conference on Robot Learning, 2021, vol. 8, no. 1, pp. 70–78."
+          ],
+          [
+            8,
+            "[8] J. E. Park, K. Lee, and M. Rossi, “Fast adaptation to new objects in cluttered scenes,” in Proceedings of the Conference on Robot Learning, 2022, vol. 9, no. 1, pp. 80–88."
+          ],
+          [
+            9,
+            "[9] K. Lee, M. Rossi, A. Brown, and M. Kim, “A geometric approach to visual place recognition,” in Proceedings of the Conference on Robot Learning, 2023, vol. 10, no. 1, pp. 90–98."
+          ],
+          [
+            10,
+            "[10] M. Rossi, A. Brown, M. Kim, D. Harris, G. Tan, and A. Parker, “Open world detection using local appearance cues,” in Proceedings of the Conference on Robot Learning, 2024, vol. 11, no. 1, pp. 100–108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "[1] E. de Vries, M. Nguyen, A. O’Neill, S. García López, and J.-H. Lee, “Motion uncertainty in low light,” Journal of Visual Computing, vol. 2, no. 1, pp. 10–18, 2015."
+          ],
+          [
+            2,
+            "[2] M. Nguyen, “How does a gripper adapt to uneven contact?,” Journal of Visual Computing, vol. 3, no. 1, pp. 20–28, 2016."
+          ],
+          [
+            3,
+            "[3] A. O’Neill and S. García López, “3D perception in dense fields of view,” Journal of Visual Computing, vol. 4, no. 1, pp. 30–38, 2017."
+          ],
+          [
+            4,
+            "[4] S. García López, J.-H. Lee, Q. Zhang, and H. Khan, “Depth completion with a single measurement,” Journal of Visual Computing, vol. 5, no. 1, pp. 40–48, 2018."
+          ],
+          [
+            5,
+            "[5] J.-H. Lee, Q. Zhang, and H. Khan, “A survey of control under friction,” Journal of Visual Computing, vol. 6, no. 1, pp. 50–58, 2019."
+          ],
+          [
+            6,
+            "[6] Q. Zhang, H. Khan, M. Müller, J. Kim, and J. van der Meer, “Robust strategies for unseen object categories,” in Proceedings of the Conference on Robot Learning, 2020, vol. 7, no. 1, pp. 60–68."
+          ],
+          [
+            7,
+            "[7] H. Khan and M. Müller, “Adaptive grasp selection with uncertain geometry,” in Proceedings of the Conference on Robot Learning, 2021, vol. 8, no. 1, pp. 70–78."
+          ],
+          [
+            8,
+            "[8] M. Müller, J. Kim, J. van der Meer, E. de Vries, M. Nguyen, and A. O’Neill, “Estimating robot joint limits from visual observations,” in Proceedings of the Conference on Robot Learning, 2022, vol. 9, no. 1, pp. 80–88."
+          ],
+          [
+            9,
+            "[9] J. Kim, J. van der Meer, and E. de Vries, “Minimal camera setups for reliable object tracking,” in Proceedings of the Conference on Robot Learning, 2023, vol. 10, no. 1, pp. 90–98."
+          ],
+          [
+            10,
+            "[10] J. van der Meer, E. de Vries, M. Nguyen, and A. O’Neill, “An analysis of sensor drift during long trajectories,” in Proceedings of the Conference on Robot Learning, 2024, vol. 11, no. 1, pp. 100–108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "mhra-notes"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed, Diana, and Ji Eun Park, “Scene Reconstruction with Sparse Depth Measurements,” Proceedings of the Conference on Robot Learning (London), 8.1 (2021), pp. 70–78"
+          ],
+          [
+            1,
+            "Brown, Anna, “Learning Visual Descriptors from Noisy Observations,” Journal of Visual Computing (London), 2.1 (2015), pp. 10–18"
+          ],
+          [
+            6,
+            "Chen, Wei, “Estimating Joint Stiffness during Robot Manipulation,” Proceedings of the Conference on Robot Learning (London), 7.1 (2020), pp. 60–68"
+          ],
+          [
+            3,
+            "Harris, David, George Tan, and Adam Parker, “Reliable Object Tracking under Partial Occlusion,” Journal of Visual Computing (London), 4.1 (2017), pp. 30–38"
+          ],
+          [
+            2,
+            "Kim, Min, and David Harris, “Calibration of Sensors for Mobile Manipulators,” Journal of Visual Computing (London), 3.1 (2016), pp. 20–28"
+          ],
+          [
+            9,
+            "Lee, Kate, and others, “A Geometric Approach to Visual Place Recognition,” Proceedings of the Conference on Robot Learning (London), 10.1 (2023), pp. 90–98"
+          ],
+          [
+            8,
+            "Park, Ji Eun, Kate Lee, and Mary Rossi, “Fast Adaptation to New Objects in Cluttered Scenes,” Proceedings of the Conference on Robot Learning (London), 9.1 (2022), pp. 80–88"
+          ],
+          [
+            5,
+            "Parker, Adam, and others, “Optimal Camera Placement for Indoor Navigation,” Journal of Visual Computing (London), 6.1 (2019), pp. 50–58"
+          ],
+          [
+            10,
+            "Rossi, Mary, and others, “Open World Detection Using Local Appearance Cues,” Proceedings of the Conference on Robot Learning (London), 11.1 (2024), pp. 100–08"
+          ],
+          [
+            4,
+            "Tan, George, and others, “Learning from Texture: A Study of Surface Recognition,” Journal of Visual Computing (London), 5.1 (2018), pp. 40–48"
+          ]
+        ],
+        "complex": [
+          [
+            4,
+            "García López, Sara, and others, “Depth Completion with a Single Measurement,” Journal of Visual Computing (London), 5.1 (2018), pp. 40–48"
+          ],
+          [
+            7,
+            "Khan, Hira, and Marie Müller, “Adaptive Grasp Selection with Uncertain Geometry,” Proceedings of the Conference on Robot Learning (London), 8.1 (2021), pp. 70–78"
+          ],
+          [
+            9,
+            "Kim, Jin, Johannes van der Meer, and Eva de Vries, “Minimal Camera Setups for Reliable Object Tracking,” Proceedings of the Conference on Robot Learning (London), 10.1 (2023), pp. 90–98"
+          ],
+          [
+            5,
+            "Lee, Ji-Hoon, Qiang Zhang, and Hira Khan, “A Survey of Control under Friction,” Journal of Visual Computing (London), 6.1 (2019), pp. 50–58"
+          ],
+          [
+            10,
+            "Meer, Johannes van der, and others, “An Analysis of Sensor Drift during Long Trajectories,” Proceedings of the Conference on Robot Learning (London), 11.1 (2024), pp. 100–08"
+          ],
+          [
+            8,
+            "Müller, Marie, and others, “Estimating Robot Joint Limits from Visual Observations,” Proceedings of the Conference on Robot Learning (London), 9.1 (2022), pp. 80–88"
+          ],
+          [
+            2,
+            "Nguyen, Minh, “How Does a Gripper Adapt to Uneven Contact?,” Journal of Visual Computing (London), 3.1 (2016), pp. 20–28"
+          ],
+          [
+            3,
+            "O’Neill, Alex, and Sara García López, “3D Perception in Dense Fields of View,” Journal of Visual Computing (London), 4.1 (2017), pp. 30–38"
+          ],
+          [
+            1,
+            "Vries, Eva de, and others, “Motion Uncertainty in Low Light,” Journal of Visual Computing (London), 2.1 (2015), pp. 10–18"
+          ],
+          [
+            6,
+            "Zhang, Qiang, and others, “Robust Strategies for Unseen Object Categories,” Proceedings of the Conference on Robot Learning (London), 7.1 (2020), pp. 60–68"
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "modern-language-association"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed, Diana, and Ji Eun Park. “Scene Reconstruction with Sparse Depth Measurements.” Proceedings of the Conference on Robot Learning [London], vol. 8, no. 1, 2021, pp. 70–78."
+          ],
+          [
+            1,
+            "Brown, Anna. “Learning Visual Descriptors from Noisy Observations.” Journal of Visual Computing [London], vol. 2, no. 1, 2015, pp. 10–18."
+          ],
+          [
+            6,
+            "Chen, Wei. “Estimating Joint Stiffness during Robot Manipulation.” Proceedings of the Conference on Robot Learning [London], vol. 7, no. 1, 2020, pp. 60–68."
+          ],
+          [
+            3,
+            "Harris, David, et al. “Reliable Object Tracking under Partial Occlusion.” Journal of Visual Computing [London], vol. 4, no. 1, 2017, pp. 30–38."
+          ],
+          [
+            2,
+            "Kim, Min, and David Harris. “Calibration of Sensors for Mobile Manipulators.” Journal of Visual Computing [London], vol. 3, no. 1, 2016, pp. 20–28."
+          ],
+          [
+            9,
+            "Lee, Kate, et al. “A Geometric Approach to Visual Place Recognition.” Proceedings of the Conference on Robot Learning [London], vol. 10, no. 1, 2023, pp. 90–98."
+          ],
+          [
+            8,
+            "Park, Ji Eun, et al. “Fast Adaptation to New Objects in Cluttered Scenes.” Proceedings of the Conference on Robot Learning [London], vol. 9, no. 1, 2022, pp. 80–88."
+          ],
+          [
+            5,
+            "Parker, Adam, et al. “Optimal Camera Placement for Indoor Navigation.” Journal of Visual Computing [London], vol. 6, no. 1, 2019, pp. 50–58."
+          ],
+          [
+            10,
+            "Rossi, Mary, et al. “Open World Detection Using Local Appearance Cues.” Proceedings of the Conference on Robot Learning [London], vol. 11, no. 1, 2024, pp. 100–08."
+          ],
+          [
+            4,
+            "Tan, George, et al. “Learning from Texture: A Study of Surface Recognition.” Journal of Visual Computing [London], vol. 5, no. 1, 2018, pp. 40–48."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "de Vries, Eva, et al. “Motion Uncertainty in Low Light.” Journal of Visual Computing [London], vol. 2, no. 1, 2015, pp. 10–18."
+          ],
+          [
+            4,
+            "García López, Sara, et al. “Depth Completion with a Single Measurement.” Journal of Visual Computing [London], vol. 5, no. 1, 2018, pp. 40–48."
+          ],
+          [
+            7,
+            "Khan, Hira, and Marie Müller. “Adaptive Grasp Selection with Uncertain Geometry.” Proceedings of the Conference on Robot Learning [London], vol. 8, no. 1, 2021, pp. 70–78."
+          ],
+          [
+            9,
+            "Kim, Jin, et al. “Minimal Camera Setups for Reliable Object Tracking.” Proceedings of the Conference on Robot Learning [London], vol. 10, no. 1, 2023, pp. 90–98."
+          ],
+          [
+            5,
+            "Lee, Ji-Hoon, et al. “A Survey of Control under Friction.” Journal of Visual Computing [London], vol. 6, no. 1, 2019, pp. 50–58."
+          ],
+          [
+            8,
+            "Müller, Marie, et al. “Estimating Robot Joint Limits from Visual Observations.” Proceedings of the Conference on Robot Learning [London], vol. 9, no. 1, 2022, pp. 80–88."
+          ],
+          [
+            2,
+            "Nguyen, Minh. “How Does a Gripper Adapt to Uneven Contact?” Journal of Visual Computing [London], vol. 3, no. 1, 2016, pp. 20–28."
+          ],
+          [
+            3,
+            "O’Neill, Alex, and Sara García López. “3D Perception in Dense Fields of View.” Journal of Visual Computing [London], vol. 4, no. 1, 2017, pp. 30–38."
+          ],
+          [
+            10,
+            "van der Meer, Johannes, et al. “An Analysis of Sensor Drift during Long Trajectories.” Proceedings of the Conference on Robot Learning [London], vol. 11, no. 1, 2024, pp. 100–08."
+          ],
+          [
+            6,
+            "Zhang, Qiang, et al. “Robust Strategies for Unseen Object Categories.” Proceedings of the Conference on Robot Learning [London], vol. 7, no. 1, 2020, pp. 60–68."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "national-science-foundation-grant-proposals"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1. Brown A (2015) Learning visual descriptors from noisy observations. Journal of Visual Computing, 2(1):10–18."
+          ],
+          [
+            2,
+            "2. Kim M, Harris D (2016) Calibration of sensors for mobile manipulators. Journal of Visual Computing, 3(1):20–28."
+          ],
+          [
+            3,
+            "3. Harris D, Tan G, Parker A (2017) Reliable object tracking under partial occlusion. Journal of Visual Computing, 4(1):30–38."
+          ],
+          [
+            4,
+            "4. Tan G, Parker A, Chen W, Ahmed D (2018) Learning from texture: A study of surface recognition. Journal of Visual Computing, 5(1):40–48."
+          ],
+          [
+            5,
+            "5. Parker A, Chen W, Ahmed D, Park JE, Lee K, Rossi M (2019) Optimal camera placement for indoor navigation. Journal of Visual Computing, 6(1):50–58."
+          ],
+          [
+            6,
+            "6. Chen W (2020) Estimating joint stiffness during robot manipulation. Proceedings of the Conference on Robot Learning, 7(1):60–68."
+          ],
+          [
+            7,
+            "7. Ahmed D, Park JE (2021) Scene reconstruction with sparse depth measurements. Proceedings of the Conference on Robot Learning, 8(1):70–78."
+          ],
+          [
+            8,
+            "8. Park JE, Lee K, Rossi M (2022) Fast adaptation to new objects in cluttered scenes. Proceedings of the Conference on Robot Learning, 9(1):80–88."
+          ],
+          [
+            9,
+            "9. Lee K, Rossi M, Brown A, Kim M (2023) A geometric approach to visual place recognition. Proceedings of the Conference on Robot Learning, 10(1):90–98."
+          ],
+          [
+            10,
+            "10. Rossi M, Brown A, Kim M, Harris D, Tan G, Parker A (2024) Open world detection using local appearance cues. Proceedings of the Conference on Robot Learning, 11(1):100–108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1. Vries E de, Nguyen M, O’Neill A, García López S, Lee J-H (2015) Motion uncertainty in low light. Journal of Visual Computing, 2(1):10–18."
+          ],
+          [
+            2,
+            "2. Nguyen M (2016) How does a gripper adapt to uneven contact? Journal of Visual Computing, 3(1):20–28."
+          ],
+          [
+            3,
+            "3. O’Neill A, García López S (2017) 3D perception in dense fields of view. Journal of Visual Computing, 4(1):30–38."
+          ],
+          [
+            4,
+            "4. García López S, Lee J-H, Zhang Q, Khan H (2018) Depth completion with a single measurement. Journal of Visual Computing, 5(1):40–48."
+          ],
+          [
+            5,
+            "5. Lee J-H, Zhang Q, Khan H (2019) A survey of control under friction. Journal of Visual Computing, 6(1):50–58."
+          ],
+          [
+            6,
+            "6. Zhang Q, Khan H, Müller M, Kim J, Meer J van der (2020) Robust strategies for unseen object categories. Proceedings of the Conference on Robot Learning, 7(1):60–68."
+          ],
+          [
+            7,
+            "7. Khan H, Müller M (2021) Adaptive grasp selection with uncertain geometry. Proceedings of the Conference on Robot Learning, 8(1):70–78."
+          ],
+          [
+            8,
+            "8. Müller M, Kim J, Meer J van der, Vries E de, Nguyen M, O’Neill A (2022) Estimating robot joint limits from visual observations. Proceedings of the Conference on Robot Learning, 9(1):80–88."
+          ],
+          [
+            9,
+            "9. Kim J, Meer J van der, Vries E de (2023) Minimal camera setups for reliable object tracking. Proceedings of the Conference on Robot Learning, 10(1):90–98."
+          ],
+          [
+            10,
+            "10. Meer J van der, Vries E de, Nguyen M, O’Neill A (2024) An analysis of sensor drift during long trajectories. Proceedings of the Conference on Robot Learning, 11(1):100–108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "nature",
+        "nature-brackets"
+      ],
+      "aliases": [
+        "nature-communications",
+        "scientific-reports"
+      ],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1. Brown, A. Learning visual descriptors from noisy observations. Journal of Visual Computing 2, 10–18 (2015)."
+          ],
+          [
+            2,
+            "2. Kim, M. & Harris, D. Calibration of sensors for mobile manipulators. Journal of Visual Computing 3, 20–28 (2016)."
+          ],
+          [
+            3,
+            "3. Harris, D., Tan, G. & Parker, A. Reliable object tracking under partial occlusion. Journal of Visual Computing 4, 30–38 (2017)."
+          ],
+          [
+            4,
+            "4. Tan, G., Parker, A., Chen, W. & Ahmed, D. Learning from texture: A study of surface recognition. Journal of Visual Computing 5, 40–48 (2018)."
+          ],
+          [
+            5,
+            "5. Parker, A. et al. Optimal camera placement for indoor navigation. Journal of Visual Computing 6, 50–58 (2019)."
+          ],
+          [
+            6,
+            "6. Chen, W. Estimating joint stiffness during robot manipulation. in Proceedings of the Conference on Robot Learning vol. 7 60–68 (Example Press, London, 2020)."
+          ],
+          [
+            7,
+            "7. Ahmed, D. & Park, J. E. Scene reconstruction with sparse depth measurements. in Proceedings of the Conference on Robot Learning vol. 8 70–78 (Example Press, London, 2021)."
+          ],
+          [
+            8,
+            "8. Park, J. E., Lee, K. & Rossi, M. Fast adaptation to new objects in cluttered scenes. in Proceedings of the Conference on Robot Learning vol. 9 80–88 (Example Press, London, 2022)."
+          ],
+          [
+            9,
+            "9. Lee, K., Rossi, M., Brown, A. & Kim, M. A geometric approach to visual place recognition. in Proceedings of the Conference on Robot Learning vol. 10 90–98 (Example Press, London, 2023)."
+          ],
+          [
+            10,
+            "10. Rossi, M. et al. Open world detection using local appearance cues. in Proceedings of the Conference on Robot Learning vol. 11 100–108 (Example Press, London, 2024)."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1. de Vries, E., Nguyen, M., O’Neill, A., García López, S. & Lee, J.-H. Motion uncertainty in low light. Journal of Visual Computing 2, 10–18 (2015)."
+          ],
+          [
+            2,
+            "2. Nguyen, M. How does a gripper adapt to uneven contact? Journal of Visual Computing 3, 20–28 (2016)."
+          ],
+          [
+            3,
+            "3. O’Neill, A. & García López, S. 3D perception in dense fields of view. Journal of Visual Computing 4, 30–38 (2017)."
+          ],
+          [
+            4,
+            "4. García López, S., Lee, J.-H., Zhang, Q. & Khan, H. Depth completion with a single measurement. Journal of Visual Computing 5, 40–48 (2018)."
+          ],
+          [
+            5,
+            "5. Lee, J.-H., Zhang, Q. & Khan, H. A survey of control under friction. Journal of Visual Computing 6, 50–58 (2019)."
+          ],
+          [
+            6,
+            "6. Zhang, Q., Khan, H., Müller, M., Kim, J. & van der Meer, J. Robust strategies for unseen object categories. in Proceedings of the Conference on Robot Learning vol. 7 60–68 (Example Press, London, 2020)."
+          ],
+          [
+            7,
+            "7. Khan, H. & Müller, M. Adaptive grasp selection with uncertain geometry. in Proceedings of the Conference on Robot Learning vol. 8 70–78 (Example Press, London, 2021)."
+          ],
+          [
+            8,
+            "8. Müller, M. et al. Estimating robot joint limits from visual observations. in Proceedings of the Conference on Robot Learning vol. 9 80–88 (Example Press, London, 2022)."
+          ],
+          [
+            9,
+            "9. Kim, J., van der Meer, J. & de Vries, E. Minimal camera setups for reliable object tracking. in Proceedings of the Conference on Robot Learning vol. 10 90–98 (Example Press, London, 2023)."
+          ],
+          [
+            10,
+            "10. van der Meer, J., de Vries, E., Nguyen, M. & O’Neill, A. An analysis of sensor drift during long trajectories. in Proceedings of the Conference on Robot Learning vol. 11 100–108 (Example Press, London, 2024)."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "nlm-citation-sequence"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1. Brown A. Learning visual descriptors from noisy observations. Journal of Visual Computing. 2015;2(1):10–8."
+          ],
+          [
+            2,
+            "2. Kim M, Harris D. Calibration of sensors for mobile manipulators. Journal of Visual Computing. 2016;3(1):20–8."
+          ],
+          [
+            3,
+            "3. Harris D, Tan G, Parker A. Reliable object tracking under partial occlusion. Journal of Visual Computing. 2017;4(1):30–8."
+          ],
+          [
+            4,
+            "4. Tan G, Parker A, Chen W, Ahmed D. Learning from texture: A study of surface recognition. Journal of Visual Computing. 2018;5(1):40–8."
+          ],
+          [
+            5,
+            "5. Parker A, Chen W, Ahmed D, Park JE, Lee K, Rossi M. Optimal camera placement for indoor navigation. Journal of Visual Computing. 2019;6(1):50–8."
+          ],
+          [
+            6,
+            "6. Chen W. Estimating joint stiffness during robot manipulation. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2020. p. 60–8."
+          ],
+          [
+            7,
+            "7. Ahmed D, Park JE. Scene reconstruction with sparse depth measurements. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2021. p. 70–8."
+          ],
+          [
+            8,
+            "8. Park JE, Lee K, Rossi M. Fast adaptation to new objects in cluttered scenes. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2022. p. 80–8."
+          ],
+          [
+            9,
+            "9. Lee K, Rossi M, Brown A, Kim M. A geometric approach to visual place recognition. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2023. p. 90–8."
+          ],
+          [
+            10,
+            "10. Rossi M, Brown A, Kim M, Harris D, Tan G, Parker A. Open world detection using local appearance cues. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2024. p. 100–8."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1. de Vries E, Nguyen M, O’Neill A, García López S, Lee JH. Motion uncertainty in low light. Journal of Visual Computing. 2015;2(1):10–8."
+          ],
+          [
+            2,
+            "2. Nguyen M. How does a gripper adapt to uneven contact? Journal of Visual Computing. 2016;3(1):20–8."
+          ],
+          [
+            3,
+            "3. O’Neill A, García López S. 3D perception in dense fields of view. Journal of Visual Computing. 2017;4(1):30–8."
+          ],
+          [
+            4,
+            "4. García López S, Lee JH, Zhang Q, Khan H. Depth completion with a single measurement. Journal of Visual Computing. 2018;5(1):40–8."
+          ],
+          [
+            5,
+            "5. Lee JH, Zhang Q, Khan H. A survey of control under friction. Journal of Visual Computing. 2019;6(1):50–8."
+          ],
+          [
+            6,
+            "6. Zhang Q, Khan H, Müller M, Kim J, van der Meer J. Robust strategies for unseen object categories. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2020. p. 60–8."
+          ],
+          [
+            7,
+            "7. Khan H, Müller M. Adaptive grasp selection with uncertain geometry. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2021. p. 70–8."
+          ],
+          [
+            8,
+            "8. Müller M, Kim J, van der Meer J, de Vries E, Nguyen M, O’Neill A. Estimating robot joint limits from visual observations. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2022. p. 80–8."
+          ],
+          [
+            9,
+            "9. Kim J, van der Meer J, de Vries E. Minimal camera setups for reliable object tracking. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2023. p. 90–8."
+          ],
+          [
+            10,
+            "10. van der Meer J, de Vries E, Nguyen M, O’Neill A. An analysis of sensor drift during long trajectories. In: Proceedings of the Conference on Robot Learning. London: Example Press; 2024. p. 100–8."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "plos"
+      ],
+      "aliases": [
+        "plos-one"
+      ],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1. Brown A. Learning visual descriptors from noisy observations. Journal of Visual Computing. 2015;2: 10–18."
+          ],
+          [
+            2,
+            "2. Kim M, Harris D. Calibration of sensors for mobile manipulators. Journal of Visual Computing. 2016;3: 20–28."
+          ],
+          [
+            3,
+            "3. Harris D, Tan G, Parker A. Reliable object tracking under partial occlusion. Journal of Visual Computing. 2017;4: 30–38."
+          ],
+          [
+            4,
+            "4. Tan G, Parker A, Chen W, Ahmed D. Learning from texture: A study of surface recognition. Journal of Visual Computing. 2018;5: 40–48."
+          ],
+          [
+            5,
+            "5. Parker A, Chen W, Ahmed D, Park JE, Lee K, Rossi M. Optimal camera placement for indoor navigation. Journal of Visual Computing. 2019;6: 50–58."
+          ],
+          [
+            6,
+            "6. Chen W. Estimating joint stiffness during robot manipulation. Proceedings of the Conference on Robot Learning. London: Example Press; 2020. pp. 60–68."
+          ],
+          [
+            7,
+            "7. Ahmed D, Park JE. Scene reconstruction with sparse depth measurements. Proceedings of the Conference on Robot Learning. London: Example Press; 2021. pp. 70–78."
+          ],
+          [
+            8,
+            "8. Park JE, Lee K, Rossi M. Fast adaptation to new objects in cluttered scenes. Proceedings of the Conference on Robot Learning. London: Example Press; 2022. pp. 80–88."
+          ],
+          [
+            9,
+            "9. Lee K, Rossi M, Brown A, Kim M. A geometric approach to visual place recognition. Proceedings of the Conference on Robot Learning. London: Example Press; 2023. pp. 90–98."
+          ],
+          [
+            10,
+            "10. Rossi M, Brown A, Kim M, Harris D, Tan G, Parker A. Open world detection using local appearance cues. Proceedings of the Conference on Robot Learning. London: Example Press; 2024. pp. 100–108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1. de Vries E, Nguyen M, O’Neill A, García López S, Lee J-H. Motion uncertainty in low light. Journal of Visual Computing. 2015;2: 10–18."
+          ],
+          [
+            2,
+            "2. Nguyen M. How does a gripper adapt to uneven contact? Journal of Visual Computing. 2016;3: 20–28."
+          ],
+          [
+            3,
+            "3. O’Neill A, García López S. 3D perception in dense fields of view. Journal of Visual Computing. 2017;4: 30–38."
+          ],
+          [
+            4,
+            "4. García López S, Lee J-H, Zhang Q, Khan H. Depth completion with a single measurement. Journal of Visual Computing. 2018;5: 40–48."
+          ],
+          [
+            5,
+            "5. Lee J-H, Zhang Q, Khan H. A survey of control under friction. Journal of Visual Computing. 2019;6: 50–58."
+          ],
+          [
+            6,
+            "6. Zhang Q, Khan H, Müller M, Kim J, van der Meer J. Robust strategies for unseen object categories. Proceedings of the Conference on Robot Learning. London: Example Press; 2020. pp. 60–68."
+          ],
+          [
+            7,
+            "7. Khan H, Müller M. Adaptive grasp selection with uncertain geometry. Proceedings of the Conference on Robot Learning. London: Example Press; 2021. pp. 70–78."
+          ],
+          [
+            8,
+            "8. Müller M, Kim J, van der Meer J, de Vries E, Nguyen M, O’Neill A. Estimating robot joint limits from visual observations. Proceedings of the Conference on Robot Learning. London: Example Press; 2022. pp. 80–88."
+          ],
+          [
+            9,
+            "9. Kim J, van der Meer J, de Vries E. Minimal camera setups for reliable object tracking. Proceedings of the Conference on Robot Learning. London: Example Press; 2023. pp. 90–98."
+          ],
+          [
+            10,
+            "10. van der Meer J, de Vries E, Nguyen M, O’Neill A. An analysis of sensor drift during long trajectories. Proceedings of the Conference on Robot Learning. London: Example Press; 2024. pp. 100–108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "pnas"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1. A. Brown, Learning visual descriptors from noisy observations. Journal of Visual Computing 2, 10–18 (2015)."
+          ],
+          [
+            2,
+            "2. M. Kim, D. Harris, Calibration of sensors for mobile manipulators. Journal of Visual Computing 3, 20–28 (2016)."
+          ],
+          [
+            3,
+            "3. D. Harris, G. Tan, A. Parker, Reliable object tracking under partial occlusion. Journal of Visual Computing 4, 30–38 (2017)."
+          ],
+          [
+            4,
+            "4. G. Tan, A. Parker, W. Chen, D. Ahmed, Learning from texture: A study of surface recognition. Journal of Visual Computing 5, 40–48 (2018)."
+          ],
+          [
+            5,
+            "5. A. Parker, et al., Optimal camera placement for indoor navigation. Journal of Visual Computing 6, 50–58 (2019)."
+          ],
+          [
+            6,
+            "6. W. Chen, Estimating joint stiffness during robot manipulation in Proceedings of the Conference on Robot Learning, (Example Press, 2020), pp. 60–68."
+          ],
+          [
+            7,
+            "7. D. Ahmed, J. E. Park, Scene reconstruction with sparse depth measurements in Proceedings of the Conference on Robot Learning, (Example Press, 2021), pp. 70–78."
+          ],
+          [
+            8,
+            "8. J. E. Park, K. Lee, M. Rossi, Fast adaptation to new objects in cluttered scenes in Proceedings of the Conference on Robot Learning, (Example Press, 2022), pp. 80–88."
+          ],
+          [
+            9,
+            "9. K. Lee, M. Rossi, A. Brown, M. Kim, A geometric approach to visual place recognition in Proceedings of the Conference on Robot Learning, (Example Press, 2023), pp. 90–98."
+          ],
+          [
+            10,
+            "10. M. Rossi, et al., Open world detection using local appearance cues in Proceedings of the Conference on Robot Learning, (Example Press, 2024), pp. 100–108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1. E. de Vries, M. Nguyen, A. O’Neill, S. García López, J.-H. Lee, Motion uncertainty in low light. Journal of Visual Computing 2, 10–18 (2015)."
+          ],
+          [
+            2,
+            "2. M. Nguyen, How does a gripper adapt to uneven contact? Journal of Visual Computing 3, 20–28 (2016)."
+          ],
+          [
+            3,
+            "3. A. O’Neill, S. García López, 3D perception in dense fields of view. Journal of Visual Computing 4, 30–38 (2017)."
+          ],
+          [
+            4,
+            "4. S. García López, J.-H. Lee, Q. Zhang, H. Khan, Depth completion with a single measurement. Journal of Visual Computing 5, 40–48 (2018)."
+          ],
+          [
+            5,
+            "5. J.-H. Lee, Q. Zhang, H. Khan, A survey of control under friction. Journal of Visual Computing 6, 50–58 (2019)."
+          ],
+          [
+            6,
+            "6. Q. Zhang, H. Khan, M. Müller, J. Kim, J. van der Meer, Robust strategies for unseen object categories in Proceedings of the Conference on Robot Learning, (Example Press, 2020), pp. 60–68."
+          ],
+          [
+            7,
+            "7. H. Khan, M. Müller, Adaptive grasp selection with uncertain geometry in Proceedings of the Conference on Robot Learning, (Example Press, 2021), pp. 70–78."
+          ],
+          [
+            8,
+            "8. M. Müller, et al., Estimating robot joint limits from visual observations in Proceedings of the Conference on Robot Learning, (Example Press, 2022), pp. 80–88."
+          ],
+          [
+            9,
+            "9. J. Kim, J. van der Meer, E. de Vries, Minimal camera setups for reliable object tracking in Proceedings of the Conference on Robot Learning, (Example Press, 2023), pp. 90–98."
+          ],
+          [
+            10,
+            "10. J. van der Meer, E. de Vries, M. Nguyen, A. O’Neill, An analysis of sensor drift during long trajectories in Proceedings of the Conference on Robot Learning, (Example Press, 2024), pp. 100–108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "royal-society-of-chemistry"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1 A. Brown, Journal of Visual Computing, 2015, 2, 10–18."
+          ],
+          [
+            2,
+            "2 M. Kim and D. Harris, Journal of Visual Computing, 2016, 3, 20–28."
+          ],
+          [
+            3,
+            "3 D. Harris, G. Tan and A. Parker, Journal of Visual Computing, 2017, 4, 30–38."
+          ],
+          [
+            4,
+            "4 G. Tan, A. Parker, W. Chen and D. Ahmed, Journal of Visual Computing, 2018, 5, 40–48."
+          ],
+          [
+            5,
+            "5 A. Parker, W. Chen, D. Ahmed, J. E. Park, K. Lee and M. Rossi, Journal of Visual Computing, 2019, 6, 50–58."
+          ],
+          [
+            6,
+            "6 W. Chen, in Proceedings of the Conference on Robot Learning, Example Press, London, 2020, vol. 7, pp. 60–68."
+          ],
+          [
+            7,
+            "7 D. Ahmed and J. E. Park, in Proceedings of the Conference on Robot Learning, Example Press, London, 2021, vol. 8, pp. 70–78."
+          ],
+          [
+            8,
+            "8 J. E. Park, K. Lee and M. Rossi, in Proceedings of the Conference on Robot Learning, Example Press, London, 2022, vol. 9, pp. 80–88."
+          ],
+          [
+            9,
+            "9 K. Lee, M. Rossi, A. Brown and M. Kim, in Proceedings of the Conference on Robot Learning, Example Press, London, 2023, vol. 10, pp. 90–98."
+          ],
+          [
+            10,
+            "10 M. Rossi, A. Brown, M. Kim, D. Harris, G. Tan and A. Parker, in Proceedings of the Conference on Robot Learning, Example Press, London, 2024, vol. 11, pp. 100–108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1 E. de Vries, M. Nguyen, A. O’Neill, S. García López and J.-H. Lee, Journal of Visual Computing, 2015, 2, 10–18."
+          ],
+          [
+            2,
+            "2 M. Nguyen, Journal of Visual Computing, 2016, 3, 20–28."
+          ],
+          [
+            3,
+            "3 A. O’Neill and S. García López, Journal of Visual Computing, 2017, 4, 30–38."
+          ],
+          [
+            4,
+            "4 S. García López, J.-H. Lee, Q. Zhang and H. Khan, Journal of Visual Computing, 2018, 5, 40–48."
+          ],
+          [
+            5,
+            "5 J.-H. Lee, Q. Zhang and H. Khan, Journal of Visual Computing, 2019, 6, 50–58."
+          ],
+          [
+            6,
+            "6 Q. Zhang, H. Khan, M. Müller, J. Kim and J. van der Meer, in Proceedings of the Conference on Robot Learning, Example Press, London, 2020, vol. 7, pp. 60–68."
+          ],
+          [
+            7,
+            "7 H. Khan and M. Müller, in Proceedings of the Conference on Robot Learning, Example Press, London, 2021, vol. 8, pp. 70–78."
+          ],
+          [
+            8,
+            "8 M. Müller, J. Kim, J. van der Meer, E. de Vries, M. Nguyen and A. O’Neill, in Proceedings of the Conference on Robot Learning, Example Press, London, 2022, vol. 9, pp. 80–88."
+          ],
+          [
+            9,
+            "9 J. Kim, J. van der Meer and E. de Vries, in Proceedings of the Conference on Robot Learning, Example Press, London, 2023, vol. 10, pp. 90–98."
+          ],
+          [
+            10,
+            "10 J. van der Meer, E. de Vries, M. Nguyen and A. O’Neill, in Proceedings of the Conference on Robot Learning, Example Press, London, 2024, vol. 11, pp. 100–108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "science"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1. A. Brown, Learning visual descriptors from noisy observations. Journal of Visual Computing 2, 10–18 (2015)."
+          ],
+          [
+            2,
+            "2. M. Kim, D. Harris, Calibration of sensors for mobile manipulators. Journal of Visual Computing 3, 20–28 (2016)."
+          ],
+          [
+            3,
+            "3. D. Harris, G. Tan, A. Parker, Reliable object tracking under partial occlusion. Journal of Visual Computing 4, 30–38 (2017)."
+          ],
+          [
+            4,
+            "4. G. Tan, A. Parker, W. Chen, D. Ahmed, Learning from texture: A study of surface recognition. Journal of Visual Computing 5, 40–48 (2018)."
+          ],
+          [
+            5,
+            "5. A. Parker, W. Chen, D. Ahmed, J. E. Park, K. Lee, M. Rossi, Optimal camera placement for indoor navigation. Journal of Visual Computing 6, 50–58 (2019)."
+          ],
+          [
+            6,
+            "6. W. Chen, “Estimating joint stiffness during robot manipulation” in Proceedings of the Conference on Robot Learning (Example Press, London, 2020)vol. 7, pp. 60–68."
+          ],
+          [
+            7,
+            "7. D. Ahmed, J. E. Park, “Scene reconstruction with sparse depth measurements” in Proceedings of the Conference on Robot Learning (Example Press, London, 2021)vol. 8, pp. 70–78."
+          ],
+          [
+            8,
+            "8. J. E. Park, K. Lee, M. Rossi, “Fast adaptation to new objects in cluttered scenes” in Proceedings of the Conference on Robot Learning (Example Press, London, 2022)vol. 9, pp. 80–88."
+          ],
+          [
+            9,
+            "9. K. Lee, M. Rossi, A. Brown, M. Kim, “A geometric approach to visual place recognition” in Proceedings of the Conference on Robot Learning (Example Press, London, 2023)vol. 10, pp. 90–98."
+          ],
+          [
+            10,
+            "10. M. Rossi, A. Brown, M. Kim, D. Harris, G. Tan, A. Parker, “Open world detection using local appearance cues” in Proceedings of the Conference on Robot Learning (Example Press, London, 2024)vol. 11, pp. 100–108."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1. E. de Vries, M. Nguyen, A. O’Neill, S. García López, J.-H. Lee, Motion uncertainty in low light. Journal of Visual Computing 2, 10–18 (2015)."
+          ],
+          [
+            2,
+            "2. M. Nguyen, How does a gripper adapt to uneven contact? Journal of Visual Computing 3, 20–28 (2016)."
+          ],
+          [
+            3,
+            "3. A. O’Neill, S. García López, 3D perception in dense fields of view. Journal of Visual Computing 4, 30–38 (2017)."
+          ],
+          [
+            4,
+            "4. S. García López, J.-H. Lee, Q. Zhang, H. Khan, Depth completion with a single measurement. Journal of Visual Computing 5, 40–48 (2018)."
+          ],
+          [
+            5,
+            "5. J.-H. Lee, Q. Zhang, H. Khan, A survey of control under friction. Journal of Visual Computing 6, 50–58 (2019)."
+          ],
+          [
+            6,
+            "6. Q. Zhang, H. Khan, M. Müller, J. Kim, J. van der Meer, “Robust strategies for unseen object categories” in Proceedings of the Conference on Robot Learning (Example Press, London, 2020)vol. 7, pp. 60–68."
+          ],
+          [
+            7,
+            "7. H. Khan, M. Müller, “Adaptive grasp selection with uncertain geometry” in Proceedings of the Conference on Robot Learning (Example Press, London, 2021)vol. 8, pp. 70–78."
+          ],
+          [
+            8,
+            "8. M. Müller, J. Kim, J. van der Meer, E. de Vries, M. Nguyen, A. O’Neill, “Estimating robot joint limits from visual observations” in Proceedings of the Conference on Robot Learning (Example Press, London, 2022)vol. 9, pp. 80–88."
+          ],
+          [
+            9,
+            "9. J. Kim, J. van der Meer, E. de Vries, “Minimal camera setups for reliable object tracking” in Proceedings of the Conference on Robot Learning (Example Press, London, 2023)vol. 10, pp. 90–98."
+          ],
+          [
+            10,
+            "10. J. van der Meer, E. de Vries, M. Nguyen, A. O’Neill, “An analysis of sensor drift during long trajectories” in Proceedings of the Conference on Robot Learning (Example Press, London, 2024)vol. 11, pp. 100–108."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "springer-basic-author-date"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed D, Park JE (2021) Scene reconstruction with sparse depth measurements. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 70–78"
+          ],
+          [
+            1,
+            "Brown A (2015) Learning visual descriptors from noisy observations. Journal of Visual Computing 2:10–18"
+          ],
+          [
+            6,
+            "Chen W (2020) Estimating joint stiffness during robot manipulation. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 60–68"
+          ],
+          [
+            3,
+            "Harris D, Tan G, Parker A (2017) Reliable object tracking under partial occlusion. Journal of Visual Computing 4:30–38"
+          ],
+          [
+            2,
+            "Kim M, Harris D (2016) Calibration of sensors for mobile manipulators. Journal of Visual Computing 3:20–28"
+          ],
+          [
+            9,
+            "Lee K, Rossi M, Brown A, Kim M (2023) A geometric approach to visual place recognition. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 90–98"
+          ],
+          [
+            8,
+            "Park JE, Lee K, Rossi M (2022) Fast adaptation to new objects in cluttered scenes. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 80–88"
+          ],
+          [
+            5,
+            "Parker A, Chen W, Ahmed D, et al (2019) Optimal camera placement for indoor navigation. Journal of Visual Computing 6:50–58"
+          ],
+          [
+            10,
+            "Rossi M, Brown A, Kim M, et al (2024) Open world detection using local appearance cues. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 100–108"
+          ],
+          [
+            4,
+            "Tan G, Parker A, Chen W, Ahmed D (2018) Learning from texture: A study of surface recognition. Journal of Visual Computing 5:40–48"
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "de Vries E, Nguyen M, O’Neill A, et al (2015) Motion uncertainty in low light. Journal of Visual Computing 2:10–18"
+          ],
+          [
+            4,
+            "García López S, Lee J-H, Zhang Q, Khan H (2018) Depth completion with a single measurement. Journal of Visual Computing 5:40–48"
+          ],
+          [
+            7,
+            "Khan H, Müller M (2021) Adaptive grasp selection with uncertain geometry. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 70–78"
+          ],
+          [
+            9,
+            "Kim J, van der Meer J, de Vries E (2023) Minimal camera setups for reliable object tracking. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 90–98"
+          ],
+          [
+            5,
+            "Lee J-H, Zhang Q, Khan H (2019) A survey of control under friction. Journal of Visual Computing 6:50–58"
+          ],
+          [
+            8,
+            "Müller M, Kim J, van der Meer J, et al (2022) Estimating robot joint limits from visual observations. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 80–88"
+          ],
+          [
+            2,
+            "Nguyen M (2016) How does a gripper adapt to uneven contact? Journal of Visual Computing 3:20–28"
+          ],
+          [
+            3,
+            "O’Neill A, García López S (2017) 3D perception in dense fields of view. Journal of Visual Computing 4:30–38"
+          ],
+          [
+            10,
+            "van der Meer J, de Vries E, Nguyen M, O’Neill A (2024) An analysis of sensor drift during long trajectories. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 100–108"
+          ],
+          [
+            6,
+            "Zhang Q, Khan H, Müller M, et al (2020) Robust strategies for unseen object categories. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 60–68"
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "springer-basic-brackets"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1. Brown A (2015) Learning visual descriptors from noisy observations. Journal of Visual Computing 2:10–18"
+          ],
+          [
+            2,
+            "2. Kim M, Harris D (2016) Calibration of sensors for mobile manipulators. Journal of Visual Computing 3:20–28"
+          ],
+          [
+            3,
+            "3. Harris D, Tan G, Parker A (2017) Reliable object tracking under partial occlusion. Journal of Visual Computing 4:30–38"
+          ],
+          [
+            4,
+            "4. Tan G, Parker A, Chen W, Ahmed D (2018) Learning from texture: A study of surface recognition. Journal of Visual Computing 5:40–48"
+          ],
+          [
+            5,
+            "5. Parker A, Chen W, Ahmed D, et al (2019) Optimal camera placement for indoor navigation. Journal of Visual Computing 6:50–58"
+          ],
+          [
+            6,
+            "6. Chen W (2020) Estimating joint stiffness during robot manipulation. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 60–68"
+          ],
+          [
+            7,
+            "7. Ahmed D, Park JE (2021) Scene reconstruction with sparse depth measurements. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 70–78"
+          ],
+          [
+            8,
+            "8. Park JE, Lee K, Rossi M (2022) Fast adaptation to new objects in cluttered scenes. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 80–88"
+          ],
+          [
+            9,
+            "9. Lee K, Rossi M, Brown A, Kim M (2023) A geometric approach to visual place recognition. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 90–98"
+          ],
+          [
+            10,
+            "10. Rossi M, Brown A, Kim M, et al (2024) Open world detection using local appearance cues. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 100–108"
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1. de Vries E, Nguyen M, O’Neill A, et al (2015) Motion uncertainty in low light. Journal of Visual Computing 2:10–18"
+          ],
+          [
+            2,
+            "2. Nguyen M (2016) How does a gripper adapt to uneven contact? Journal of Visual Computing 3:20–28"
+          ],
+          [
+            3,
+            "3. O’Neill A, García López S (2017) 3D perception in dense fields of view. Journal of Visual Computing 4:30–38"
+          ],
+          [
+            4,
+            "4. García López S, Lee J-H, Zhang Q, Khan H (2018) Depth completion with a single measurement. Journal of Visual Computing 5:40–48"
+          ],
+          [
+            5,
+            "5. Lee J-H, Zhang Q, Khan H (2019) A survey of control under friction. Journal of Visual Computing 6:50–58"
+          ],
+          [
+            6,
+            "6. Zhang Q, Khan H, Müller M, et al (2020) Robust strategies for unseen object categories. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 60–68"
+          ],
+          [
+            7,
+            "7. Khan H, Müller M (2021) Adaptive grasp selection with uncertain geometry. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 70–78"
+          ],
+          [
+            8,
+            "8. Müller M, Kim J, van der Meer J, et al (2022) Estimating robot joint limits from visual observations. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 80–88"
+          ],
+          [
+            9,
+            "9. Kim J, van der Meer J, de Vries E (2023) Minimal camera setups for reliable object tracking. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 90–98"
+          ],
+          [
+            10,
+            "10. van der Meer J, de Vries E, Nguyen M, O’Neill A (2024) An analysis of sensor drift during long trajectories. In: Proceedings of the Conference on Robot Learning. Example Press, London, pp 100–108"
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "springer-lecture-notes-in-computer-science"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            1,
+            "1. Brown, A.: Learning visual descriptors from noisy observations. Journal of Visual Computing. 2, 10–18 (2015)."
+          ],
+          [
+            2,
+            "2. Kim, M., Harris, D.: Calibration of sensors for mobile manipulators. Journal of Visual Computing. 3, 20–28 (2016)."
+          ],
+          [
+            3,
+            "3. Harris, D., Tan, G., Parker, A.: Reliable object tracking under partial occlusion. Journal of Visual Computing. 4, 30–38 (2017)."
+          ],
+          [
+            4,
+            "4. Tan, G., Parker, A., Chen, W., Ahmed, D.: Learning from texture: A study of surface recognition. Journal of Visual Computing. 5, 40–48 (2018)."
+          ],
+          [
+            5,
+            "5. Parker, A., Chen, W., Ahmed, D., Park, J.E., Lee, K., Rossi, M.: Optimal camera placement for indoor navigation. Journal of Visual Computing. 6, 50–58 (2019)."
+          ],
+          [
+            6,
+            "6. Chen, W.: Estimating joint stiffness during robot manipulation. In: Proceedings of the Conference on Robot Learning. pp. 60–68. Example Press, London (2020)."
+          ],
+          [
+            7,
+            "7. Ahmed, D., Park, J.E.: Scene reconstruction with sparse depth measurements. In: Proceedings of the Conference on Robot Learning. pp. 70–78. Example Press, London (2021)."
+          ],
+          [
+            8,
+            "8. Park, J.E., Lee, K., Rossi, M.: Fast adaptation to new objects in cluttered scenes. In: Proceedings of the Conference on Robot Learning. pp. 80–88. Example Press, London (2022)."
+          ],
+          [
+            9,
+            "9. Lee, K., Rossi, M., Brown, A., Kim, M.: A geometric approach to visual place recognition. In: Proceedings of the Conference on Robot Learning. pp. 90–98. Example Press, London (2023)."
+          ],
+          [
+            10,
+            "10. Rossi, M., Brown, A., Kim, M., Harris, D., Tan, G., Parker, A.: Open world detection using local appearance cues. In: Proceedings of the Conference on Robot Learning. pp. 100–108. Example Press, London (2024)."
+          ]
+        ],
+        "complex": [
+          [
+            1,
+            "1. de Vries, E., Nguyen, M., O’Neill, A., García López, S., Lee, J.-H.: Motion uncertainty in low light. Journal of Visual Computing. 2, 10–18 (2015)."
+          ],
+          [
+            2,
+            "2. Nguyen, M.: How does a gripper adapt to uneven contact? Journal of Visual Computing. 3, 20–28 (2016)."
+          ],
+          [
+            3,
+            "3. O’Neill, A., García López, S.: 3D perception in dense fields of view. Journal of Visual Computing. 4, 30–38 (2017)."
+          ],
+          [
+            4,
+            "4. García López, S., Lee, J.-H., Zhang, Q., Khan, H.: Depth completion with a single measurement. Journal of Visual Computing. 5, 40–48 (2018)."
+          ],
+          [
+            5,
+            "5. Lee, J.-H., Zhang, Q., Khan, H.: A survey of control under friction. Journal of Visual Computing. 6, 50–58 (2019)."
+          ],
+          [
+            6,
+            "6. Zhang, Q., Khan, H., Müller, M., Kim, J., van der Meer, J.: Robust strategies for unseen object categories. In: Proceedings of the Conference on Robot Learning. pp. 60–68. Example Press, London (2020)."
+          ],
+          [
+            7,
+            "7. Khan, H., Müller, M.: Adaptive grasp selection with uncertain geometry. In: Proceedings of the Conference on Robot Learning. pp. 70–78. Example Press, London (2021)."
+          ],
+          [
+            8,
+            "8. Müller, M., Kim, J., van der Meer, J., de Vries, E., Nguyen, M., O’Neill, A.: Estimating robot joint limits from visual observations. In: Proceedings of the Conference on Robot Learning. pp. 80–88. Example Press, London (2022)."
+          ],
+          [
+            9,
+            "9. Kim, J., van der Meer, J., de Vries, E.: Minimal camera setups for reliable object tracking. In: Proceedings of the Conference on Robot Learning. pp. 90–98. Example Press, London (2023)."
+          ],
+          [
+            10,
+            "10. van der Meer, J., de Vries, E., Nguyen, M., O’Neill, A.: An analysis of sensor drift during long trajectories. In: Proceedings of the Conference on Robot Learning. pp. 100–108. Example Press, London (2024)."
+          ]
+        ]
+      }
+    },
+    {
+      "ids": [
+        "taylor-and-francis-harvard-x"
+      ],
+      "aliases": [],
+      "entries": {
+        "standard": [
+          [
+            7,
+            "Ahmed, D. and Park, J.E., 2021. Scene reconstruction with sparse depth measurements. In: Proceedings of the Conference on Robot Learning. London: Example Press, 70–78."
+          ],
+          [
+            1,
+            "Brown, A., 2015. Learning visual descriptors from noisy observations. Journal of Visual Computing, 2 (1), 10–18."
+          ],
+          [
+            6,
+            "Chen, W., 2020. Estimating joint stiffness during robot manipulation. In: Proceedings of the Conference on Robot Learning. London: Example Press, 60–68."
+          ],
+          [
+            3,
+            "Harris, D., Tan, G., and Parker, A., 2017. Reliable object tracking under partial occlusion. Journal of Visual Computing, 4 (1), 30–38."
+          ],
+          [
+            2,
+            "Kim, M. and Harris, D., 2016. Calibration of sensors for mobile manipulators. Journal of Visual Computing, 3 (1), 20–28."
+          ],
+          [
+            9,
+            "Lee, K., Rossi, M., Brown, A., and Kim, M., 2023. A geometric approach to visual place recognition. In: Proceedings of the Conference on Robot Learning. London: Example Press, 90–98."
+          ],
+          [
+            8,
+            "Park, J.E., Lee, K., and Rossi, M., 2022. Fast adaptation to new objects in cluttered scenes. In: Proceedings of the Conference on Robot Learning. London: Example Press, 80–88."
+          ],
+          [
+            5,
+            "Parker, A., Chen, W., Ahmed, D., Park, J.E., Lee, K., and Rossi, M., 2019. Optimal camera placement for indoor navigation. Journal of Visual Computing, 6 (1), 50–58."
+          ],
+          [
+            10,
+            "Rossi, M., Brown, A., Kim, M., Harris, D., Tan, G., and Parker, A., 2024. Open world detection using local appearance cues. In: Proceedings of the Conference on Robot Learning. London: Example Press, 100–108."
+          ],
+          [
+            4,
+            "Tan, G., Parker, A., Chen, W., and Ahmed, D., 2018. Learning from texture: A study of surface recognition. Journal of Visual Computing, 5 (1), 40–48."
+          ]
+        ],
+        "complex": [
+          [
+            4,
+            "García López, S., Lee, J.-H., Zhang, Q., and Khan, H., 2018. Depth completion with a single measurement. Journal of Visual Computing, 5 (1), 40–48."
+          ],
+          [
+            7,
+            "Khan, H. and Müller, M., 2021. Adaptive grasp selection with uncertain geometry. In: Proceedings of the Conference on Robot Learning. London: Example Press, 70–78."
+          ],
+          [
+            9,
+            "Kim, J., van der Meer, J., and de Vries, E., 2023. Minimal camera setups for reliable object tracking. In: Proceedings of the Conference on Robot Learning. London: Example Press, 90–98."
+          ],
+          [
+            5,
+            "Lee, J.-H., Zhang, Q., and Khan, H., 2019. A survey of control under friction. Journal of Visual Computing, 6 (1), 50–58."
+          ],
+          [
+            10,
+            "van der Meer, J., de Vries, E., Nguyen, M., and O’Neill, A., 2024. An analysis of sensor drift during long trajectories. In: Proceedings of the Conference on Robot Learning. London: Example Press, 100–108."
+          ],
+          [
+            8,
+            "Müller, M., Kim, J., van der Meer, J., de Vries, E., Nguyen, M., and O’Neill, A., 2022. Estimating robot joint limits from visual observations. In: Proceedings of the Conference on Robot Learning. London: Example Press, 80–88."
+          ],
+          [
+            2,
+            "Nguyen, M., 2016. How does a gripper adapt to uneven contact? Journal of Visual Computing, 3 (1), 20–28."
+          ],
+          [
+            3,
+            "O’Neill, A. and García López, S., 2017. 3D perception in dense fields of view. Journal of Visual Computing, 4 (1), 30–38."
+          ],
+          [
+            1,
+            "de Vries, E., Nguyen, M., O’Neill, A., García López, S., and Lee, J.-H., 2015. Motion uncertainty in low light. Journal of Visual Computing, 2 (1), 10–18."
+          ],
+          [
+            6,
+            "Zhang, Q., Khan, H., Müller, M., Kim, J., and van der Meer, J., 2020. Robust strategies for unseen object categories. In: Proceedings of the Conference on Robot Learning. London: Example Press, 60–68."
+          ]
+        ]
+      }
+    }
+  ],
+  "skipped": []
+}

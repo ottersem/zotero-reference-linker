@@ -4,8 +4,12 @@ export function normalizeDOI(value: string): string | undefined {
 }
 
 export function normalizeArxiv(value: string): string | undefined {
-  const match = value.match(/(?:arxiv\s*:\s*)?((?:[a-z-]+\/\d{7})|(?:\d{4}\.\d{4,5}))(?:v\d+)?/i);
-  return match?.[1]?.toLowerCase();
+  // Require an arXiv context inside prose. A DOI, page range or unrelated
+  // URL can contain the same digits. Standalone archive IDs are also valid.
+  const bare = value.trim().match(/^([a-z-]+(?:\.[a-z-]+)?\/\d{7}|\d{4}\.\d{4,5})(?:v\d+)?$/i);
+  if (bare) return bare[1]!.toLowerCase();
+  const match = value.match(/(?:\barxiv(?:\.org\/(?:abs|pdf)\/|\s*[:.]\s*|\s+)|\babs\/)((?:[a-z-]+(?:\.[a-z-]+)?\/\d{7})|(?:\d{4}\.\s*\d{4,5}))(?:v\d+)?\b/i);
+  return match?.[1]?.replace(/\s/g, "").toLowerCase();
 }
 
 export function normalizeTitle(value: string): string {

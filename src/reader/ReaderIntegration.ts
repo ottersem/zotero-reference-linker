@@ -3,20 +3,18 @@ import { LibraryMatcher } from "../core/LibraryMatcher";
 import { PdfSectionExtractor, type PdfDocument } from "../core/PdfSectionExtractor";
 import type { ReferenceSection } from "../core/types";
 import { ReferenceOverlay } from "./ReferenceOverlay";
+import { ScanSummary, type ScanCounts } from "./ScanSummary";
 
 interface ReaderState {
   outerObserver?: MutationObserver;
   viewerObserver?: MutationObserver;
   viewerDocument?: Document;
   overlay?: ReferenceOverlay;
-  overlayDocument?: Document;
   timer?: number;
-  scanning: boolean;
-  fingerprint?: string;
-  lastMatched?: number;
-  summary?: HTMLElement;
-  summaryTimer?: number;
-  sectionPromise?: Promise<ReferenceSection | undefined>;
+  running?: Promise<void>;
+  summary: ScanSummary;
+  pdf?: PdfDocument;
+  section?: ReferenceSection;
   unloadHandler?: () => void;
 }
 
@@ -38,6 +36,7 @@ export class ReaderIntegration {
     this.zotero.Reader.unregisterEventListener("renderToolbar", this.toolbarHandler);
     for (const reader of this.readers) this.destroyReader(reader);
     this.readers.clear();
+    this.matcherCache.clear();
   }
 
   private onToolbar({ reader, doc, append }: ReaderEvent): void {
@@ -48,37 +47,28 @@ export class ReaderIntegration {
     button.title = "Scan References and link items in your library";
     button.setAttribute("aria-label", "Link library references");
     button.textContent = "Ref ↗";
-    this.installToolbarStyle(doc);
     button.addEventListener("click", async () => {
-      const original = button.textContent;
       button.textContent = "Scanning…";
       button.disabled = true;
       try {
-        await this.scan(reader, true, true);
-      } catch (error) {
-        this.zotero.logError(error);
-        button.title = error instanceof Error ? error.message : String(error);
+        await this.scan(reader, true);
       } finally {
-        button.textContent = original;
+        button.textContent = "Ref ↗";
         button.disabled = false;
       }
     });
     append(button);
-    const summary = this.createSummary(doc, button);
-    (doc.body || doc.documentElement).append(summary);
-    const state = this.states.get(reader) || { scanning: false };
-    if (state.summaryTimer) state.summary?.ownerDocument.defaultView?.clearTimeout(state.summaryTimer);
-    state.summary?.remove();
+    const previous = this.states.get(reader);
+    previous?.summary.destroy();
+    const summary = new ScanSummary(button, this.zotero);
+    const state = previous || { summary };
     state.summary = summary;
-    state.summaryTimer = undefined;
     this.states.set(reader, state);
-    this.attach(reader);
+    this.attach(reader, state);
   }
 
-  private attach(reader: ZoteroReader): void {
+  private attach(reader: ZoteroReader, state: ReaderState): void {
     this.readers.add(reader);
-    const state = this.states.get(reader) || { scanning: false };
-    this.states.set(reader, state);
     const win = reader._iframeWindow;
     if (!win?.document?.documentElement || state.outerObserver) return;
     const Observer = (win as Window & { MutationObserver: typeof MutationObserver }).MutationObserver;
@@ -105,143 +95,100 @@ export class ReaderIntegration {
     const state = this.states.get(reader);
     const win = reader._iframeWindow;
     if (!state || !win) return;
-    if (state.timer) win.clearTimeout(state.timer);
-    state.timer = win.setTimeout(() => void this.scan(reader, false), delay);
+    if (state.timer !== undefined) win.clearTimeout(state.timer);
+    state.timer = win.setTimeout(() => {
+      state.timer = undefined;
+      void this.scan(reader, false);
+    }, delay);
   }
 
-  private async scan(reader: ZoteroReader, reportEmpty: boolean, force = false): Promise<number | undefined> {
+  private async scan(reader: ZoteroReader, manual: boolean): Promise<void> {
     const state = this.states.get(reader);
-    const doc = this.getViewerDocument(reader);
-    if (!state || !doc || state.scanning) return undefined;
-    this.observeViewer(reader, doc);
-    const fingerprint = this.pageFingerprint(doc);
-    if (!force && state.fingerprint === fingerprint) return state.lastMatched;
-    state.fingerprint = fingerprint;
-    state.scanning = true;
-    try {
-      const section = await this.getReferenceSection(reader, state);
-      if (!section) {
-        if (reportEmpty) this.zotero.debug("Reference Linker: no rendered References section found. Scroll to the references pages and retry.");
-        return undefined;
-      }
-      const attachment = this.getAttachment(reader);
-      if (!attachment) return undefined;
-      const currentItemID = typeof attachment.parentID === "number" ? attachment.parentID : undefined;
-      const matcher = await this.getMatcher(attachment.libraryID);
-      if (!state.overlay || state.overlayDocument !== doc) {
-        state.overlay?.destroy();
-        state.overlay = new ReferenceOverlay(
-          doc,
-          match => void this.open(match.record.item.id, match.record.pdfAttachmentID),
-          url => this.zotero.launchURL(url)
-        );
-        state.overlayDocument = doc;
-      }
-      state.overlay.clear();
-      state.overlay.indexPages(section.startPage, section.endPage, section.startHeading, section.endHeading);
-      let matchedItems = 0;
-      let ambiguousItems = 0;
-      let unmatchedItems = 0;
-      for (const [position, reference] of section.references.entries()) {
-        const citation = this.parser.parse(reference);
-        const outcome = matcher.matchWithOutcome(citation);
-        const match = outcome.match;
-        const referenceKey = reference.index == null ? `reference:${position}` : `index:${reference.index}`;
-        if (!match) {
-          if (outcome.ambiguous) ambiguousItems++;
-          else unmatchedItems++;
-          if (reference.index != null) {
-            state.overlay.renderIndexedUnmatched(reference.index, citation, referenceKey);
-          } else {
-            state.overlay.renderTitleUnmatched(citation.title || reference.raw, citation, referenceKey);
-          }
-          continue;
+    if (!state) return;
+    if (manual && state.timer !== undefined) {
+      reader._iframeWindow?.clearTimeout(state.timer);
+      state.timer = undefined;
+    }
+    // A toolbar click during an automatic scan must still force a fresh scan.
+    const running = (state.running ?? Promise.resolve()).then(async () => {
+      if (this.states.get(reader) !== state) return;
+      try {
+        await this.runScan(reader, state, manual);
+      } catch (error) {
+        this.zotero.logError(error);
+        if (this.states.get(reader) !== state) return;
+        state.overlay?.clear();
+        state.section = undefined;
+        if (manual) {
+          state.summary.show("Scan failed. Try again or check the Zotero error log.", true);
         }
-        matchedItems++;
-        if (match.record.item.id === currentItemID) continue;
-        reference.index != null
-          ? state.overlay.renderIndexed(reference.index, match, referenceKey)
-          : state.overlay.renderTitle(citation.title || reference.raw, match, referenceKey);
       }
-      const linked = state.overlay.linkCount();
-      this.updateSummary(state, {
-        scanned: section.references.length,
-        matched: matchedItems,
-        ambiguous: ambiguousItems,
-        unmatched: unmatchedItems
-      });
-      this.zotero.debug(`Reference Linker: ${linked} links rendered; ${matchedItems} library items matched; source=${section.source}`);
-      state.lastMatched = linked;
-      return linked;
-    } catch (error) {
-      this.zotero.logError(error);
-      throw error;
-    } finally {
-      state.scanning = false;
-    }
+    });
+    state.running = running;
+    await running;
+    if (state.running === running) state.running = undefined;
   }
 
-  private getReferenceSection(reader: ZoteroReader, state: ReaderState): Promise<ReferenceSection | undefined> {
-    if (!state.sectionPromise) {
-      const pdf = this.getPdfDocument(reader);
-      if (!pdf) return Promise.resolve(undefined);
-      state.sectionPromise = this.sectionExtractor.extract(pdf);
-      state.sectionPromise.catch(() => { state.sectionPromise = undefined; });
+  private async runScan(reader: ZoteroReader, state: ReaderState, manual: boolean): Promise<void> {
+    const doc = this.getViewerDocument(reader);
+    if (doc) this.observeViewer(reader, doc);
+    const pdf = this.getPdfDocument(reader);
+    const attachment = this.getAttachment(reader);
+    if (!doc || !pdf || !attachment) {
+      state.overlay?.clear();
+      state.section = undefined;
+      if (manual) state.summary.show("PDF not ready. Wait for it to load and click Ref again.", true);
+      return;
     }
-    return state.sectionPromise;
-  }
-
-  private installToolbarStyle(doc: Document): void {
-    if (doc.getElementById("reference-linker-toolbar-style")) return;
-    const style = doc.createElement("style");
-    style.id = "reference-linker-toolbar-style";
-    style.textContent = `
-      .reference-linker-summary {
-        position: fixed; right: 0; z-index: 1000; display: none; min-width: 128px;
-        box-sizing: border-box; padding: 8px 10px; border-radius: 6px;
-        background: rgba(24, 119, 242, .5); color: white;
-        font: 600 12px/1.55 system-ui, sans-serif; white-space: pre;
-        pointer-events: none; box-shadow: 0 2px 8px rgba(0, 0, 0, .18);
+    if (manual) this.matcherCache.delete(attachment.libraryID);
+    if (manual || state.pdf !== pdf) {
+      state.section = undefined;
+      state.pdf = pdf;
+    }
+    const current = () => this.states.get(reader) === state
+      && this.getViewerDocument(reader) === doc && this.getPdfDocument(reader) === pdf;
+    const section = state.section ?? await this.sectionExtractor.extract(pdf);
+    if (!current()) return;
+    if (!section?.references.length) {
+      state.overlay?.clear();
+      if (!section) {
+        if (manual) state.summary.show("No reference section found. Check that the PDF has selectable text.", true);
+      } else {
+        state.summary.show("Scanned 0 references. The list was found, but its entries could not be separated.", manual);
       }
-    `;
-    (doc.head || doc.documentElement).append(style);
-  }
-
-  private createSummary(doc: Document, button: HTMLElement): HTMLElement {
-    const summary = doc.createElement("div");
-    summary.className = "reference-linker-summary";
-    summary.setAttribute("role", "status");
-    summary.setAttribute("aria-live", "polite");
-    const position = () => {
-      const rect = button.getBoundingClientRect();
-      summary.style.top = `${rect.bottom + 6}px`;
-      summary.style.right = "0";
-    };
-    position();
-    return summary;
-  }
-
-  private updateSummary(state: ReaderState, counts: { scanned: number; matched: number; ambiguous: number; unmatched: number }): void {
-    if (!state.summary) return;
-    state.summary.textContent = `scanned : ${counts.scanned}\nmatched : ${counts.matched}\nambiguous : ${counts.ambiguous}\nunmatched : ${counts.unmatched}`;
-    state.summary.style.display = "block";
-    const summary = state.summary;
-    const win = summary.ownerDocument.defaultView;
-    if (!win) return;
-    if (state.summaryTimer) win.clearTimeout(state.summaryTimer);
-    state.summaryTimer = win.setTimeout(() => {
-      if (state.summary === summary) summary.style.display = "none";
-      state.summaryTimer = undefined;
-    }, 30_000);
-  }
-
-  private pageFingerprint(doc: Document): string {
-    return Array.from(doc.querySelectorAll<HTMLElement>(".page")).map(page => {
-      const spans = page.querySelectorAll<HTMLElement>(".textLayer span");
-      const first = spans.item(0)?.textContent || "";
-      const last = spans.item(spans.length - 1)?.textContent || "";
-      return `${page.dataset.pageNumber || "?"}:${spans.length}:${first}:${last}`;
-    }).join("|");
+      return;
+    }
+    state.section = section;
+    const matcher = await this.getMatcher(attachment.libraryID);
+    if (!current()) return;
+    const overlay = state.overlay ??= new ReferenceOverlay(
+      doc,
+      match => void this.open(match.record.item.id, match.record.pdfAttachmentID),
+      url => this.zotero.launchURL(url)
+    );
+    overlay.clear();
+    overlay.indexPages(section.startPage, section.endPage, section.startHeading, section.endHeading);
+    const counts: ScanCounts = { scanned: section.references.length, matched: 0, linked: 0, ambiguous: 0, unmatched: 0 };
+    for (const [position, reference] of section.references.entries()) {
+      const citation = this.parser.parse(reference);
+      const { match, ambiguous } = matcher.matchWithOutcome(citation);
+      const key = `reference:${position}`;
+      const title = citation.title || reference.raw;
+      if (!match) {
+        if (ambiguous) counts.ambiguous++;
+        else counts.unmatched++;
+        if (reference.index != null) overlay.renderIndexedUnmatched(reference.index, citation, key);
+        else overlay.renderTitleUnmatched(title, citation, key);
+        continue;
+      }
+      counts.matched++;
+      if (match.record.item.id === attachment.parentID) continue;
+      if (reference.index != null) overlay.renderIndexed(reference.index, match, key, citation);
+      else overlay.renderTitle(title, match, key);
+    }
+    counts.linked = overlay.linkCount();
+    state.summary.show(counts, manual);
+    this.zotero.debug(`Reference Linker: ${counts.linked} links rendered; ${counts.matched} library items matched; source=${section.source}`);
   }
 
   private getPdfDocument(reader: ZoteroReader): PdfDocument | undefined {
@@ -260,7 +207,9 @@ export class ReaderIntegration {
         return matcher;
       })();
       this.matcherCache.set(libraryID, pending);
-      pending.catch(() => this.matcherCache.delete(libraryID));
+      pending.catch(() => {
+        if (this.matcherCache.get(libraryID) === pending) this.matcherCache.delete(libraryID);
+      });
     }
     return pending;
   }
@@ -277,23 +226,26 @@ export class ReaderIntegration {
     const win = doc.defaultView;
     if (!state || !win || state.viewerDocument === doc) return;
     state.viewerObserver?.disconnect();
+    state.overlay?.destroy();
+    state.overlay = undefined;
+    state.section = undefined;
     const Observer = (win as Window & { MutationObserver: typeof MutationObserver }).MutationObserver;
+    // PDF.js can replace a whole text layer with identical text. The new
+    // spans still need their own hit targets. Badge/menu changes don't count.
     state.viewerObserver = new Observer(mutations => {
-      const changedReaderContent = mutations.some(mutation =>
-        Array.from(mutation.addedNodes).some(node => !this.isOwnNode(node))
-        || Array.from(mutation.removedNodes).some(node => !this.isOwnNode(node))
-      );
-      if (changedReaderContent) this.scheduleScan(reader);
+      if (mutations.some(change => this.changesTextLayer(change))) this.scheduleScan(reader);
     });
-    state.viewerObserver.observe(doc.documentElement, { childList: true, subtree: true });
+    state.viewerObserver.observe(doc.documentElement, { childList: true, subtree: true, characterData: true });
     state.viewerDocument = doc;
   }
 
-  private isOwnNode(node: Node): boolean {
-    if (node.nodeType !== 1) return false;
-    const element = node as Element;
-    return element.matches(".reference-linker-badge, .reference-linker-menu, #reference-linker-style")
-      || Boolean(element.closest(".reference-linker-badge, .reference-linker-menu"));
+  private changesTextLayer(change: MutationRecord): boolean {
+    const target = change.target.nodeType === 1 ? change.target as Element : change.target.parentElement;
+    if (target?.closest(".textLayer")) return true;
+    const containsLayer = (node: Node) => node.nodeType === 1 && (
+      (node as Element).matches(".page, .textLayer") || (node as Element).querySelector(".textLayer")
+    );
+    return Array.from(change.addedNodes).some(containsLayer) || Array.from(change.removedNodes).some(containsLayer);
   }
 
   private getAttachment(reader: ZoteroReader): ZoteroItem | undefined {
@@ -312,13 +264,13 @@ export class ReaderIntegration {
 
   private destroyReader(reader: ZoteroReader): void {
     const state = this.states.get(reader);
+    this.states.delete(reader);
     state?.outerObserver?.disconnect();
     state?.viewerObserver?.disconnect();
     state?.overlay?.destroy();
-    state?.summary?.remove();
+    state?.summary.destroy();
     const win = reader._iframeWindow;
-    if (state?.timer && win) win.clearTimeout(state.timer);
-    if (state?.summaryTimer) state.summary?.ownerDocument.defaultView?.clearTimeout(state.summaryTimer);
+    if (state?.timer !== undefined && win) win.clearTimeout(state.timer);
     if (state?.unloadHandler && win) win.removeEventListener("unload", state.unloadHandler);
   }
 }

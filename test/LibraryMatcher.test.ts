@@ -8,6 +8,8 @@ interface ItemData {
   id: number;
   title: string;
   author?: string;
+  coauthor?: string;
+  archiveID?: string;
   year?: number;
   doi?: string;
   arxiv?: string;
@@ -38,6 +40,7 @@ function setup(data: ItemData[]): LibraryMatcher {
       title: entry.title,
       date: entry.year ? String(entry.year) : "",
       DOI: entry.doi || "",
+      archiveID: entry.archiveID || "",
       extra: entry.arxiv ? `arXiv: ${entry.arxiv}` : "",
       bookTitle: entry.bookTitle || "",
       publicationTitle: entry.publicationTitle || "",
@@ -52,7 +55,7 @@ function setup(data: ItemData[]): LibraryMatcher {
       itemTypeID: itemTypes.get(itemType)!,
       isRegularItem: () => true,
       getField: (field: string) => fields[field] || "",
-      getCreators: () => entry.author ? [{ lastName: entry.author }] : [],
+      getCreators: () => [entry.author, entry.coauthor].filter(Boolean).map(lastName => ({ lastName })),
       getAttachments: () => entry.pdf ? [attachmentID] : []
     };
   });
@@ -79,6 +82,40 @@ function citation(title: string, metadata: Partial<ParsedCitation> = {}): Parsed
 }
 
 describe("LibraryMatcher", () => {
+  it("requires corroborating author evidence for short nets and networks variants", async () => {
+    const matcher = await indexed([{
+      id: 1, title: "Adaptive sensor networks", year: 2023, author: "Chen", coauthor: "Stone"
+    }]);
+    const ref = citation("Adaptive sensor nets", {
+      firstAuthor: "chen", year: 2023, raw: "L. Chen and D. Stone. Adaptive sensor nets. 2023."
+    });
+    expect(matcher.match(ref)?.method).toBe("title-fuzzy");
+    expect(matcher.match({ ...ref, raw: "L. Chen. Adaptive sensor nets. 2023." })).toBeUndefined();
+    expect(matcher.match({ ...ref, year: 2024 })).toBeUndefined();
+  });
+
+  it("indexes preprints stored only in archiveID or as an arXiv DOI", async () => {
+    const matcher = await indexed([
+      { id: 1, title: "First article", archiveID: "arXiv:2401.01234v2" },
+      { id: 2, title: "Second article", doi: "10.48550/arXiv.2402.12345" }
+    ]);
+    expect(matcher.match({ raw: "", arxiv: "2401.01234" })?.record.item.id).toBe(1);
+    expect(matcher.match({ raw: "", arxiv: "2402.12345" })?.record.item.id).toBe(2);
+  });
+
+  it("requires a unique long title and matching year to accept a reordered coauthor", async () => {
+    const title = "A practical method for estimating contact from video";
+    const paper = { id: 1, title, author: "Team", coauthor: "Miller", year: 2025, arxiv: "2501.01234" };
+    const matcher = await indexed([paper]);
+    const ref = citation(title, { year: 2025, firstAuthor: "miller" });
+    expect(matcher.match(ref)?.record.item.id).toBe(1);
+    expect(matcher.match({ ...ref, year: 2024 })).toBeUndefined();
+    expect(matcher.match({ ...ref, firstAuthor: "green" })).toBeUndefined();
+    expect(matcher.match({ ...ref, arxiv: "2501.01235" })).toBeUndefined();
+    const competing = await indexed([paper, { ...paper, id: 2, author: "Smith" }]);
+    expect(competing.match(ref)).toBeUndefined();
+  });
+
   it("matches a wording variant when author and year corroborate it", async () => {
     const matcher = await indexed([{
       id: 1,

@@ -1,6 +1,6 @@
 {
   "name": "zotero-reference-linker",
-  "version": "0.9.7",
+  "version": "1.0.0",
   "description": "Link references in Zotero PDFs to items in your library",
   "author": "ottersem",
   "homepage": "https://github.com/ottersem/zotero-reference-linker#readme",
@@ -32,6 +32,8 @@
     "clean": "node scripts/clean.mjs",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
+    "benchmark": "node benchmark/run.mjs",
+    "benchmark:generate": "node benchmark/generate.mjs",
     "build": "node scripts/build.mjs",
     "verify": "npm run typecheck && npm test && npm run build",
     "prepack": "npm run verify"

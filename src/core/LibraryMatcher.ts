@@ -22,7 +22,7 @@ export class LibraryMatcher {
   private byToken = new Map<string, Set<LibraryRecord>>();
   private byAuthorYear = new Map<string, LibraryRecord[]>();
 
-  constructor(private readonly zotero: ZoteroAPI) {}
+  constructor(private readonly zotero: Pick<ZoteroAPI, "Items" | "ItemTypes">) {}
 
   async index(libraryID: number): Promise<void> {
     const items = await this.zotero.Items.getAll(libraryID, true, false);
@@ -38,6 +38,7 @@ export class LibraryMatcher {
       const title = this.field(item, "title");
       if (!title) continue;
       const extra = this.field(item, "extra");
+      const doi = normalizeDOI(this.field(item, "DOI") || extra);
       const creators = item.getCreators();
       const containerTitle = this.field(item, "bookTitle")
         || this.field(item, "proceedingsTitle")
@@ -53,8 +54,9 @@ export class LibraryMatcher {
         normalizedTitle: normalizeTitle(title),
         containerTitle,
         normalizedContainerTitle: containerTitle ? normalizeContainerTitle(containerTitle) : undefined,
-        doi: normalizeDOI(this.field(item, "DOI") || extra),
-        arxiv: normalizeArxiv(`${extra} ${this.field(item, "url")}`),
+        doi,
+        arxiv: normalizeArxiv(this.field(item, "archiveID")) || normalizeArxiv(doi || "")
+          || normalizeArxiv(extra) || normalizeArxiv(this.field(item, "url")),
         year: this.year(this.field(item, "date")),
         firstAuthor: surname(creators[0]?.lastName || creators[0]?.name),
         volume: normalizeVolume(this.field(item, "volume")),
@@ -148,7 +150,7 @@ export class LibraryMatcher {
   }
 
   private scoreCandidate(record: LibraryRecord, citation: ParsedCitation, exact: boolean): ScoredCandidate | undefined {
-    const metadata = this.checkMetadata(record, citation);
+    const metadata = this.checkMetadata(record, citation, exact);
     if (!metadata) return undefined;
 
     let titleScore = 1;
@@ -156,6 +158,7 @@ export class LibraryMatcher {
       titleScore = titleSimilarity(citation.normalizedTitle!, record.normalizedTitle) || 0;
       if (!titleScore && metadata.authorMatch && metadata.yearMatch) {
         titleScore = titleSimilarity(citation.normalizedTitle!, record.normalizedTitle, true) || 0;
+        if (!titleScore && this.sameNetworkTitle(citation, record)) titleScore = 0.9;
       }
       if (!titleScore) return undefined;
       if (!metadata.authorMatch && !metadata.yearMatch && !metadata.containerMatch && !metadata.itemTypeMatch) return undefined;
@@ -172,11 +175,38 @@ export class LibraryMatcher {
     };
   }
 
-  private checkMetadata(record: LibraryRecord, citation: ParsedCitation): MetadataCheck | undefined {
-    const authorMatch = Boolean(citation.firstAuthor && record.firstAuthor && citation.firstAuthor === record.firstAuthor);
-    if (citation.firstAuthor && record.firstAuthor && !authorMatch) return undefined;
+  // Short titles cannot use general token similarity. Accept the common
+  // nets/networks abbreviation only with another named author in the byline.
+  private sameNetworkTitle(citation: ParsedCitation, record: LibraryRecord): boolean {
+    const title = citation.normalizedTitle!;
+    if (title.split(" ").length < 3 || (citation.doi && record.doi && citation.doi !== record.doi)
+      || (citation.arxiv && record.arxiv && citation.arxiv !== record.arxiv)) return false;
+    const expand = (value: string) => value.replace(/\bnets\b/g, "networks");
+    if (expand(title) !== expand(record.normalizedTitle)) return false;
+    const raw = normalizeTitle(citation.raw);
+    const start = raw.indexOf(title);
+    if (start < 1) return false;
+    const byline = " " + raw.slice(0, start);
+    return record.item.getCreators().slice(1).some(creator => {
+      const name = normalizeTitle(creator.lastName || creator.name || "");
+      return name.length >= 4 && byline.includes(" " + name + " ");
+    });
+  }
 
+  private checkMetadata(record: LibraryRecord, citation: ParsedCitation, exact: boolean): MetadataCheck | undefined {
     const yearMatch = Boolean(citation.year && record.year && citation.year === record.year);
+    const authorMatch = Boolean(citation.firstAuthor && record.firstAuthor && citation.firstAuthor === record.firstAuthor);
+    if (citation.firstAuthor && record.firstAuthor && !authorMatch) {
+      // A team preprint and the proceedings version may reorder authors.
+      // Require one unique, complete title, the same year and a named coauthor.
+      const key = this.compact(record.normalizedTitle);
+      if (!exact || !yearMatch || citation.firstAuthor.length < 4 || key.length < 32
+        || this.byCompactTitle.get(key)?.length !== 1
+        || (citation.doi && record.doi && citation.doi !== record.doi)
+        || (citation.arxiv && record.arxiv && citation.arxiv !== record.arxiv)
+        || !record.item.getCreators().slice(1).some(c => surname(c.lastName || c.name) === citation.firstAuthor)) return undefined;
+    }
+
     if (citation.year && record.year && Math.abs(citation.year - record.year) > 1) return undefined;
 
     const itemTypeMatch = Boolean(citation.itemTypeHint && record.itemType && citation.itemTypeHint === record.itemType);

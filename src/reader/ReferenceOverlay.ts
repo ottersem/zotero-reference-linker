@@ -1,4 +1,7 @@
 import type { MatchResult, ParsedCitation, ReferenceBlock } from "../core/types";
+import { CITATION_MARKER, findIndexedReferenceMarkers } from "../core/referenceMarkers";
+
+export { findIndexedReferenceMarkers };
 
 export type UnmatchedReferenceAction =
   | { kind: "open"; label: "Open DOI" | "Search"; value: string }
@@ -24,21 +27,13 @@ export function unmatchedReferenceActions(citation: ParsedCitation): UnmatchedRe
 }
 
 interface IndexedPage {
-  page: HTMLElement;
   pageIndex: number;
   spans: HTMLElement[];
-  text: string;
   offsets: Array<{ start: number; end: number }>;
   searchableStart: number;
   searchableEnd: number;
   compact: { text: string; offsets: number[] };
-}
-
-export function findIndexedReferenceMarkers(text: string): Array<{ index: number; start: number }> {
-  return [...text.matchAll(/\[\s*(\d{1,4})\s*\]|(?:^|\s)(\d{1,4})[.)](?=\s)/g)].map(match => ({
-    index: Number(match[1] || match[2]),
-    start: match.index! + (match[2] ? match[0].search(/\d/) : 0)
-  }));
+  markers: Array<{ index: number; start: number; compactStart: number }>;
 }
 
 export class ReferenceOverlay {
@@ -83,6 +78,7 @@ export class ReferenceOverlay {
   }
 
   clear(): void {
+    this.pages = [];
     this.doc.querySelectorAll(".reference-linker-hit, .reference-linker-unmatched, .reference-linker-actionable").forEach(node => {
       node.classList.remove("reference-linker-hit", "reference-linker-unmatched", "reference-linker-actionable");
     });
@@ -142,37 +138,43 @@ export class ReferenceOverlay {
     for (const page of this.doc.querySelectorAll<HTMLElement>(".page")) {
       const pageIndex = (Number(page.dataset.pageNumber) || 1) - 1;
       if (pageIndex < startPage || pageIndex > endPage) continue;
-      const spans = Array.from(page.querySelectorAll<HTMLElement>(".textLayer span"));
+      const spans = Array.from(page.querySelectorAll<HTMLElement>(".textLayer span"))
+        .filter(span => span.textContent?.trim() && !span.querySelector("span"));
       if (!spans.length) continue;
       const joined = this.joinSpans(spans);
       let searchableStart = 0;
       let searchableEnd = joined.text.length;
       if (pageIndex === startPage && startHeading) {
-        const headingAt = this.findHeading(joined.text, startHeading, 0);
-        if (headingAt >= 0) searchableStart = headingAt + startHeading.length;
+        const heading = this.findHeading(joined.text, startHeading, 0);
+        if (heading) searchableStart = heading.end;
       }
       if (pageIndex === endPage && endHeading) {
-        const headingAt = this.findHeading(joined.text, endHeading, searchableStart);
-        if (headingAt >= 0) searchableEnd = headingAt;
+        const heading = this.findHeading(joined.text, endHeading, searchableStart);
+        if (heading) searchableEnd = heading.start;
       }
       const searchableText = joined.text.slice(searchableStart, searchableEnd);
+      const compact = this.compactText(searchableText);
+      let compactStart = 0;
+      const markers = findIndexedReferenceMarkers(searchableText).map(({ index, start }) => {
+        while (compactStart < compact.offsets.length && compact.offsets[compactStart]! < start) compactStart++;
+        return { index, start: searchableStart + start, compactStart };
+      });
       this.pages.push({
-        page,
         pageIndex,
         spans,
-        text: joined.text,
         offsets: joined.offsets,
         searchableStart,
         searchableEnd,
-        compact: this.compactText(searchableText)
+        markers,
+        compact
       });
       sectionText.push(searchableText);
     }
     return sectionText.join(" ");
   }
 
-  renderIndexed(index: number, match: MatchResult, referenceKey = `index:${index}`): boolean {
-    return this.renderIndexedReference(index, match, referenceKey);
+  renderIndexed(index: number, match: MatchResult, referenceKey = `index:${index}`, citation?: ParsedCitation): boolean {
+    return this.renderIndexedReference(index, match, referenceKey, citation);
   }
 
   renderIndexedUnmatched(index: number, citation?: ParsedCitation, referenceKey = `index:${index}`): boolean {
@@ -180,22 +182,35 @@ export class ReferenceOverlay {
   }
 
   private renderIndexedReference(index: number, match: MatchResult | undefined, referenceKey: string, citation?: ParsedCitation): boolean {
-    for (const { text, offsets, spans, pageIndex, searchableStart, searchableEnd } of this.pages) {
-      const markers = findIndexedReferenceMarkers(text);
-      const markerIndex = markers.findIndex(marker => marker.index === index);
-      if (markerIndex < 0) continue;
-      const start = markers[markerIndex]!.start;
-      if (start < searchableStart || start >= searchableEnd) continue;
-      const end = Math.min(markers[markerIndex + 1]?.start ?? searchableEnd, searchableEnd);
-      const first = offsets.findIndex(offset => offset.end > start);
-      let last = offsets.findIndex(offset => offset.start >= end);
-      if (first < 0) continue;
-      if (last < 0) last = offsets.length;
-      const fragments = spans.slice(first, last).map((element, order) => ({ text: element.textContent || "", element, page: pageIndex + 1, order }));
-      if (!fragments.length) continue;
-      return this.render({ raw: "", fragments, index }, match, referenceKey, citation);
+    if (!this.pages.length || this.renderedReferences.has(referenceKey)) return false;
+    const raw = citation?.raw || "";
+    const expected = this.compactText(raw).text;
+    for (const page of this.pages) {
+      const { markers, compact, searchableStart, searchableEnd } = page;
+      for (const [i, marker] of markers.entries()) {
+        if (marker.index !== index) continue;
+        // An in-text citation or a page number can have the same index.
+        // Use the full entry to check the marker and bound its highlight.
+        if (expected && !compact.text.startsWith(expected, marker.compactStart)) continue;
+        const end = expected
+          ? searchableStart + compact.offsets[marker.compactStart + expected.length - 1]! + 1
+          : markers[i + 1]?.start ?? searchableEnd;
+        const fragments = this.fragments(page, marker.start, end);
+        if (this.render({ raw, fragments, index }, match, referenceKey, citation)) return true;
+      }
     }
-    return false;
+    // Detached or absent superscripts are common in PDF text layers.
+    const fallback = citation?.title || raw.replace(CITATION_MARKER, "");
+    return Boolean(fallback) && this.renderTitleReference(fallback, match, referenceKey, citation, true);
+  }
+
+  private fragments(page: IndexedPage, start: number, end: number) {
+    const first = page.offsets.findIndex(offset => offset.end > start);
+    if (first < 0) return [];
+    const last = page.offsets.findIndex(offset => offset.start >= end);
+    return page.spans.slice(first, last < 0 ? undefined : last).map((element, order) => ({
+      text: element.textContent || "", element, page: page.pageIndex + 1, order
+    }));
   }
 
   renderTitle(title: string, match: MatchResult, referenceKey = `title:${title}`): boolean {
@@ -206,10 +221,13 @@ export class ReferenceOverlay {
     return this.renderTitleReference(title, undefined, referenceKey, citation);
   }
 
-  private renderTitleReference(title: string, match: MatchResult | undefined, referenceKey: string, citation?: ParsedCitation): boolean {
+  private renderTitleReference(title: string, match: MatchResult | undefined, referenceKey: string, citation?: ParsedCitation, unique = false): boolean {
+    if (!this.pages.length || this.renderedReferences.has(referenceKey)) return false;
     const target = this.compactText(title).text;
     if (target.length < 12) return false;
-    for (const { compact, searchableStart, offsets, spans, pageIndex } of this.pages) {
+    let candidate: ReferenceBlock | undefined;
+    for (const page of this.pages) {
+      const { compact, searchableStart } = page;
       let from = 0;
       while (from <= compact.text.length - target.length) {
         const found = this.findCompactText(compact.text, target, from);
@@ -217,19 +235,15 @@ export class ReferenceOverlay {
         const { start: compactStart, end: compactEnd } = found;
         const start = searchableStart + compact.offsets[compactStart]!;
         const end = searchableStart + compact.offsets[compactEnd - 1]! + 1;
-        const first = offsets.findIndex(offset => offset.end > start);
-        let last = offsets.findIndex(offset => offset.start >= end);
-        if (first >= 0) {
-          if (last < 0) last = spans.length;
-          const fragments = spans.slice(first, last).map((element, order) => ({
-            text: element.textContent || "", element, page: pageIndex + 1, order
-          }));
-          if (fragments.length && this.render({ raw: title, fragments }, match, referenceKey, citation)) return true;
-        }
-        from = compactStart + 1;
+        const block = { raw: title, fragments: this.fragments(page, start, end) };
+        if (unique) {
+          if (candidate) return false;
+          candidate = block;
+        } else if (this.render(block, match, referenceKey, citation)) return true;
+        from = compactEnd;
       }
     }
-    return false;
+    return !!candidate && this.render(candidate, match, referenceKey, citation);
   }
 
   private findCompactText(source: string, target: string, from: number): { start: number; end: number } | undefined {
@@ -244,7 +258,8 @@ export class ReferenceOverlay {
           targetIndex++;
           continue;
         }
-        const insertedNumber = source.slice(sourceIndex).match(/^\d{1,4}/)?.[0];
+        if (targetIndex === 0) break;
+        const insertedNumber = source.slice(sourceIndex, sourceIndex + 4).match(/^\d{1,4}/)?.[0];
         if (!insertedNumber || /\d/.test(target[targetIndex]!)) break;
         sourceIndex += insertedNumber.length;
       }
@@ -339,10 +354,12 @@ export class ReferenceOverlay {
     return { text, offsets };
   }
 
-  private findHeading(text: string, heading: string, from: number): number {
-    const words = heading.trim().split(/\s+/).map(word => word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  private findHeading(text: string, heading: string, from: number) {
+    const words = heading.trim().split(/\s+/).map(word =>
+      Array.from(word, char => char.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s*")
+    );
     const match = new RegExp(words.join("\\s+"), "i").exec(text.slice(from));
-    return match ? from + match.index : -1;
+    return match ? { start: from + match.index, end: from + match.index + match[0].length } : undefined;
   }
 
   private compactText(value: string): { text: string; offsets: number[] } {

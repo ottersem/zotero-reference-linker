@@ -1,98 +1,93 @@
-**Still maintaining parsing algorithm!**
-
 # Zotero Reference Linker
 
-Reference Linker highlights bibliography entries whose papers are already in your Zotero library. Click a highlight to open its PDF or select the Zotero item.
+Open a cited paper directly from the bibliography of the PDF you’re reading. Reference Linker highlights citations that match items in the same Zotero library. Click a yellow highlight to open the attached PDF or select the item in Zotero.
 
-Highlights are part of the reader UI. The plugin does not modify PDFs or create Zotero annotations.
+**Zotero 9 and 10** · [Download the latest release](https://github.com/ottersem/zotero-reference-linker/releases/latest) · [Report a problem](https://github.com/ottersem/zotero-reference-linker/issues/new/choose)
 
-<img src="./demo/demo.gif" alt="Demo" width="500">
+<img src="./demo/demo.gif" alt="Opening a cited paper from a highlighted reference in Zotero Reader" width="600">
 
 ## Install
 
-1. Download the latest XPI from [GitHub Releases](https://github.com/ottersem/zotero-reference-linker/releases/latest).
+1. Download the `.xpi` file from [GitHub Releases](https://github.com/ottersem/zotero-reference-linker/releases/latest).
 2. In Zotero, open **Tools → Plugins**.
-3. From the gear menu, choose **Install Plugin From File…**.
-4. Select the XPI and restart Zotero.
+3. Open the gear menu and choose **Install Plugin From File…**.
+4. Select the downloaded file and restart Zotero.
 
-Zotero 9 and 10 are supported.
+## Use it in the PDF reader
 
-## Use
+Open a PDF and scroll to its bibliography. The plugin scans automatically and draws highlights as Zotero renders each page. If you add a paper or correct its metadata, click **Ref ↗** in the reader toolbar to rescan the PDF and refresh the library index.
 
-Open a PDF. Reference Linker scans automatically as reader pages are rendered. Click **Ref ↗** to force a manual rescan; the button shows **Scanning…** while it runs and the result appears in the summary at the right edge of the reader.
+| What you see | What happens when you click |
+| --- | --- |
+| Yellow highlight with **↗ PDF** | Opens the matching PDF in Zotero Reader. |
+| Yellow highlight with **↗ Item** | Selects the matching library item when it has no PDF attachment. |
+| Gray highlight | Offers **Search** and **Copy title**, plus **Open DOI** when a DOI is available. If the title is missing, search and copy use the full reference. |
 
-- Yellow references are matched to your library. `↗ PDF` opens the saved PDF, while `↗ Item` selects an item without an attached PDF.
-- Gray references are unmatched. Click one to open its DOI, search Google Scholar, or copy its title. When no title can be extracted, search and copy actions use the full reference text instead.
-- The scan summary reports scanned, matched, ambiguous, and unmatched reference counts.
+Hover over a yellow badge to see the matched title and matching method. Gray entries include citations with multiple plausible matches.
 
-If no links appear, scroll through the reference pages once. Zotero renders only nearby PDF pages, and Reference Linker rescans when newly rendered pages are detected.
+**Privacy.** Extraction and matching run locally. Highlights are temporary reader overlays. The plugin leaves your PDF, annotations and library records unchanged. Choosing **Search** sends the title or reference text to Google Scholar. **Open DOI** opens the identifier at doi.org.
 
-## Matching
+### Read the scan summary
 
-References are matched in this order:
+| Count | Meaning |
+| --- | --- |
+| `scanned` | Bibliography entries the parser separated. |
+| `matched` | Entries that resolved to a library item. |
+| `linked` | Clickable badges on pages the reader currently has rendered. |
+| `ambiguous` | Entries with competing matches that the plugin could not distinguish. |
+| `unmatched` | Entries with no reliable match. |
 
-1. DOI
-2. arXiv ID
-3. Bibliographic fingerprint for references without titles
-4. Normalized title
-5. Conservative fuzzy title match
+**Why can `matched` be higher than `linked`?** Zotero renders only nearby pages. Scroll to the references and let the page load. The plugin also skips links to the paper you’re reading and entries it cannot locate reliably in the text layer.
 
-A bibliographic fingerprint uses the first author, year, journal, volume, and first page or article number. Ambiguous or conflicting matches are left unlinked.
+Click **×** to dismiss the summary. Uncheck **Show after automatic scans** to hide future automatic summaries while keeping highlights enabled. Click **Ref ↗** to see the summary again or change that preference.
 
-Numbered and author-year bibliographies are supported. Title matching ignores capitalization, punctuation, whitespace, diacritics, and line-break hyphenation.
+## What changed in 1.0.0
 
-## Supported reference styles
+- **Reference boundaries.** The parser uses column positions, hanging indents and author patterns to separate wrapped entries. It can resume a numbered list after a missing label and filter out running titles and review line numbers.
+- **Library matching.** The matcher reads arXiv IDs from more Zotero fields and handles some changes in author order between preprints and published papers. A reordered author requires a unique, sufficiently long title, the same year and a matching name in the creator list.
+- **Reader feedback.** The summary distinguishes library matches from visible links. Manual scans refresh cached results and explain when the PDF is still loading or no references could be separated.
 
-The plugin is not limited to specific journals. These formats have been tested:
+### How matching works
 
-- Astronomy: A&A, ApJ, ApJS, ARA&A, and MNRAS
-- Physics: Ann. Phys., Physical Review Letters, Physics Letters B, JHEP, Reviews of Modern Physics, and Physics Reports
-- Mathematics: numbered references with comma-delimited titles
-- Biomedical: Vancouver-style references, including Genome Biology, Nature Biotechnology, and Nature Methods
-- Computer science: IEEE, ACM, CVPR, ICML, ICLR, and NeurIPS styles
+The parser looks for a bibliography in the PDF outline, then checks headings and patterns in the text. It recognizes numbered entries such as `[1]`, `1.` and `(1)`, superscripts, bracketed citation keys and unnumbered author lists. You don’t need to select a citation style.
 
-Other journals generally work when references contain a DOI, arXiv ID, title, or an unambiguous bibliographic fingerprint.
+The matcher checks DOI and arXiv identifiers first. For entries without a title, it can combine the first author and year with journal, volume, page or article number. For titled entries, it tries a normalized title and then a conservative fuzzy match with supporting metadata. If several candidates remain equally plausible, the entry stays gray.
 
-## TODO
+## Evaluation
 
-- [x] Scan automatically when a PDF opens and when newly rendered pages are detected.
-- [x] Show a scan summary with the numbers of references scanned, matched, ambiguous, and unmatched.
-- [x] Add actions for unmatched references, including opening a DOI, searching Google Scholar, and copying the title.
-- [ ] Optionally link matched papers through Zotero's Related Items, with an explicit bulk action and undo support.
+We tested the parser and matcher on 156 distinct PDFs from one library. The first row below is the better estimate for unseen papers. We used errors from that evaluation to improve the parser before rerunning it on the full collection.
+
+| Evaluation | Complete references recovered | Correct library matches | Wrong items selected |
+| --- | ---: | ---: | ---: |
+| First run on 29 held-out PDFs | 1,711 / 1,830 (93.50%) | 79 / 86 (91.86%) | 0 / 80 |
+| Full collection after fixes | 11,304 / 11,437 (98.84%) | 511 / 517 (98.84%) | 0 / 511 |
+
+A correct match requires both the complete reference and the right library item. One of the 80 initial matches included a page header, so only 79 passed both checks. After the fixes, every reference was separated correctly in **89 of 156 PDFs**.
+
+The reference labels were generated from PDF structure and checked selectively. Only 517 references had confirmed library targets. These tests measure extraction and item selection. They do not measure on-screen highlight placement or click behavior. See the [benchmark guide](benchmark/README.md) for scoring details and the separate, reproducible 42-style CSL test.
+
+## Troubleshooting
+
+- **No reference section found.** Check whether you can select text in the bibliography. Image-only scans need OCR. Once the PDF has loaded, click **Ref ↗**.
+- **References are merged or split.** Figure labels, tables, damaged text layers and unusual column layouts can interrupt a citation.
+- **A paper you own stays gray.** Check that it belongs to the same library and that the DOI, title, author and year are accurate. Rescan after editing the record.
+
+If the problem persists, [open an issue](https://github.com/ottersem/zotero-reference-linker/issues/new/choose) with the Zotero and plugin versions, citation style, page number, one failing reference and a public paper link if available.
 
 ## Development
 
-Requires Node.js 20 or newer.
+Use Node.js 20 or newer and the `zip` command.
 
-```bash
-npm install
+```sh
+npm ci
 npm run verify
+npm run benchmark
 ```
 
-`npm run verify` runs type checking and tests, then creates the unpacked extension in `build/` and an installable XPI.
+`npm run verify` type-checks the code, runs the tests and builds the unpacked plugin in `build/` and the installable `zotero-reference-linker-1.0.0.xpi` in the repository root. The benchmark prints results by citation style and page layout.
 
-For a development install, create this proxy file in the active Zotero profile:
+For a development install, create a text file named `extensions/zotero-reference-linker@ottersem.github.io` in the active Zotero profile. Put the absolute path to your `build/` directory on its own line, then restart Zotero. The [npm package](https://www.npmjs.com/package/zotero-reference-linker) also contains the unpacked build.
 
-```text
-extensions/zotero-reference-linker@ottersem.github.io
-```
+## License
 
-Set its contents to the absolute path of the `build` directory, then restart Zotero.
-
-The unpacked extension is also available from npm:
-
-```bash
-npm install zotero-reference-linker
-```
-
-## Limitations
-
-- Image-only PDFs require OCR.
-- Complex PDF text layers may produce incorrect reading order.
-- Matching depends on accurate citation and Zotero metadata.
-- Reference pages must be rendered before links can be drawn.
-- Zotero Reader internals may change between releases.
-
-## Reporting a problem
-
-Include the Zotero and plugin versions, citation style, one failed reference, and a public paper link when available.
+[MIT](LICENSE)

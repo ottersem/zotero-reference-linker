@@ -1,0 +1,26 @@
+{
+  "standard": [
+    ["Brown", "Anna", 1, "Learning visual descriptors from noisy observations"],
+    ["Kim", "Min", 2, "Calibration of sensors for mobile manipulators"],
+    ["Harris", "David", 3, "Reliable object tracking under partial occlusion"],
+    ["Tan", "George", 4, "Learning from texture: A study of surface recognition"],
+    ["Parker", "Adam", 6, "Optimal camera placement for indoor navigation"],
+    ["Chen", "Wei", 1, "Estimating joint stiffness during robot manipulation"],
+    ["Ahmed", "Diana", 2, "Scene reconstruction with sparse depth measurements"],
+    ["Park", "Ji Eun", 3, "Fast adaptation to new objects in cluttered scenes"],
+    ["Lee", "Kate", 4, "A geometric approach to visual place recognition"],
+    ["Rossi", "Mary", 6, "Open world detection using local appearance cues"]
+  ],
+  "complex": [
+    ["de Vries", "Eva", 5, "Motion uncertainty in low light"],
+    ["Nguyen", "Minh", 1, "How does a gripper adapt to uneven contact?"],
+    ["O'Neill", "Alex", 2, "3D perception in dense fields of view"],
+    ["García López", "Sara", 4, "Depth completion with a single measurement"],
+    ["Lee", "Ji-Hoon", 3, "A survey of control under friction"],
+    ["Zhang", "Qiang", 5, "Robust strategies for unseen object categories"],
+    ["Khan", "Hira", 2, "Adaptive grasp selection with uncertain geometry"],
+    ["Müller", "Marie", 6, "Estimating robot joint limits from visual observations"],
+    ["Kim", "Jin", 3, "Minimal camera setups for reliable object tracking"],
+    ["van der Meer", "Johannes", 4, "An analysis of sensor drift during long trajectories"]
+  ]
+}

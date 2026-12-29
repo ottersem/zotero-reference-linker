@@ -1,0 +1,26 @@
+{
+  "standard": [
+    ["Zhao", "Lin", 3, "Tactile sensing for contact-rich manipulation"],
+    ["Patel", "Amit", 1, "Improving object tracking in low light"],
+    ["Johnson", "Mia", 2, "Learning to see through glass: A multiview benchmark"],
+    ["Reed", "Helen", 5, "Real-time streaming of high-resolution depth maps"],
+    ["Lim", "Sora", 1, "Can a language model recover from a failed grasp?"],
+    ["Choi", "Jin", 4, "Multi-task adaptation with noisy demonstrations"],
+    ["Rao", "Maya", 2, "Geometry-aware image matching with sparse keypoints"],
+    ["Romero", "Daniel", 6, "Fast motion planning in partially observed environments"],
+    ["Yang", "Ming", 3, "Predicting object dynamics from short videos"],
+    ["Jensen", "Oliver", 4, "Testing calibration across cameras, robots, and tasks"]
+  ],
+  "complex": [
+    ["Martínez García", "Irene", 7, "Sensing without touch: Estimating force from a single camera"],
+    ["D'Souza", "Paul", 2, "Towards robust visual tracking in the wild"],
+    ["Chung", "Ye-Jun", 3, "Learning robot skills from RGB-D observations"],
+    ["Watanabe", "Kai", 8, "Planning under uncertainty with missing depth data"],
+    ["Schmidt", "Hanna", 4, "Does scale improve robustness to sensor failures?"],
+    ["van den Berg", "Peter", 1, "Long-horizon planning with a learned cost function"],
+    ["Kwon", "Ji Won", 3, "ViT-Flow: Self-supervised motion estimation"],
+    ["Rossi-Bianchi", "Marco", 6, "From simulation to reality, and back again"],
+    ["Liu", "Jia", 2, "Mobile manipulation with limited onboard compute"],
+    ["Andersson", "Elin", 5, "Open-vocabulary detection of transparent objects"]
+  ]
+}
