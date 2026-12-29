@@ -2,6 +2,16 @@
   "addons": {
     "zotero-reference-linker@ottersem.github.io": {
       "updates": [
+        {          
+          "version": "1.0.1",
+          "update_link": "https://github.com/ottersem/zotero-reference-linker/releases/download/v1.0.1/zotero-reference-linker-1.0.1.xpi",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "9.0",
+              "strict_max_version": "10.99.99"
+            }
+          }
+        },
         {
           "version": "1.0.0",
           "update_link": "https://github.com/ottersem/zotero-reference-linker/releases/download/v1.0.0/zotero-reference-linker-1.0.0.xpi",
