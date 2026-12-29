@@ -78,12 +78,18 @@ export class ReferenceOverlay {
   }
 
   clear(): void {
+    this.closeMenu();
+    this.clearHighlights();
+  }
+
+  // PDF.js may replace all the spans while the user is choosing a menu action.
+  // The menu lives on the document body and already has its action values.
+  clearHighlights(): void {
     this.pages = [];
     this.doc.querySelectorAll(".reference-linker-hit, .reference-linker-unmatched, .reference-linker-actionable").forEach(node => {
       node.classList.remove("reference-linker-hit", "reference-linker-unmatched", "reference-linker-actionable");
     });
     this.doc.querySelectorAll(".reference-linker-badge").forEach(node => node.remove());
-    this.closeMenu();
     this.hits = new WeakMap<Element, MatchResult>();
     this.unmatched = new WeakMap<Element, ParsedCitation>();
     this.claimedElements = new WeakSet<Element>();
@@ -287,12 +293,12 @@ export class ReferenceOverlay {
       button.addEventListener("click", event => {
         event.preventDefault();
         event.stopPropagation();
+        this.closeMenu();
         if (action.kind === "open") {
           this.onOpenURL(action.value);
-          this.closeMenu();
         } else {
           const copying = this.onCopyText ? this.onCopyText(action.value) : this.copyText(action.value);
-          void Promise.resolve(copying).then(() => this.closeMenu(), () => this.closeMenu());
+          void copying?.catch(error => console.error("Reference Linker: Copy failed", error));
         }
       });
       menu.append(button);
@@ -307,7 +313,7 @@ export class ReferenceOverlay {
     this.menu = menu;
   }
 
-  private closeMenu(): void {
+  closeMenu(): void {
     this.menu?.remove();
     this.menu = undefined;
   }

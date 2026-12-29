@@ -18,15 +18,21 @@ class FixtureNode extends EventTarget {
   disabled = false;
   hidden = false;
   top = 0;
+  clientWidth = 1024;
+  clientHeight = 768;
   dataset: Record<string, string> = {};
   parent?: FixtureNode;
 
   constructor(readonly ownerDocument: FixtureDocument, readonly tagName: string) { super(); }
   setAttribute() {}
   focus() { this.ownerDocument.activeElement = this; }
-  getBoundingClientRect() { return { top: this.top, bottom: this.top + 12, left: 0, right: 180, width: 600 }; }
-  matches(selector: string) { return selector.split(", ").includes("." + this.className); }
-  closest(selector: string) { return this.matches(selector) ? this : selector === ".page" ? this.parent : null; }
+  getBoundingClientRect() { return { top: this.top, bottom: this.top + 12, left: 0, right: 180, width: 600, height: 12 }; }
+  matches(selector: string) {
+    return selector.split(", ").some(name => name === "." + this.className || this.classes.has(name.slice(1)));
+  }
+  closest(selector: string): FixtureNode | null {
+    return this.matches(selector) ? this : this.parent?.closest(selector) ?? null;
+  }
   querySelector() { return null; }
   querySelectorAll(selector: string) {
     const spans = this.children.filter(node => selector === ".textLayer span" && node.tagName === "span");
@@ -42,7 +48,13 @@ class FixtureNode extends EventTarget {
   remove() {
     if (this.parent) this.parent.children = this.parent.children.filter(child => child !== this);
   }
-  click() { this.dispatchEvent(new Event("click")); }
+  click() {
+    // Simulate document capture before the button's own click handler.
+    const event = new Event("click", { cancelable: true });
+    Object.defineProperty(event, "target", { value: this });
+    this.ownerDocument.dispatchEvent(event);
+    if (!event.cancelBubble) this.dispatchEvent(event);
+  }
 }
 
 class FixtureObserver {
@@ -71,6 +83,7 @@ export class FixtureDocument extends EventTarget {
   });
   readonly pages: FixtureNode[] = [];
   get badges() { return this.pages.flatMap(page => page.children.filter(child => child.className === "reference-linker-badge")); }
+  get menu() { return this.body.children.find(child => child.className === "reference-linker-menu"); }
   get panel() { return this.body.children.find(child => child.className === "reference-linker-summary")!; }
   get status() { return this.panel.children[1]!.textContent; }
   get checkbox() { return this.panel.children[2]!.children[0]!; }

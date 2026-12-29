@@ -7,6 +7,7 @@ import { ScanSummary, type ScanCounts } from "./ScanSummary";
 
 interface ReaderState {
   outerObserver?: MutationObserver;
+  outerClickHandler?: () => void;
   viewerObserver?: MutationObserver;
   viewerDocument?: Document;
   overlay?: ReferenceOverlay;
@@ -81,6 +82,9 @@ export class ReaderIntegration {
     });
     observer.observe(win.document.documentElement, { childList: true, subtree: true });
     state.outerObserver = observer;
+    // Toolbar and sidebar clicks are outside the PDF viewer's document.
+    state.outerClickHandler = () => state.overlay?.closeMenu();
+    win.document.addEventListener("click", state.outerClickHandler, true);
     if (!state.unloadHandler) {
       state.unloadHandler = () => {
         this.destroyReader(reader);
@@ -117,7 +121,7 @@ export class ReaderIntegration {
       } catch (error) {
         this.zotero.logError(error);
         if (this.states.get(reader) !== state) return;
-        state.overlay?.clear();
+        state.overlay?.clearHighlights();
         state.section = undefined;
         if (manual) {
           state.summary.show("Scan failed. Try again or check the Zotero error log.", true);
@@ -142,6 +146,7 @@ export class ReaderIntegration {
     }
     if (manual) this.matcherCache.delete(attachment.libraryID);
     if (manual || state.pdf !== pdf) {
+      state.overlay?.closeMenu();
       state.section = undefined;
       state.pdf = pdf;
     }
@@ -166,7 +171,7 @@ export class ReaderIntegration {
       match => void this.open(match.record.item.id, match.record.pdfAttachmentID),
       url => this.zotero.launchURL(url)
     );
-    overlay.clear();
+    overlay.clearHighlights();
     overlay.indexPages(section.startPage, section.endPage, section.startHeading, section.endHeading);
     const counts: ScanCounts = { scanned: section.references.length, matched: 0, linked: 0, ambiguous: 0, unmatched: 0 };
     for (const [position, reference] of section.references.entries()) {
@@ -271,6 +276,7 @@ export class ReaderIntegration {
     state?.summary.destroy();
     const win = reader._iframeWindow;
     if (state?.timer !== undefined && win) win.clearTimeout(state.timer);
+    if (state?.outerClickHandler) win?.document.removeEventListener("click", state.outerClickHandler, true);
     if (state?.unloadHandler && win) win.removeEventListener("unload", state.unloadHandler);
   }
 }

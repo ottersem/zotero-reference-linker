@@ -33,6 +33,33 @@ const match: MatchResult = {
 };
 
 describe("ReferenceOverlay", () => {
+  it("copies the chosen title and leaves a newly opened menu alone when the clipboard finishes", async () => {
+    const doc = new FixtureDocument();
+    const titles = ["A study of string vibrations", "Another study of piano acoustics"];
+    const [first, second] = doc.addPage(1, titles);
+    let finish!: () => void;
+    const pending = new Promise<void>(resolve => { finish = resolve; });
+    const copy = vi.fn(() => pending);
+    const overlay = new ReferenceOverlay(doc.document, vi.fn(), vi.fn(), copy);
+    overlay.indexPages(0, 0);
+    for (const title of titles) overlay.renderTitleUnmatched(title, { raw: title, title });
+
+    first!.click();
+    const copyButton = doc.menu!.children[1]!;
+    expect(copyButton.textContent).toBe("Copy title");
+    copyButton.click();
+    expect(copy).toHaveBeenCalledWith(titles[0]);
+    expect(doc.menu).toBeUndefined();
+
+    second!.click();
+    const nextMenu = doc.menu;
+    expect(nextMenu).toBeDefined();
+    finish();
+    await pending;
+    expect(doc.menu).toBe(nextMenu);
+    overlay.destroy();
+  });
+
   it("marks an unmatched indexed reference with the gray-highlight class", () => {
     const doc = new FixtureDocument();
     const spans = doc.addPage(1, ["1.", "Missing library paper."]);

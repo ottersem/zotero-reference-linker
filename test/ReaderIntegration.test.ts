@@ -31,6 +31,7 @@ function setup(pages: string[][] = [["References", first], [second]]) {
   const getAll = vi.fn(async () => items);
   const prefs = new Map<string, boolean>();
   const open = vi.fn();
+  const launchURL = vi.fn();
   const logError = vi.fn();
   let toolbar: (event: ReaderEvent) => void;
   const integration = new ReaderIntegration({
@@ -40,7 +41,7 @@ function setup(pages: string[][] = [["References", first], [second]]) {
       unregisterEventListener() {}, open
     },
     Items: { getAll, get: () => ({ attachmentContentType: "application/pdf" }) },
-    debug() {}, logError
+    debug() {}, logError, launchURL
   } as unknown as ZoteroAPI, "test");
   function renderToolbar() {
     let button!: HTMLButtonElement;
@@ -56,12 +57,62 @@ function setup(pages: string[][] = [["References", first], [second]]) {
     expect(button.disabled).toBe(false);
     expect(button.textContent).toBe("Ref ↗");
   }
-  return { integration, outer, viewer, app, pdf, pages, getPage, getAll, items, logError, open, renderToolbar, button, manual };
+  return { integration, outer, viewer, app, pdf, pages, getPage, getAll, items, logError, open, launchURL, renderToolbar, button, manual };
 }
 
 describe("ReaderIntegration", () => {
   beforeEach(() => { vi.useFakeTimers(); });
   afterEach(() => { vi.useRealTimers(); });
+
+  it("keeps a gray reference menu usable while PDF.js renders and replaces pages", async () => {
+    const { viewer, items, launchURL } = setup();
+    items.shift();
+    await vi.advanceTimersByTimeAsync(1200);
+    viewer.pages[0]!.children[1]!.click();
+    const menu = viewer.menu!;
+    expect(menu.children.map(button => button.textContent)).toEqual(["Search", "Copy title"]);
+
+    viewer.addPage(2, [second]);
+    await vi.advanceTimersByTimeAsync(500);
+    expect(viewer.badges).toHaveLength(1);
+    expect(viewer.menu).toBe(menu);
+
+    viewer.pages.shift();
+    const [, replacement] = viewer.addPage(1, ["References", first]);
+    await vi.advanceTimersByTimeAsync(30_000);
+    expect(viewer.menu).toBe(menu);
+    menu.children[0]!.click();
+    expect(launchURL).toHaveBeenCalledWith("https://scholar.google.com/scholar?q=A%20study%20of%20string%20vibrations");
+    expect(viewer.menu).toBeUndefined();
+
+    replacement!.click();
+    expect(viewer.menu).toBeDefined();
+    viewer.body.click();
+    expect(viewer.menu).toBeUndefined();
+  });
+
+  it("dismisses a menu on an outer reader click, PDF change or reader shutdown", async () => {
+    const { viewer, outer, app, pdf, items, integration } = setup();
+    items.shift();
+    await vi.advanceTimersByTimeAsync(1200);
+    const span = viewer.pages[0]!.children[1]!;
+    span.click();
+    expect(viewer.menu).toBeDefined();
+    outer.body.click();
+    expect(viewer.menu).toBeUndefined();
+
+    span.click();
+    expect(viewer.menu).toBeDefined();
+    app.pdfDocument = { ...pdf };
+    viewer.addPage(2, [second]);
+    await vi.advanceTimersByTimeAsync(500);
+    expect(viewer.menu).toBeUndefined();
+
+    span.click();
+    expect(viewer.menu).toBeDefined();
+    integration.stop();
+    expect(viewer.menu).toBeUndefined();
+  });
 
   it("counts library matches separately from badges and restores them when PDF.js replaces identical pages", async () => {
     const { outer, viewer, getPage, getAll, open } = setup();
